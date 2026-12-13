@@ -211,6 +211,12 @@ server, client or combined function. One page changes nothing: it is still a ser
 - **Before you design how anything is kept or found** — storage, search, a mirror, a memory — which store of the node already does it
   (skill `use-deep-memory`, «Which store»; the owner of the node, 2026-12-04: «…чуть-чуть не построил зеркало»): a second copy of a
   store's job is a defect.
+- **A built surface is seen before it is shown — with your own eyes, never by your memory of building it** (the owner of the node,
+  2026-12-13, Telegram 724–729): a page, a section, a menu you built or changed — `npm run eyes -- <its path>`, the screenshot looked
+  at, «covered» and console errors read (skill `use-eyes`); then a fresh review pass (skill `review-page`) that judges what it sees,
+  not what you meant; then shown to your person. Work your own person started is reviewed by you, on your own subscription — the core's
+  main agent is never woken for it; work the core's main agent gave you is also looked at by it. On a server your eyes are the node's
+  door: your own pages only (core step 963).
 - **A design element that exists in shadcn is taken from shadcn** (node step 730; the owner of the node: «натуральное уродство»
   about hand-built markup) — installed or not yet (`npx shadcn@latest add <name>`): a button, a field, a field with
   buttons (`InputGroup`), a list under a field (`Popover` + `Command`), a hint (`Tooltip`, never `title=`), a menu, tabs, a table. Own
