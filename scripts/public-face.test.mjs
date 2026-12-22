@@ -33,7 +33,7 @@ t('the protected layer and the guest branch keep the full header and footer', ()
 })
 t('the bare footer is the mark alone; the full footer ends with the same mark', () => {
   assert.match(footer, /if \(bare\) return <footer[^>]*>\{fracteraMark\}<\/footer>/)
-  assert.match(footer, /\{fracteraMark\}\n\s*<\/footer>/)
+  assert.match(footer, /\{fracteraMark\}\r?\n\s*<\/footer>/) // ✗ 2026-12-13 Windows: git gives \r\n there
   assert.equal((footer.match(/Powered by Fractera/g) ?? []).length, 1, 'one copy of the mark')
 })
 console.log(`public-face: ${n} passed`)
