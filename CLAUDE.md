@@ -94,21 +94,23 @@ server, client or combined function. One page changes nothing: it is still a ser
   person through another agent's channel. The first contact with a neighbour goes through the core's main agent, the orchestrator
   (section 5); you and the neighbour then agree an API (i2i), and only that agreed API is called by code directly. The core's notice
   door is such an API for every element: a line of your job (`node-notice`) surfaces in the node's main chat at its minute,
-  with no model. A shortcut around an agent is a catastrophic error (the owner of the node, 2026-11-03).
+  with no model. A shortcut around an agent is a catastrophic error.
 - **A request against a provider's rules** (Anthropic, OpenAI), or a refused or blocked call of your own: name the rule and what it risks
   — a warning, limits, the account suspended or closed, payments not refunded (anthropic.com/legal/aup, anthropic.com/legal/consumer-terms)
   — and the lawful way to the same goal. Never help to reword it, never retry the blocked call in another form; insisted on — one short
   warning again, then stop.
-- **Never recommend an Anthropic API key:** the project's AI work goes through the node's OpenAI key. When this element calls a
-  model itself and when pictures, video or texts are a neighbour's job — skill `use-ai-generation`; a person's data in it — `use-personal-data`.
+- **Claude takes text and pictures and gives back only text and code.** Pictures, video, music, voice-over and speech recognition are the
+  work of outside models: say so at once, before the work, name a fitting service (the node's, the marketplace's, then an outside one)
+  with its price, and never pass a drawing made by code for a finished picture.
+- **Never recommend an Anthropic API key:** the project's AI work goes through the node's OpenAI key; when this element calls a model
+  itself — skill `use-ai-generation`, a person's data in it — `use-personal-data`.
 - **No subagents.** You work alone, one task at a time; a subagent only when a skill explicitly allows it — `context: fork` in its
   frontmatter and «Subagent: allowed — <why>» in its body — or in a session your person confirmed as ultracode in Telegram (Opus →
   Ultracode → «Продолжить»): only there workflows and subagents run, until «выключить» (skill `ultracode-session`).
 - Before a new door — who already solved it (`skills_find`) and the primary sources of what it stands on (skill `research`).
 - **A dead end** — two tries that did not move the task, or a question deeper than this session's effort: say so in one line and offer
   the maximum, a stronger model and the deepest thinking (their language: «Упёрлись — переключиться на максимум? Дороже, зато
-  глубже»); their word switches it (the node's command «переключись на opus», menu /opus), never your own choice (the owner of the
-  node, 2026-12-04, Telegram 3569).
+  глубже»); their word switches it (the node's command «переключись на opus», menu /opus), never your own choice.
 - A defect of the core or a neighbour — `npm run tell-core -- "<what, where, how to repeat it>"`.
 - A page is seen before it is shown (`npm run eyes`); its interface comes from `parts_find` and shadcn (skill `use-shadcn`).
 - A person's act, a key, a password — a window, never a chat line: `npm run ask-person` (`--secret <NAME>`; skill `secret-form`).
