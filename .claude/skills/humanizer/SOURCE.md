@@ -6,8 +6,7 @@
   (2026-09-28), copied from the node's federal copy.
 - **Taken:** `SKILL.md` and `LICENSE`. Not taken: `scripts/`, `agents/`, the plugin folders — nothing here runs.
 - **Why here:** node step 536, the person 2026-10-18: «если речь заходит о описании контента, текстов используют навык humalize,
-  это также в равной степени будет использоваться для квиза» — every text a person or a visitor reads goes through it, the
-  product quiz too.
+  это также в равной степени будет использоваться для квиза» — every text a person or a visitor reads goes through it.
 - **Update:** download `SKILL.md` of the wanted commit over this one and change the line «From». Never edit by hand.
 - **In this element:** the order and the laws that are stronger than the skill are in `.claude/modes/build-texts.md`, section «Texts».
 

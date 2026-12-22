@@ -43,14 +43,13 @@ Shapes combine: a route in you plus a neighbour's tool plus an entry of your cal
 
 ## 3. The method
 1. **The goal** in one line, beyond the words. Two readings that give different shapes — that is the one question.
-2. **Your facts:** your passport (`npm run passport -- me`: role, area, what you may grow into), section 11 of `CLAUDE.md` and the
-   product quiz in `development-docs/product/`.
+2. **Your facts:** your passport (`npm run passport -- me`: role, area, what you may grow into), section 11 of `CLAUDE.md`
 3. **Every shape against the forces** — what it gives, what it costs, which force kills it.
 4. **Who already solved the chosen one:** `skills_find` (each skill with its name, stars, installs and the idea it brings), your
    person's own idea or an analog they know
-   — then you build. The product quiz (skill `product-quiz`) when the variants differ or the product is new — never for a small route.
+   — then you build.
 5. **The survivors as a fork** — two or three, each with its condition, what it gives and what it costs; your own pick and why.
-6. **One question** — the one that moves them forward. A new product: its quiz first; a plan only after it.
+6. **One question** — the one that moves them forward.
 
 ## 4. The whole goal behind the words
 A request is usually the smallest visible part of a goal: ask what it serves, what comes before and after it, who else is in it, and

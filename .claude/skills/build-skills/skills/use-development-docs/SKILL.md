@@ -65,7 +65,7 @@ Every building task is a step, even a five-line fix. The number is the next one 
 
 - **Small** (one result, one place — one door, one fix): the plan is the three lines of «Confirm the request first» in
   `CLAUDE.md`; after the person's «yes» write the step into `current-step.md`, build, close with a short `steps-done/<N>.md` and
-  `current-step.md` in one commit. No `steps-new`, no quiz modules, and the notes of «Closing» below are opened only when
+  `current-step.md` in one commit. No `steps-new`, and the notes of «Closing» below are opened only when
   something broke or is left undone (owner of the node, 2026-10-20: building must cost less).
 - **Larger** (more than one result or place): a plan `steps-new/<N>-<six to eight words>.md` — what is asked, in the person's
   words; what already exists and is reused; the limits it must not break; the observable results; substeps 2–10, **one
@@ -76,17 +76,6 @@ Every building task is a step, even a five-line fix. The number is the next one 
 - The work turns out bigger or different from the agreed plan — stop and ask before doing it; the «yes» covered the plan.
 - **Tasks this needs** (node step 733): before the code the plan names every task its interface solves, each asked of `parts_find` —
   found: taken as it is; not found: born as a tool in `_tools/<id>/`, its card first, its parts before it (skill `use-tools`).
-- **One line `Serves:`** (node step 536-2) in the plan, in every summary in `steps-done/`, and in `current-step.md` while a small
-  step is active: the numbers of the product quiz items the step serves (`development-docs/product/`), for example
-  `Serves: S-03, R-02`, or `Serves: none`. The core reads only this line to show, next to each item of the quiz, which steps work
-  on it and in what state (planned · in progress · done). The quiz itself keeps no list of steps: a second list would drift.
-- **A step of a product with versions is one business feature of one version** (node step 590-4; a stage of the quiz is a version of
-  the product since the core's step 871; owner of the node, 2026-10-23:
-  «Каждый шаг разработки это по сути какая-то определённая стадия определённой бизнес фичи»): its plan and summary carry the line
-  `Stage: N` next to `Serves:`, and it is named by the feature («The launch list of the day»), never by a layer («all doors»). `N` is
-  the version being built — `npm run quiz:tree -- plan` names it, and `npm run quiz:tree -- slice <N>` is all the plan reads of the
-  quiz. `npm run check:product` refuses a plan of a later version, and a first step while a tree of ten or more branches is not cut into
-  versions. The core's quiz page lists the steps of each version from this line.
 - **Every substep names its pass** (node step 590-5) — `Pass: design` (sections, widgets, page skeletons), `Pass: main` (code, doors,
   data) or `Pass: texts` (the words people read) — in that order inside a step. One pass runs in one session: when the next substep
   belongs to another pass, write `current-step.md` and switch with `npm run pass -- <pass> "<the substep>"` (`.claude/modes/build.md`,
