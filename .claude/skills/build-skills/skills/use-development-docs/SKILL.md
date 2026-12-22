@@ -107,7 +107,7 @@ One exception: the person's decision that changes a rule of `CLAUDE.md` or a ski
 
 The owner of the node, 2026-10-23: «вернуться соответствующему шагу и добавить в него новый под шаг сделать его снова видимым в
 ленте шагов продолжить разработку постепенно закручивая фичу внутри каждого шага». A wish that grows a feature some closed step built
-(its `Serves:` names the item) goes into that step as a new substep, never into a new step for the same feature:
+goes into that step as a new substep, never into a new step for the same feature:
 
 1. Bring the plan back from git into `steps-new/`, whole: `git log --diff-filter=D --format=%H -1 -- development-docs/steps-new/<file>`
    finds the commit that removed it, `git show <hash>^:development-docs/steps-new/<file> > development-docs/steps-new/<file>` restores
