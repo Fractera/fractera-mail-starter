@@ -1,7 +1,7 @@
 {
  "_": "Starting tree of a Fractera element (node step 462). Written by scripts/tree-manifest.mjs in fractera-custom-item-starter; checked by scripts/check-tree.mjs. Never edit by hand.",
  "template": "fractera-custom-item-starter",
- "after": "after v0.1.107",
+ "after": "after v0.1.108",
  "files": [
   "app/.well-known/agent-card.json/route.ts",
   "app/[lang]/(guestLayer)/README.md",
@@ -393,7 +393,6 @@
   ".claude/skills/build-skills/skills/own-domain-sign-in",
   ".claude/skills/build-skills/skills/page-snippet",
   ".claude/skills/build-skills/skills/passport-description",
-  ".claude/skills/build-skills/skills/product-quiz",
   ".claude/skills/build-skills/skills/review-page",
   ".claude/skills/build-skills/skills/self-review",
   ".claude/skills/build-skills/skills/serve-callers",
