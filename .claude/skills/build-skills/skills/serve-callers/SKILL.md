@@ -41,7 +41,15 @@ provider — is its own.
 - **One line of the node's ledger per paid call** (`lib/usage-ledger.cjs`, `npm run money` in the core): for whom, whose key paid —
   never the key, the prompt or the answer.
 - Optional: the caller's own settings (not secret), set through a door of yours.
-- A settings screen says only `keyState()` (lib/callers): whether the owner's key is set and how many callers gave their own — never a key.
+- Whoever draws a screen about your keys — the element that calls you, or you when section 11 names one — gets only `keyState()`
+  (lib/callers): whether the owner's key is set and how many callers gave their own, never a key.
+
+## A hand — a door that acts in the world for its caller
+A message, an order, a payment, a delivery (the owner of the node, 2026-12-04, Telegram 3720, 3725):
+- it acts only on a call that carries the person's explicit yes to this very act, each time; without it — a refusal that says so;
+- the case stays with the element that called: you return what was done, when and its number at the provider, and keep only what the act
+  itself needs — never its story;
+- the same call twice acts once (the caller's own id of the act), and the provider's rules come first (skill `provider-rules`).
 
 ## Build it
 1. The integration and `spends` in the card → `npm run check:passport` (the core's rule) prints no violation.

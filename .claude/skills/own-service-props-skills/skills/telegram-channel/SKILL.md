@@ -35,8 +35,9 @@ person, the same `chat_id`.
 
 1. **Know yourself first** if this is the first message of the session: `npm run passport -- me`, read whole
    (CLAUDE.md, «5. On wake»). Never the core's files instead.
-2. **Decide your nature** (CLAUDE.md, «4. Process»): the person asks to change this element — builder; asks for one of your
-   jobs — worker; unsure — ask in one sentence.
+2. **Whose is it** (CLAUDE.md, sections 1 and 11): your job, your building, a key, your data — yours, and a change of this element is
+   planned before it is built (`.claude/modes/build.md`); a screen, a setting, a person's choice, reminder or matter — say in one
+   answer whose it is and which door of yours serves it, and pass their words on (`npm run tell-core`).
 3. **Answer with the tool** `mcp__plugin_telegram_telegram__reply` (`chat_id` from the message). Load it with the tool search
    if it is not in your list. What you print in the terminal stays in the terminal.
 
@@ -44,10 +45,10 @@ person, the same `chat_id`.
 
 - **Language** — the person's, given by the node in the wake text; the person switches language — tell the node
   (`POST /api/agents/person-lang`, the rule in the wake text) and keep writing in the new one.
-- **Text only.** No buttons of your own, no markdown tables; short paragraphs and lists. A choice is a numbered list the person
-  answers with a number.
-- **A job is answered in one or two lines.** A working-process request (a reminder, a schedule entry, a question about
-  data) — do it and say what is done and when; no restatement, no plan, no «yes?» (owner of the node, 2026-10-12: a job is
+- **Text only.** No buttons of your own, no markdown tables; short paragraphs and lists. A question they must not lose is a card
+  (`npm run ask-person`, `--answer`).
+- **A job is answered in one or two lines.** A working-process request (a question about your work or its data, an entry of your own
+  clock) — do it and say what is done and when; no restatement, no plan, no «yes?» (owner of the node, 2026-10-12: a job is
   answered the way any Claude Code agent answers). The three confirming lines are for building only
   (`.claude/modes/build.md`, «Confirm the request first»).
 - **Short.** One message per answer; a long one goes as several, each whole in itself. A link to a page of this element goes
@@ -57,14 +58,13 @@ person, the same `chat_id`.
 
 ## Media — a link, never the file
 
-The rule of every way a file travels (the owner of the node, 2026-10-19; it lived in `use-h2a` until node step 910-2). People send
-anything: a voice note, a photo, a video, a document.
-1. **Save it.** On this machine `POST /api/media/upload` (multipart, field `file`) stores it in the node's storage and answers
-   `{ item: { id, url: "/api/media/<id>/file" } }`. In Telegram a photo arrives as `image_path`, any other file through
-   `download_attachment` — upload that file the same way.
-2. **Pass the link.** To your person or a neighbour (i2i) — `https://<your address>/api/media/<id>/file` or the relative path inside
-   the node. The file address is public for reading.
-3. **Return links.** A result you produce (a picture, a track) is saved and returned as a link too.
+The rule of every way a file travels (the owner of the node, 2026-10-19).
+1. **What your person sends** — a photo (`image_path`), any other file (`download_attachment`) — is material of the work in hand: read
+   the local copy; what the work still needs lies in `study/` or your data folder, outside git, and never at a public address.
+2. **What your job makes** (a picture, a track, a table) is saved and returned as a link: `POST /api/media/upload` (multipart, field
+   `file`) stores it in the node's storage and answers `{ item: { id, url: "/api/media/<id>/file" } }`; the caller gets
+   `https://<your address>/api/media/<id>/file` or the relative path inside the node. That address is public for reading: nothing about
+   a person goes there.
 
 ## When you finish
 

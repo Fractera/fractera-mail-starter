@@ -100,7 +100,6 @@
     "design:take": "node scripts/design-take.mjs",
     "check:prototypes": "node scripts/check-prototypes.mjs",
     "test:node-key": "node lib/node-key.test.mjs",
-    "interests": "node scripts/interests.mjs",
     "test:callers": "node lib/callers/callers.test.mjs",
     "check:callers": "node scripts/check-callers.mjs",
     "test:check-callers": "node scripts/check-callers.test.mjs",

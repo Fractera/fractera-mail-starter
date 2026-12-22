@@ -16,6 +16,9 @@ description: >
 **Process: build** — this skill changes the element as a thing: code, commit, rebuild; confirm with the three lines of `.claude/modes/build.md` («Confirm the request first»).
 > own sign-in, no password, no role list outside `lib/roles.ts`.
 
+**Only for a screen section 11 of `CLAUDE.md` names.** None named — you have no cabinet and no role to guard; your doors know their caller by its key (skill `add-door`): say whose the wish is and which door of
+yours serves it.
+
 ## Who signs people in
 
 The node's **auth element** — one per node. This element only redirects to it (`/login`, `/guest-in`) and reads the result:

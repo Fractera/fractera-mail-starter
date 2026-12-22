@@ -26,8 +26,7 @@ main agent holds the other side (`adopt-suggested-skill` there); yours since cor
 3. **After their yes** a task comes into your input: «Build process: install a skill — …». Follow it word for word: the archive from the
    core, the folder at the root of `.claude/skills/` with its `SOURCE.md` («Origin: suggested by the person»), nothing changed in it;
    scripts in it are never run while installing; your prebuild green; one commit; the report with `npm run reply-core`.
-4. **Tell your person** where it went and when you will use it. A design skill also shows in your «Build → Design» tab, where they
-   test it on a prototype page.
+4. **Tell your person** where it went and when you will use it.
 
 ## Never
 - download, copy or install a skill from the internet yourself, or a copy whose fingerprint changed after the check;

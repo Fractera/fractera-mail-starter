@@ -11,6 +11,9 @@ description: >
 
 > A hint in HOW: know a better way for the case in front of you — do it and say so. The two stops below are not hints.
 
+**Only for a screen section 11 of `CLAUDE.md` names.** None named — you build no such page: say whose the wish is and which door of yours
+serves it.
+
 The core's main agent holds the same decision for the core; yours since core step 910-5 (the owner of the node, 2026-12-04: «Элемент
 также будет строить сайт как и корень»). Dynamic DATA on one fixed address is the skill `use-dynamic-pages`; this one is about the
 ADDRESS itself.

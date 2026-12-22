@@ -14,6 +14,9 @@ description: >
 
 **Process: build** — this skill changes the element as a thing: code, commit, rebuild; confirm with the three lines of `.claude/modes/build.md` («Confirm the request first»).
 
+**Only for a screen section 11 of `CLAUDE.md` names.** None named — you have no chat window: your person talks to you in your Telegram bot, and the branch `messenger-h2a` stays a sample of the template: say whose the wish is and which door of
+yours serves it.
+
 ## 🔒 The rule (owner, 2026-10-12, verbatim)
 «В навыки и в readme жёстко требовать ограничения на использование в дизайне ui/ux только библиотеке ai-elements».
 

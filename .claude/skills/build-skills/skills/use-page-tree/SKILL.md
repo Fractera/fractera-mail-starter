@@ -36,6 +36,9 @@ runs first in `npm run build` and fails on any route file outside its closed lis
 
 A production build is always the whole app; the only lever is how many route files the app has.
 
+**Whose pages.** The public branch is your landing — yours. A page a person works in (`account`, `staff`, `finance`, `admin`, `guest`) — only
+for a screen section 11 of `CLAUDE.md` names; until then those branches stay as the template left them.
+
 ## Where things are
 
 | What | Where |

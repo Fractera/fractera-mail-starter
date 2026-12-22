@@ -15,6 +15,10 @@ description: >
 
 **Process: build** — this skill changes the element as a thing: code, commit, rebuild; confirm with the three lines of `.claude/modes/build.md` («Confirm the request first»).
 
+**The inner branches are not your screens.** `admin` holds the architect's settings of your landing; `account`, `staff`, `finance` and
+`messenger-h2a` are samples of the template and stay as they are. A page goes into any of them only for a screen section 11 of `CLAUDE.md`
+names.
+
 ## The tree
 
 ```

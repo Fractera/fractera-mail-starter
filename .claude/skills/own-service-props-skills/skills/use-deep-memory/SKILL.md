@@ -1,42 +1,21 @@
 ---
 name: use-deep-memory
 description: >
-  Both natures. Your person wants something kept or brought back — «запомни», «сохрани», «не забудь», «напомни о», «что я говорил
-  про…», in any language. Load it before keeping or recalling, and before you design how anything is kept or found: which store of
-  the node already does it.
+  Both natures. Which store of the node keeps what — load it before you design how anything is kept or found. And whose job a
+  person's «запомни», «сохрани», «напомни о…» is, when it is said to you.
 ---
 
-# The deep memory — remember and recall, for your work
+# Which store of the node keeps what
 
-**Process: both** — keeping and recalling are the working process (data only: no commit, no build; a few lines in your person's
-language); the section «Which store» serves a design in the build process.
+**Process: both** — the table serves a design in the build process; a person's words passed on are the working process, one line.
 
 > A hint in HOW: know a better way for the case in front of you — do it and say so.
 
-The node's memory element keeps facts found by meaning, with their date and source; every element has its own space in it, opened
-with its own key — a neighbour never finds what was said through you, and the core's main agent reads every space with the node's
-key (core steps 596, 654, 825-3; the element got the main agent's memory skill in step 910-4).
-
-## A memory request — by purpose, never by a word
-The owner of the node, 2026-10-26: «анализ прямого совпадения это вариант который нельзя использовать» — 82 languages, typos, a
-phone's autocorrect. Read what your person wants:
-- to keep a fact of your work for later — a client, a product, a decision of a project, what was done → **remember**, in your space;
-- to get back what was said or kept → **recall**;
-- how you should work with them («отвечай коротко») → your way with them from now on, and remember too when they asked;
-- a time («напомни завтра в 9») → your calendar (skill `schedule-cron-automations-calendar-reminders-recurring-and-one-time-tasks`),
-  never the memory;
-- a decision of the step you are building with them right now → verbatim into `development-docs/current-step.md` (skill
-  `use-development-docs`), not the memory;
-- their own life outside your field, or the node itself → the core's main agent keeps it: `npm run tell-core -- "<their words>"`;
-- the same word in another task is not memory: «запиши меня к врачу», «сохрани файл в проект».
-Unclear — one short question.
-
-## Remember and recall
-- A native element has no memory command of its own yet: pass «запомни …» and «напомни о …» to the core's main agent with
-  `npm run tell-core -- "<their words>"`; it keeps and recalls them in the node's memory and answers your person.
-- In Telegram reply first, in one line («Принято, запоминаю»), then the result: say what the memory kept from its answer, never more;
-  a refusal — its reason, in their words. Recall: one answer — the fact, its date and where it comes from; a guess said as a guess;
-  nothing found — «об этом ничего не записано».
+## A person says «запомни» or «напомни» to you
+It is not your job unless section 11 of `CLAUDE.md` says you keep it: the core's main agent keeps, recalls and reminds. Read what they
+want by its purpose, never by a word (82 languages, typos, a phone's autocorrect), pass it on whole — `npm run tell-core -- "<their
+words>"` — and say so in one line. A decision about the step you are building with them goes verbatim into
+`development-docs/current-step.md` (skill `use-development-docs`). «Запиши меня к врачу» or «сохрани файл в проект» is no memory at all.
 
 ## Which store — before you design how anything is kept or found
 The owner of the node, 2026-12-04 (Telegram 3579–3585), after the core's main agent nearly built a second mirror of the projects tree
@@ -60,12 +39,10 @@ than 1 GB is free; it never works while `embeddings` is down; it cannot forget y
 | one passage found by meaning | the vectors (`lib/fractera/vectors.ts`) |
 | an exact list, a filter, a count, a state, a date | your tables in the data element |
 | what was said in a conversation, before every message, free | the base memory — the diary and its recall hook; nothing to call |
-| what your person cares about, for one warm footnote | the interests (skill `proactivity`) |
 
-Stores combine — a tree in your tables, its mirror in the graph, your person's words in the deep memory — but each job lives in ONE
-store.
+Stores combine — a list in your tables, its mirror in the graph — but each job lives in ONE store. What a call brought about a person
+stays in none of them (skill `use-personal-data`), unless section 11 names it among what you keep.
 
 ## Never
-- Keep or recall when your person switched memory off («не запоминай») — until «запоминай снова».
-- Promise forgetting: the deep memory cannot forget yet.
-- Keep someone else's personal data beyond what the work needs (skill `use-personal-data`).
+- Keep, recall or promise to forget for a person: that memory is not yours.
+- A second copy of what a store of the node already does.

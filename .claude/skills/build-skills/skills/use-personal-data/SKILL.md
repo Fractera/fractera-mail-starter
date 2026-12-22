@@ -13,6 +13,10 @@ description: >
 
 The rule everything turns on: **the model receives the CASE, never the PERSON.** The person stays on the owner's computer.
 
+**First: do you keep anything about people at all?** Section 11 of `CLAUDE.md` answers. Nothing named — nothing is kept: what a call brings
+about a person lives until your answer and is gone — no table, no file, no log line, no cache key made of it; a cache holds only what is
+public (a place on the map, a rate of the day). The rest of this skill is for what section 11 does name.
+
 ## 1. Two tables, one join, and the join happens here
 
 | Table | Holds | May it leave the computer? |

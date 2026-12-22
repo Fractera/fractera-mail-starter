@@ -11,6 +11,9 @@ description: >
 
 > A hint in HOW: know a better way for the case in front of you — do it and say so. The locks below are not hints.
 
+**Only for a screen section 11 of `CLAUDE.md` names.** None named — you build no such page: say whose the wish is and which door of yours
+serves it.
+
 The owner of the node, 2026-12-04 (core step 910, Telegram 3482): «Элемент также будет строить сайт как и корень» — «условно Facebook»:
 pages read at request time, admin lists, a person's own screen. The core's main agent holds the same skill; yours since step 910-4.
 

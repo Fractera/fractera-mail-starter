@@ -2,7 +2,7 @@
 name: research
 description: >
   Both natures. How an outside product, SDK, API or market works, what it solves and how this element can use it — read in primary
-  sources, proven by a live probe and kept. Load it with shape-the-need.
+  sources, proven by a live probe and kept. Load it before you plan a door that stands on something outside.
 ---
 
 # Research — an outside product, SDK, API or market, for your work
@@ -14,7 +14,7 @@ description: >
 The owner of the node, 2026-11-08: «любое исследование должно быть подкреплено реальными тестами, и осмысленными анализами … сложные
 продукты могут проходить стадию исследования в течение продолжительного времени и поэтому сохранять контекст для таких задач становится
 важной задачей». The core's main agent holds the same skill for the whole node; yours is for what your own work needs (core step 910-4).
-Which shape the work takes — answered once, kept, a route in you — the skill `shape-the-need` decides.
+What it finds becomes the ground of a door's plan, or an answer to the element or the core that asked.
 
 ## What the words ask
 - How it works, what it solves, how to integrate — three kinds of evidence: the mechanism (its documentation, its repository, the
