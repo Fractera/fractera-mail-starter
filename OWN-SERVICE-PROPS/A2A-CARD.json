@@ -121,6 +121,148 @@
               "callers": [
                 "*"
               ]
+            },
+            {
+              "skill": "send-mail",
+              "protocol": "http",
+              "method": "POST",
+              "path": "/api/jobs",
+              "key": "node-key",
+              "input": {
+                "tool": "mail",
+                "key": "a-17",
+                "lang": "ru",
+                "answers": true,
+                "input": {
+                  "to": [
+                    {
+                      "address": "pedro@taller.example"
+                    }
+                  ],
+                  "subject": "Reparación de un cajón",
+                  "text": "Buenos días. ¿Cuánto costaría arreglar un cajón de cómoda y qué día podría venir? Un saludo."
+                }
+              },
+              "output": {
+                "ok": true,
+                "key": "a-17",
+                "state": "running"
+              },
+              "errors": {
+                "401": "no node key",
+                "422": "bad_input, bad_key, no_tool — with the reason in words"
+              },
+              "callers": [
+                "*"
+              ]
+            },
+            {
+              "skill": "mail-answers",
+              "protocol": "http",
+              "method": "GET",
+              "path": "/api/jobs/:key",
+              "key": "node-key",
+              "output": {
+                "ok": true,
+                "key": "a-17",
+                "state": "waiting",
+                "items": [
+                  {
+                    "id": "<x1@taller.example>",
+                    "from": "pedro@taller.example",
+                    "to": "pedro@taller.example",
+                    "name": "Pedro",
+                    "text": "Puedo pasar el jueves a las 10, unos 60 euros.",
+                    "at": 1798700000,
+                    "spam": true
+                  }
+                ],
+                "looked": 1798700100
+              },
+              "errors": {
+                "401": "no node key",
+                "404": "no_job — no such job of yours"
+              },
+              "callers": [
+                "*"
+              ]
+            },
+            {
+              "skill": "mail-answers",
+              "protocol": "http",
+              "method": "DELETE",
+              "path": "/api/jobs/:key",
+              "key": "node-key",
+              "output": {
+                "ok": true,
+                "key": "a-17",
+                "state": "cancelled"
+              },
+              "errors": {
+                "401": "no node key",
+                "404": "no_job"
+              },
+              "callers": [
+                "*"
+              ]
+            },
+            {
+              "skill": "mailbox",
+              "protocol": "http",
+              "method": "POST",
+              "path": "/api/mailbox",
+              "key": "node-key",
+              "spends": [
+                "MAIL_PASSWORD"
+              ],
+              "input": {
+                "address": "home@example.com",
+                "name": "Roman"
+              },
+              "output": {
+                "ok": true,
+                "box": {
+                  "address": "home@example.com",
+                  "plus": true
+                },
+                "spam": true
+              },
+              "errors": {
+                "401": "no node key",
+                "412": "no_caller_key — with the window where the person types the password",
+                "422": "bad_address, bad_servers, servers_unknown",
+                "502": "box_refused, box_unreachable"
+              },
+              "callers": [
+                "*"
+              ]
+            },
+            {
+              "skill": "mailbox",
+              "protocol": "http",
+              "method": "GET",
+              "path": "/api/mailbox",
+              "key": "node-key",
+              "spends": [
+                "MAIL_PASSWORD"
+              ],
+              "output": {
+                "ok": true,
+                "box": {
+                  "address": "home@example.com",
+                  "plus": true
+                },
+                "spam": true
+              },
+              "errors": {
+                "401": "no node key",
+                "404": "no_box",
+                "412": "no_caller_key",
+                "502": "box_refused, box_unreachable"
+              },
+              "callers": [
+                "*"
+              ]
             }
           ],
           "consumes": [
@@ -184,6 +326,16 @@
             {
               "kind": "subscription",
               "what": "subscribes to config and design at start and redraws pages on their signal"
+            },
+            {
+              "kind": "integration",
+              "what": "the mailbox of each caller: its letters go out of it and their answers are found in it, the spam folder too",
+              "service": "the caller's own mail provider",
+              "env": "MAIL_PASSWORD",
+              "docs": "https://www.rfc-editor.org/rfc/rfc9051",
+              "keys": "https://myaccount.google.com/apppasswords",
+              "payer": "caller",
+              "fallback": "refuse"
             }
           ],
           "catalog": {
@@ -207,7 +359,6 @@
             "/api/settings/design",
             "/api/a2a/tasks",
             "/api/own-service-props",
-            "/api/jobs",
             "/api/prototypes",
             "/api/settings/brief",
             "/[lang]/admin/api/settings/design",
@@ -362,6 +513,68 @@
       ],
       "examples": [
         "Save this hero section for everyone"
+      ],
+      "inputModes": [
+        "application/json"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
+    },
+    {
+      "id": "send-mail",
+      "name": "Send a letter",
+      "description": "sends a person's letter from their own mailbox, one to each correspondent, and waits for the answers; the same key is the same job and never goes out twice — POST /api/jobs. Not over A2A: an HTTP door (extension https://fractera.ai/a2a/ext/node/v1, «doors»)",
+      "tags": [
+        "mail",
+        "letter",
+        "email",
+        "send",
+        "http-door"
+      ],
+      "examples": [
+        "Ask three furniture makers what the repair of a drawer costs"
+      ],
+      "inputModes": [
+        "application/json"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
+    },
+    {
+      "id": "mail-answers",
+      "name": "Answers to a letter",
+      "description": "says how a letter goes and brings what was answered to it, found in the inbox and in the spam; DELETE stops the waiting — GET /api/jobs/:key. Not over A2A: an HTTP door (extension https://fractera.ai/a2a/ext/node/v1, «doors»)",
+      "tags": [
+        "mail",
+        "answers",
+        "spam",
+        "inbox",
+        "http-door"
+      ],
+      "examples": [
+        "Has anybody answered the letter about the drawer?"
+      ],
+      "inputModes": [
+        "application/json"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
+    },
+    {
+      "id": "mailbox",
+      "name": "Your mailbox",
+      "description": "names the mailbox a caller writes from and says whether it is alive this minute; the password is typed by the person in the core's window — POST, GET /api/mailbox. Not over A2A: an HTTP door (extension https://fractera.ai/a2a/ext/node/v1, «doors»)",
+      "tags": [
+        "mail",
+        "mailbox",
+        "settings",
+        "http-door"
+      ],
+      "examples": [
+        "Write from home@example.com from now on"
       ],
       "inputModes": [
         "application/json"
