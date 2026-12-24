@@ -207,6 +207,7 @@
             "/api/settings/design",
             "/api/a2a/tasks",
             "/api/own-service-props",
+            "/api/jobs",
             "/api/prototypes",
             "/api/settings/brief",
             "/[lang]/admin/api/settings/design",

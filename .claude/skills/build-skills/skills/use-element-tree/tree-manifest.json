@@ -1,7 +1,7 @@
 {
  "_": "Starting tree of a Fractera element (node step 462). Written by scripts/tree-manifest.mjs in fractera-custom-item-starter; checked by scripts/check-tree.mjs. Never edit by hand.",
  "template": "fractera-custom-item-starter",
- "after": "after v0.1.110",
+ "after": "after v0.1.111",
  "files": [
   "app/.well-known/agent-card.json/route.ts",
   "app/[lang]/(guestLayer)/README.md",
@@ -288,6 +288,8 @@
   "app/api/core-origin/route.ts",
   "app/api/health/route.ts",
   "app/api/i18n/translate/route.ts",
+  "app/api/jobs/[key]/route.ts",
+  "app/api/jobs/route.ts",
   "app/api/me/route.ts",
   "app/api/media-proxy/[...path]/route.ts",
   "app/api/media/[id]/file/route.ts",
@@ -359,6 +361,7 @@
   "lib/domain",
   "lib/fractera",
   "lib/i18n",
+  "lib/jobs",
   "lib/media",
   "lib/menu",
   "lib/microservices",

@@ -29,6 +29,9 @@ export async function register() {
     if (s.ok) console.log(`[settings] подписан на сигнал CONFIG: ${s.url}`)
     else console.warn(`[settings] подписка на сигнал CONFIG не удалась: ${s.reason}${"detail" in s && s.detail ? ` (${s.detail})` : ""} — правки дойдут при следующем запуске`)
   }
+  // 1011-4: a job a stop left in the middle goes on (an element that gives no instrument reads nothing)
+  const { resumeJobs } = await import("./lib/jobs/here")
+  resumeJobs()
   const { startCron } = await import("./lib/cron/runner")
   startCron()
 }

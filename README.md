@@ -50,6 +50,21 @@ settings (not secret) through a door of yours. How to build it — the skill `se
 the card and the code agree, a door's outside call is paid through `paidCall` or marked `@owner-call` / `@free-call` with its reason. The code that calls a provider holds the key it calls with: advise a separate key for
 every native element.
 
+## Jobs — when this element is an instrument (core step 1011-4)
+
+An engine of another element (the matters of a person) asks an instrument for something that takes seconds or a night: a letter, a walk through sites. One contract for every instrument, so that a
+caller finds it by one word of the passport (`provides`) and never by an id:
+
+- `POST /api/jobs { tool, key, input }` → `{ ok, key, state, ready? }` · `GET /api/jobs/<key>` → the same with `result` or `why` · `DELETE /api/jobs/<key>` stops it. States: `queued`, `running`, `done`,
+  `failed`, `cancelled`. **The key is the caller's own and it is the job**: asked twice, it is one job, and nothing goes out twice.
+- When a job ends, this element calls the caller's `POST /api/job-done { key }` — «look now», with no result in it; a lost call costs minutes.
+- An instrument is a line of `lib/jobs/tools.mjs`: `{ mail: { seats: 1, check, run } }`, its word the same as in the passport's `provides` (`npm run test:jobs` holds the two together). `check(input)` says in
+  words why an input cannot be taken. `run({ input, caller, key, kept, signal, keep, ready })` does the work: `ready(unixSeconds)` — when it means to be ready; the returned object is the result — `{ text }`
+  for words, `{ list: [{ title, price, when, url, party }] }` for several ways to choose from.
+- 🔒 The power may go off at any moment: a job is begun again with what it kept. So `keep({ sending: id })` BEFORE an act outside, and, begun again with `kept.sending`, first ask the outside world whether it
+  was done. A worker listens to `signal`.
+- `/api/jobs` stands in the card's `private` while there is no instrument; an instrument moves it to `doors` with a real sample of its input.
+
 ## Run on its own
 
 ```
