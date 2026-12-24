@@ -10,4 +10,4 @@ Built by the node's main agent; written here so that everybody sees the shape of
 
 ## Done when
 
-Two boxes of ours: a letter, an answer, an answer in the spam with unreadable words, a stranger who calls himself by a known name, a robot, the power off in the middle of sending. Samples: `lib/mail/mail.test.mjs` — 13 of 15 today; red are 9 (a letter goes twice after a broken line) and 12 (the second letter of one talk).
+Two boxes of ours: a letter, an answer, an answer in the spam with unreadable words, a stranger who calls himself by a known name, a robot, the power off in the middle of sending. Samples: `lib/mail/mail.test.mjs` — 15 of 15, a part of every build.
