@@ -88,6 +88,7 @@ const ALLOWED = new Map([
   ['app/api/menu/[lang]/route.ts', 'меню проекта'],
   ['app/api/jobs/route.ts', 'door jobs: a job for an instrument of this element (core step 1011-4)'],
   ['app/api/jobs/[key]/route.ts', 'one job of a caller: how it goes, stop it (core step 1011-4)'],
+  ['app/api/mailbox/route.ts', 'door mailbox: which box this caller writes from, and whether it is alive (core step 1011-7)'],
   ['app/api/revalidate/route.ts', 'перерисовать страницы'],
   ['app/[lang]/(protectedLayer)/admin/api/settings/app/route.ts', 'дверь виджета widget-dynamic-site-settings: свои настройки элемента (324-8, 422 — дверь в своей ветке)'],
   ['app/api/settings/changed/route.ts', 'сигнал CONFIG и «Дизайна»'],

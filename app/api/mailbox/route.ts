@@ -1,4 +1,4 @@
-// @api name the mailbox your letters go from, or ask whether it is alive
+// @api name the mailbox letters go from, or ask its state
 import { NextRequest, NextResponse } from "next/server"
 import { needNodeKey, nodeCaller, NO_STORE } from "@/lib/node-key"
 import { name, state } from "./mailbox.mjs"
