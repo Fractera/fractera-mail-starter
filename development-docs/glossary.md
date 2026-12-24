@@ -61,3 +61,33 @@ The person speaks by voice and in their own language: their word goes in the sec
 | **single project** | «единый проект», «один хозяин» | The node's mode for one owner: every element lives under the core's CONFIG (one header, footer, languages), one wallet — the node's, no Messenger section in the elements. The default. |
 | **app factory = integrator mode** | «завод приложений», «режим интегратора» | The node's mode for an integrator: one owner of the core (the node) gives many users ready elements that work as their own agents inside each user's own application. Each application has its own people (own accounts), its own settings; the user can add their own wallet and follow their own statistics. Lagrix calls this mode the **integrator mode**. |
 | **integrator** | «интегратор» | The owner of a node in the app factory mode. The reputation the applications earn in Lagrix belongs to the integrator for good: a user can never take it away. A user will be able to move their solution to their own server — planned, not built yet. |
+
+## Projects, matters, events — the words of proactive work (Roma, 2026-12-24, Telegram 4124, 4132–4138, 4177: approved word for word)
+
+“📁 **Проект** состоит из дел. «Питание и рецепты».
+📌 **Дело** состоит из событий, одного или нескольких. «Продукты на праздник».
+🗓 **Событие** занимает время, у него есть начало и конец. «Mercadona, 10:50–11:40». Оно назначено или ждёт назначения, двигается или закреплено, совмещается с другими или нет.
+⏭ **Ближайшее событие**: первое из событий дела, которое ещё впереди.
+🔔 **Напоминание**: событие без начала и конца. «Выключить чайник».
+⚡ **Действие**: что делается в событии. Цель, инструмент, результат, разрешение. Создаёт человек или ИИ.
+🎁 **Результат действия**: артефакт, ветки или ответ.
+🌿 **Развилка**: дело делится на ветки, в каждой свои события.
+🗺 **План дела**: все его события по порядку.”
+
+| Term | The person may say | What it means here |
+|---|---|---|
+| **project** | «проект», «раздел», «пункт карты» | Holds matters: an item of the Projects map in the Mini App. Not the node's «part of the project» (an element's birth answer). |
+| **matter** | «дело», «задача», «файл» | Holds events, one or several. It lives in a custom element; a native never keeps one. |
+| **event** | «событие», «шаг», «точка» | Takes time: a begin and an end. Set or waiting for its hour, movable or fixed, goes together with others or not. |
+| **nearest event** | «ближайшее», «следующий шаг» | The first event of the matter that is still ahead. |
+| **reminder** | «напомни», «чайник» | An event with no begin and no end. |
+| **action** | «действие», «пусть сделает» | What is done in an event: its aim, its instrument, its result, its permission. Made by the person or by the AI. |
+| **instrument** | «инструмент», «чем отправить» | What an action is done with: the mail, a site's form, WhatsApp, Telegram, the browser, the search on Google Maps, the web search, the person. Whom we write to is kept with the instrument of that talk (4159, 4167, 4173). |
+| **result of an action** | «что получилось» | An artifact, branches or an answer. |
+| **fork** | «развилка», «варианты» | The matter divides into branches, each with events of its own. |
+| **plan of a matter** | «план дела» | All its events in order. |
+| **record** | «запись», «история» | One line of the matter's history: found, decided, answered. Never an event. |
+
+Not said any more — to a person and in every text an agent reads: «план на сегодня», «дата дела»; «файл» and «задача» for a matter;
+«шаг» and «точка» for an event; «activity» for what takes time. The person may say any of them: understand it, answer with the word above.
+A native element is an INSTRUMENT of an action, or it plans events (Geochron): its doors, passport and card say these words.
