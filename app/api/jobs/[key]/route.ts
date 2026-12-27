@@ -11,13 +11,13 @@ type Ctx = { params: Promise<{ key: string }> }
 export async function GET(req: NextRequest, { params }: Ctx) {
   const caller = nodeCaller(req.headers.get("x-node-key"))
   if (!caller) return needNodeKey()
-  const { status, body } = jobs().look(nameOf(caller), (await params).key)
+  const { status, body } = await jobs().see(nameOf(caller), (await params).key)
   return NextResponse.json(body, { status, headers: NO_STORE })
 }
 
 export async function DELETE(req: NextRequest, { params }: Ctx) {
   const caller = nodeCaller(req.headers.get("x-node-key"))
   if (!caller) return needNodeKey()
-  const { status, body } = jobs().stop(nameOf(caller), (await params).key)
+  const me = nameOf(caller), { key } = await params, { status, body } = await jobs().see(me, key, jobs().stop(me, key))
   return NextResponse.json(body, { status, headers: NO_STORE })
 }

@@ -106,7 +106,7 @@ is live, reload the page" — or, if the command failed, "it will appear within 
 (`.claude/node-knowledge/cloudflare-connection.md`) are served from that copy, made at the last «Accept»/«Deploy» or «Update copies» on the core's
 «Domain activation»; `pages:refresh` changes this computer only. Compare `curl` of `127.0.0.1:<port>` with the public address;
 tell the person: the change is on the computer, visitors see it after «Deploy» or «Update copies». ✗ 2026-10-07: the menu
-changed at 127.0.0.1, roman.throughsongs.com kept the old one.
+changed at 127.0.0.1, site.example.com kept the old one.
 
 🛑 **Except when the page needs new code** (a new widget, a new section): the data on disk reaches the live site by itself within
 five minutes, the code only after «Deploy» — in between the live page loses that part. Say it in the plan, do not run

@@ -76,6 +76,8 @@ async function checkMinute(minute: Date) {
     lastOn = on
   }
   if (!on) return
+  // step 2.6: whose mailbox is it time to look into (every ten minutes, no box — nothing is opened); it does not hold the clock
+  void import("../mail/clock.mjs").then((m) => m.tick()).catch((e) => console.warn(`[mail] the clock: ${(e as Error).name}`))
   const plan = readPlan()
   if (!plan) return
   const ran = ranSlots()

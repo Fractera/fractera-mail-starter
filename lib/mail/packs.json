@@ -1,0 +1,329 @@
+{
+ "what": "The inputs and the answers of the two packs of part 2, `mail-gate` (the entry) and `mail-route` (the router), POST /api/agents/decide { pack, input } → { ok, decision }. Written by the core, changed by the core alone.",
+ "version": 2,
+ "law": [
+  "`input` is byte for byte what the mail builds out of `given`; the core benches its packs on inputs built by the same rule.",
+  "What a letter does not say is left out of the answer, never null and never an empty string; `numbers` and `rules` are always there.",
+  "A letter the answer does not name, or names twice, is owed: it is asked once more alone, then it waits for the next look.",
+  "The core that does not know a pack answers `reason: \"pack\"`: the letters wait, nothing goes the old way.",
+  "The model of a pack is chosen in the core; no side names it.",
+  "JUNK IS SAID TWICE (version 2). What is called junk nobody reads, and the entry errs by chance, about once in a hundred, every time in another letter. So the letters its first answer calls `junk` with `sure: true` go in once more: an input of the same form, among themselves, the last first, never beside the others. Both said junk and were sure: junk. Else: a letter with `sure: false`, its `urgent` out of the second answer. `secret` is true when one of the two said it. Until both have spoken the letter is not sorted and nothing is written: a power cut or the limit between them, and it is asked from the beginning. A second answer that does not name a letter leaves it a letter."
+ ],
+ "fields": {
+  "mail-gate": {
+   "own": "the words by which the entry found what is theirs: for the model alone, the mail drops it, writes it nowhere and tells it nobody",
+   "kind": "letter | junk",
+   "secret": "a password, a key or a one-time code can still be read in it",
+   "urgent": "the next morning is too late; asked for only while the router is silent",
+   "sure": "false: it goes to the router as a letter"
+  },
+  "mail-route": {
+   "about": "a noun phrase, up to 60",
+   "gist": "one sentence, up to 160",
+   "firm": "up to 60",
+   "place": "up to 120",
+   "numbers": "[{ kind: order | invoice | booking | parcel, value }], up to 3",
+   "case": "it takes several steps and not one answer",
+   "matter": "{ id: a line of MATTERS, why up to 80, sure }",
+   "language": "two letters, the language of the letter itself; the mail keeps it when the contract of the doors names it",
+   "rest": "`topic`, `state`, `request`, `urgent`, `term`, `amount`, `proof`, `sure`, `rules` as `mail-sort` has them"
+  }
+ },
+ "examples": [
+  {
+   "pack": "mail-gate",
+   "name": "four letters of one look",
+   "decision": {
+    "letters": [
+     {
+      "n": 1,
+      "kind": "letter",
+      "secret": false,
+      "urgent": false,
+      "sure": true
+     },
+     {
+      "n": 2,
+      "kind": "junk",
+      "secret": false,
+      "urgent": false,
+      "sure": true
+     },
+     {
+      "n": 3,
+      "kind": "letter",
+      "secret": true,
+      "urgent": false,
+      "sure": true
+     },
+     {
+      "n": 4,
+      "kind": "letter",
+      "secret": false,
+      "urgent": false,
+      "sure": true
+     }
+    ]
+   },
+   "note": "BULK is a fact, never a verdict: the bank is a letter. 3: the lock did not know this password, the entry did: the letter is closed and goes no further. 4: what the lock hid is no secret any more, a door code is none.",
+   "given": {
+    "letters": [
+     {
+      "from": {
+       "name": "Banco Norte",
+       "address": "avisos@banconorte.example"
+      },
+      "at": "2026-12-26",
+      "subject": "Su tarjeta caduca en enero",
+      "bulk": true,
+      "text": "Estimada Anna:\n\nsu tarjeta caduca el 31 de enero. Recoja la nueva en su oficina antes del 15 de enero."
+     },
+     {
+      "from": {
+       "name": "Zara",
+       "address": "news@zara.example"
+      },
+      "at": "2026-12-26",
+      "subject": "Rebajas de invierno",
+      "bulk": true,
+      "text": "-30 % en abrigos hasta el domingo. [link zara.example]"
+     },
+     {
+      "from": {
+       "name": "Клуб «Берег»",
+       "address": "club@bereg.example"
+      },
+      "at": "2026-12-26",
+      "subject": "Вход в личный кабинет",
+      "bulk": false,
+      "text": "Для входа назовите слово апельсин и год вашего рождения."
+     },
+     {
+      "from": {
+       "name": "Marina Apartamentos",
+       "address": "hola@marina.example"
+      },
+      "at": "2026-12-25",
+      "subject": "Su llegada",
+      "bulk": false,
+      "files": [
+       "plano.pdf"
+      ],
+      "text": "Le esperamos el 3 de enero desde las 15:00. Código de la puerta 4821. Wi-Fi Casa-Sol, contraseña [hidden]."
+     }
+    ],
+    "head": {
+     "day": "2026-12-26"
+    }
+   },
+   "input": "DAY 2026-12-26\nLETTERS 4\n=== 1 ===\nFROM Banco Norte <avisos@banconorte.example>\nAT 2026-12-26\nSUBJECT Su tarjeta caduca en enero\nBULK yes\n| Estimada Anna:\n| su tarjeta caduca el 31 de enero. Recoja la nueva en su oficina antes del 15 de enero.\n=== 2 ===\nFROM Zara <news@zara.example>\nAT 2026-12-26\nSUBJECT Rebajas de invierno\nBULK yes\n| -30 % en abrigos hasta el domingo. [link zara.example]\n=== 3 ===\nFROM Клуб «Берег» <club@bereg.example>\nAT 2026-12-26\nSUBJECT Вход в личный кабинет\nBULK no\n| Для входа назовите слово апельсин и год вашего рождения.\n=== 4 ===\nFROM Marina Apartamentos <hola@marina.example>\nAT 2026-12-25\nSUBJECT Su llegada\nBULK no\nFILES plano.pdf\n| Le esperamos el 3 de enero desde las 15:00. Código de la puerta 4821. Wi-Fi Casa-Sol, contraseña [hidden].\n=== END ==="
+  },
+  {
+   "pack": "mail-gate",
+   "name": "one letter alone",
+   "decision": {
+    "letters": [
+     {
+      "n": 1,
+      "kind": "junk",
+      "secret": false,
+      "urgent": false,
+      "sure": true
+     }
+    ]
+   },
+   "given": {
+    "letters": [
+     {
+      "from": {
+       "name": "Zara",
+       "address": "news@zara.example"
+      },
+      "at": "2026-12-26",
+      "subject": "Rebajas de invierno",
+      "bulk": true,
+      "text": "-30 % en abrigos hasta el domingo. [link zara.example]"
+     }
+    ],
+    "head": {
+     "day": "2026-12-26"
+    }
+   },
+   "input": "DAY 2026-12-26\nLETTERS 1\n=== 1 ===\nFROM Zara <news@zara.example>\nAT 2026-12-26\nSUBJECT Rebajas de invierno\nBULK yes\n| -30 % en abrigos hasta el domingo. [link zara.example]\n=== END ==="
+  },
+  {
+   "pack": "mail-route",
+   "name": "two letters without a matter",
+   "decision": {
+    "letters": [
+     {
+      "n": 1,
+      "topic": "shopping",
+      "state": "act",
+      "request": false,
+      "urgent": false,
+      "case": false,
+      "about": "Доска для комода",
+      "gist": "Заказ готов, забрать до 4 января",
+      "firm": "Maderas Norte",
+      "term": "2027-01-04",
+      "place": "Calle del Puerto 12, Santa Cruz",
+      "numbers": [
+       {
+        "kind": "order",
+        "value": "MN-20418"
+       }
+      ],
+      "proof": "Puede recogerlo hasta el 4 de enero",
+      "sure": true,
+      "rules": [],
+      "matter": {
+       "id": "m1",
+       "why": "в письме доска для комода",
+       "sure": false
+      },
+      "language": "es"
+     },
+     {
+      "n": 2,
+      "topic": "home",
+      "state": "act",
+      "request": true,
+      "urgent": false,
+      "case": true,
+      "about": "Течёт кран на кухне",
+      "gist": "Просит найти сантехника и договориться о дне до 5 января",
+      "term": "2027-01-05",
+      "numbers": [],
+      "proof": "договорись с ним о дне",
+      "sure": true,
+      "rules": [],
+      "language": "ru"
+     }
+    ]
+   },
+   "note": "What the letter does not say is left out: firm, term, amount, place, matter. `m1` is the number of a line of MATTERS, the mail turns it into the `ref` of the HQ.",
+   "given": {
+    "letters": [
+     {
+      "from": {
+       "name": "Maderas Norte",
+       "address": "pedidos@maderas-norte.example"
+      },
+      "at": "2026-12-26",
+      "subject": "Pedido MN-20418",
+      "files": [
+       "pedido-MN-20418.pdf"
+      ],
+      "text": "Su tablero para la cómoda está listo. Puede recogerlo hasta el 4 de enero en Calle del Puerto 12, Santa Cruz."
+     },
+     {
+      "from": {
+       "name": "Наталья Вега",
+       "address": "natalia.vega@example.com"
+      },
+      "at": "2026-12-26",
+      "subject": "Кран",
+      "text": "Анна, привет! У нас течёт кран на кухне. Найди, пожалуйста, сантехника и договорись с ним о дне, лучше до 5 января."
+     }
+    ],
+    "head": {
+     "day": "2026-12-26",
+     "lang": "ru",
+     "topics": [
+      "c1=Теннис"
+     ],
+     "rules": [
+      "r1=Счета: Всё, что касается счетов и оплаты"
+     ],
+     "asked": [
+      "2026-12-25 form muebles-sur.example, Мебель Юг: починить ящик комода, цена и день"
+     ],
+     "matters": [
+      "Ремонт комода · Pedro Santana, Lucía · выбрать мастера",
+      "Поездка на Лансароте · отель Marina · заезд 3 января"
+     ]
+    }
+   },
+   "input": "DAY 2026-12-26\nWORDS Russian\nTOPICS family, home, money, health, work, travel, shopping, mailings, c1=Теннис\nRULES 1\nr1=Счета: Всё, что касается счетов и оплаты\nASKED 1\n2026-12-25 form muebles-sur.example, Мебель Юг: починить ящик комода, цена и день\nMATTERS 2\nm1=Ремонт комода · Pedro Santana, Lucía · выбрать мастера\nm2=Поездка на Лансароте · отель Marina · заезд 3 января\nLETTERS 2\n=== 1 ===\nFROM Maderas Norte <pedidos@maderas-norte.example>\nAT 2026-12-26\nSUBJECT Pedido MN-20418\nFILES pedido-MN-20418.pdf\n| Su tablero para la cómoda está listo. Puede recogerlo hasta el 4 de enero en Calle del Puerto 12, Santa Cruz.\n=== 2 ===\nFROM Наталья Вега <natalia.vega@example.com>\nAT 2026-12-26\nSUBJECT Кран\n| Анна, привет! У нас течёт кран на кухне. Найди, пожалуйста, сантехника и договорись с ним о дне, лучше до 5 января.\n=== END ===\nEvery \"about\", \"gist\" and \"why\" in Russian."
+  },
+  {
+   "pack": "mail-route",
+   "name": "a talk whose matter is known, one of its letters is the person’s own",
+   "decision": {
+    "letters": [
+     {
+      "n": 1,
+      "topic": "home",
+      "state": "wait_me",
+      "request": true,
+      "urgent": false,
+      "case": false,
+      "about": "Ремонт комода",
+      "gist": "Берёт 180 € за всё, предлагает четверг 2 января",
+      "term": "2027-01-02",
+      "amount": "180 €",
+      "numbers": [],
+      "proof": "¿Le va bien el jueves 2 de enero?",
+      "sure": true,
+      "rules": [],
+      "language": "es"
+     },
+     {
+      "n": 2,
+      "topic": "home",
+      "state": "wait_them",
+      "request": false,
+      "urgent": false,
+      "case": false,
+      "about": "Ремонт комода",
+      "gist": "Согласились на четверг",
+      "numbers": [],
+      "proof": "el jueves nos va bien",
+      "sure": true,
+      "rules": [],
+      "language": "es"
+     }
+    ]
+   },
+   "note": "With OURS nobody guesses: `matter` is left out. No RULES, no ASKED: the lines are not there at all.",
+   "given": {
+    "letters": [
+     {
+      "from": {
+       "name": "Pedro Santana",
+       "address": "pedro@carpinteria-santana.example"
+      },
+      "at": "2026-12-26",
+      "subject": "Re: Reparación de una cómoda",
+      "ours": "Спрашиваем цену и день ремонта комода",
+      "text": "Son 180 € por todo. ¿Le va bien el jueves 2 de enero?"
+     },
+     {
+      "from": {
+       "name": "Анна",
+       "address": "anna.example@gmail.com"
+      },
+      "at": "2026-12-26",
+      "subject": "Re: Reparación de una cómoda",
+      "own": "pedro@carpinteria-santana.example",
+      "ours": "",
+      "text": "Sí, el jueves nos va bien. Gracias."
+     }
+    ],
+    "head": {
+     "day": "2026-12-26",
+     "lang": "ru",
+     "topics": [],
+     "rules": [],
+     "asked": [],
+     "matters": [
+      "Ремонт комода · Pedro Santana, Lucía · выбрать мастера",
+      "Поездка на Лансароте · отель Marina · заезд 3 января"
+     ]
+    }
+   },
+   "input": "DAY 2026-12-26\nWORDS Russian\nTOPICS family, home, money, health, work, travel, shopping, mailings\nMATTERS 2\nm1=Ремонт комода · Pedro Santana, Lucía · выбрать мастера\nm2=Поездка на Лансароте · отель Marina · заезд 3 января\nLETTERS 2\n=== 1 ===\nFROM Pedro Santana <pedro@carpinteria-santana.example>\nAT 2026-12-26\nSUBJECT Re: Reparación de una cómoda\nOURS Спрашиваем цену и день ремонта комода\n| Son 180 € por todo. ¿Le va bien el jueves 2 de enero?\n=== 2 ===\nFROM Анна <anna.example@gmail.com>\nAT 2026-12-26\nSUBJECT Re: Reparación de una cómoda\nOWN to pedro@carpinteria-santana.example\nOURS\n| Sí, el jueves nos va bien. Gracias.\n=== END ===\nEvery \"about\", \"gist\" and \"why\" in Russian."
+  }
+ ]
+}

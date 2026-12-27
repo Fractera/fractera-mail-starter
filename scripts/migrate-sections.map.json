@@ -253,7 +253,7 @@
       "нижний блок с информации"
     ],
     "files": [
-      "components/block-highlight/"
+      "components/block-highlight/", "lib/mail/examples.json"
     ]
   },
   "skip": [

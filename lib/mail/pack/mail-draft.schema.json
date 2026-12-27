@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["language", "text", "meaning", "day", "lines", "ask"],
+  "properties": {
+    "language": { "type": "string" },
+    "text": { "type": "string" },
+    "meaning": { "type": "string" },
+    "day": { "type": "string" },
+    "lines": { "type": "array", "items": { "type": "integer" } },
+    "ask": { "type": "string" }
+  }
+}

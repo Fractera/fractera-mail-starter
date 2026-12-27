@@ -1,10 +1,10 @@
 {
   "id": "mail",
-  "name": "Fractera Mail",
-  "shortDescription": "Letters of a person from their own mailbox, and the answers to them, out of the spam too.",
-  "longDescription": "The mail of a node. An element that carries a person's matter asks it to write to people: one letter to each, from the element's own mailbox, with no list of the others. While the matter waits, every question «how is my letter» is a look at the box, the spam folder too; an answer is recognised by code — by our letter's number, by the correspondent's own address, by a sender the mail server proved. A letter that only may be an answer is shown to the person and applied to nothing. It keeps no copy of the box, opens no link and never sends a letter twice.",
-  "accepts": "POST /api/jobs { tool: \"mail\", key, input: { to: [{ address }], subject, text }, answers?, lang? }; POST /api/mailbox { address, name?, imap?, smtp? }",
-  "returns": "The job: its state, `items` — the answers { id, from, to, name, text, at, spam }, `looked` — when the box was last read; the mailbox: whether both its servers let us in this minute",
+  "name": "Mail",
+  "shortDescription": "A person's own mailbox for the elements of the node: topics, the letters of a day, answers to questions, rules and groups, a draft and the sending of a reply.",
+  "longDescription": "",
+  "accepts": "A mailbox's address and the day to read from; senders not to read; corrections; a rule in the person's words; what they asked elsewhere; the words of a reply and the text they allowed. The password only by the core's window.",
+  "returns": "The state of the box and why it is closed; the mail by topics, states and rules; correspondences with the gist, a day, a sum; one day, a letter, an answer; a draft, when it went. By itself, to the caller's door: the digest, urgent letters, new letters of a rule.",
   "designSkill": "impeccable",
   "isFracteraArchitecture": true,
   "framework": "next",
@@ -12,7 +12,7 @@
   "visibility": "node",
   "network": {
     "a2a": false,
-    "why": "It writes from a person's own mailbox in their name: only the elements of their own project may ask for that"
+    "why": "Not built to serve outside agents yet: its author sets true, with the reason, once its doors are made for the Lagrix network"
   },
   "calls": [
     "auth",
@@ -28,9 +28,11 @@
   "power": {
     "default": "on",
     "switch": "manual",
-    "wakeOnCall": true
+    "wakeOnCall": false
   },
   "provides": [
-    "mail"
+    "mailbox",
+    "mail",
+    "mail-reply"
   ]
 }

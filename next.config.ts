@@ -18,12 +18,12 @@ const nextConfig: NextConfig = {
   outputFileTracingRoot: root,
   // 314-2: данные страниц (JSON дерева) едут в standalone-сборку — запасной источник, когда `ELEMENT_DIR` не задан.
   outputFileTracingIncludes: {
-    '/**': ['./app/**/_data/*.json', './app/**/_pages/**/*.json'],
+    '/**': ['./app/**/_data/*.json', './app/**/_data/*.md', './app/**/_pages/**/*.json'],
     // 458-3: шрифт сниппетов читается с диска (lib/snippet/render.mjs), сборщик сам его не находит.
     '/[lang]/**': ['./node_modules/@fontsource/inter/files/inter-*-normal.woff'],
   },
   turbopack: { root },
-  serverExternalPackages: ["better-sqlite3"],
+  serverExternalPackages: ["better-sqlite3", "imapflow", "nodemailer"],
 
   // Old addresses live in other people's bookmarks: they answer with a permanent
   // redirect, not a 404.

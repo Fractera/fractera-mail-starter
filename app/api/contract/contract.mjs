@@ -1,0 +1,149 @@
+// The work of the door GET /api/contract: an example of every body and every answer, for whoever draws the screens. Everything here is made up. `npm run test:mail-contract` holds these examples to what
+// the doors really answer and to the tables of README.md, field by field.
+import { MAILBOX_KEY } from '../../../lib/callers/mailbox-key.mjs'
+import { sendWords } from '../../../lib/mail/words.mjs'
+
+const { older: OLDER, later: LATER } = sendWords('ru').mail
+
+const key = { ...MAILBOX_KEY }, page = 'https://myaccount.google.com/apppasswords', T = 1798189200
+const settings = { on: true, gmailLabels: true, urgentNow: true, digest: { on: true, at: '08:00' }, spamOut: false, name: 'Анна', notYet: ['spamOut'] }
+const reason = (code, title, why, more = {}) => ({ code, title, why, at: T, ...more, sure: code !== 'no_app_passwords' })
+const reasons = [
+  reason('password_revoked', 'Google отозвал пароль', 'Так бывает после смены пароля. Создайте новый'), reason('password_wrong', 'Обычный пароль не подходит', 'Нужен пароль приложения, покажу, где взять'),
+  reason('no_app_passwords', 'Похоже, у этой почты нет паролей приложений', 'Так бывает у рабочих и школьных аккаунтов. Спросите администратора или подключите личный Gmail'),
+  reason('server_silent', 'Google не отвечает', 'Попробую ещё раз через 5 минут', { retryAt: T + 300 }), reason('model_limit', 'Лимит Claude исчерпан', 'Письма собираю, прочту после 15:00', { until: T + 6000 }),
+  reason('model_unavailable', 'Claude сейчас недоступен', 'Письма собираю, прочту, когда он ответит'), reason('off_by_you', 'Почту отключили вы', 'Включите, и я продолжу'),
+]
+const box = {
+  ok: true, state: 'working', hold: false, box: { id: 'k7m2qa', address: 'anna.example@gmail.com', name: 'Анна', provider: 'Gmail', account: 'personal', passwordPage: page }, password: true, key, reader: 'claude', consentAt: T - 90_000, looked: T, next: T + 600,
+  first: { since: '2026-12-15', total: 214, done: 214, ended: T - 80_000, letters: 214, mailings: 171, notices: 0, access: 2, important: 6, rest: 35 }, trial: null, left: null, reasons: [], settings, counts: { closed: 2, rules: 5 }, boxesMax: 1,
+}
+const closed = { ok: true, list: [{ id: '9f2c11ab', kind: 'domain', value: '@banco.example', name: 'Мой банк', on: true, closedAt: T - 86_400, count: 3 }, { id: '77d0e4c2', kind: 'address', value: 'citas@clinica.example', name: 'Клиника', on: true, closedAt: T - 86_400, count: 1 }, { id: '1b6a90fe', kind: 'folder', value: 'Личное', name: 'Личное', on: false, closedAt: T - 50_000, count: 0 }] }
+const topic = (id, name, threads, letters, line, own = false) => ({ id, name, own, threads, letters, line })
+const topics = {
+  ok: true, since: '2026-12-15', letters: 214, gmailLabels: true, states: { wait_me: 3, wait_them: 2, act: 2, know: 5, noise: 171 },
+  topics: [topic('family', 'Семья и школа', 2, 5, 'Собрание 12 января, ждут ответа'), topic('home', 'Дом', 3, 9, 'Ремонт комода: ответили трое'), topic('money', 'Деньги', 1, 1, 'Счёт за воду, 38,20 €'), topic('mailings', 'Рассылки', 168, 171, 'Отсеяны, открывать не нужно'), topic('c1', 'Теннис', 0, 0, null, true)], unsure: 1,
+}
+const thread = { id: 'k7m2qa-1798189200000000001', letter: 'k7m2qa-1798189200000000031', who: 'Colegio Sur', address: 'secretaria@colegiosur.example', line: 'Собрание 12 января, ждут ответа', topic: 'family', state: 'wait_me', request: true, urgent: false, term: '2027-01-12', amount: null, sure: true, by: 'model', letters: 2, at: T, spam: false, files: ['programa.pdf'] }
+const threads = { ok: true, list: [thread, { ...thread, id: 'k7m2qa-1798189200000000002', who: 'Aguas del Sur', address: 'facturas@aguasdelsur.example', line: 'Счёт за воду, 38,20 €', topic: 'money', state: 'know', request: false, term: '2027-01-05', amount: '38,20 €', letters: 1, files: [] }], next: '1798189200.k7m2qa-1798189200000000002' }
+const refusal = (status, error, why, more = {}) => ({ status, body: { ok: false, error, why, ...more } })
+const NO_KEY = { status: 401, body: { error: 'bad_key', reason: "send the node key or your element's own key in the X-Node-Key header" } }, NO_BOX = refusal(404, 'no_box', 'почтовый ящик ещё не подключён'), NO_PASSWORD = refusal(412, 'no_password', 'ящик ждёт пароль: введите его в защищённом окне', { key })
+/** The door of jobs is one for every instrument of a node: its refusal says `reason`, not `why`. */
+const job = (status, error, reason) => ({ status, body: { ok: false, error, reason } })
+const bad = (x) => refusal(422, 'bad_input', `это не подходит: ${x}`)
+
+/** Of a letter the lock closed: the line is ours; `closedCard.record` says who and when alone. */
+const nothing = { language: null, firm: null, about: null, gist: null, text: null, topic: null, state: null, request: null, case: null, term: null, amount: null, sum: null, currency: null, place: null, numbers: [], files: [], urgent: false, sure: null }
+const closedCard = { ...thread, id: 'k7m2qa-1798189200000000006', letter: 'k7m2qa-1798189200000000006', who: 'Banco Norte', address: 'avisos@banconorte.example', line: 'Данные для входа', topic: null, state: 'know', request: false, term: null, sure: null, by: 'code', letters: 1, files: [], kind: 'access',
+  record: { id: 'k7m2qa-1798189200000000006', thread: 'k7m2qa-1798189200000000006', mine: false, at: T, from: { address: 'avisos@banconorte.example', name: 'Banco Norte', proven: true }, to: ['anna.example@gmail.com'], kind: 'access', who: 'Banco Norte', ...nothing, spam: false, gmail: 'https://mail.google.com/mail/u/0/#all/18f4a2b3c4d5e600' } }
+const day = { ok: true, day: '2026-12-26', since: '2026-12-15', letters: 19, total: 214, sorting: 1, waiting: [thread], done: [{ ...thread, id: 'k7m2qa-1798189200000000003', state: 'wait_them', did: 'answered', doneAt: T + 9120 }], rest: [{ ...thread, id: 'k7m2qa-1798189200000000002', state: 'know', request: false }, closedCard], quiet: { mailings: 12, notices: 0, closed: 1 }, more: { waiting: 0, done: 0, rest: 0 }, left: null }
+/** The record of one letter: what `here` tells of it, `mail-find` and `mail-letter` give. No word of the letter stands in it. */
+const record = { id: thread.letter, thread: thread.id, mine: false, at: T, from: { address: thread.address, name: thread.who, proven: true }, to: ['anna.example@gmail.com'], kind: 'letter', language: 'es', who: thread.who, firm: null, about: null, gist: thread.line, text: `${thread.who}. ${thread.line}.`, topic: thread.topic, state: thread.state, request: true, case: null, term: thread.term, amount: null, sum: null, currency: null, place: null, numbers: [], files: [{ name: 'programa.pdf', kind: 'pdf', size: 48_213 }], urgent: false, spam: false, sure: true, gmail: 'https://mail.google.com/mail/u/0/#all/18f4a2b3c4d5e6f7' }
+/** Every card, wherever it stands in this answer, has `kind` and `record`: the newest letter of its talk, as `mail-find` gives it. Put here in one place, so that no example of a card is left without them. */
+const isCard = (v) => typeof v.letter === 'string' && 'by' in v && 'letters' in v
+const recordOn = (c) => ({ ...record, id: c.letter, thread: c.id, at: c.at, from: { address: c.address, name: c.who, proven: true }, who: c.who, gist: c.line, text: `${c.who}. ${c.line}.`, topic: c.topic, state: c.state, request: c.request, term: c.term, amount: c.amount, ...(c.amount ? { sum: 38.2, currency: 'EUR' } : {}), files: c.files.map((name) => ({ name, kind: 'pdf', size: 48_213 })), urgent: c.urgent })
+const whole = (v) => (Array.isArray(v) ? v.map(whole) : v && typeof v === 'object' ? { ...Object.fromEntries(Object.entries(v).map(([k, x]) => [k, whole(x)])), ...(isCard(v) ? { kind: v.kind ?? 'letter', record: v.record ?? recordOn(v) } : {}) } : v)
+/** The two that stand at many doors: the node's base is silent — every door of the mail; the box is connected and nothing is read yet — those that open it or think. `contract.test.mjs` asks each door. */
+const STORE = refusal(503, 'store_silent', 'хранилище вашего узла не отвечает: ничего не потеряно, попробуйте ещё раз через минуту'), HOLD = refusal(412, 'hold', 'ящик подключён, но писем я пока не читаю: их разбор ещё готовится')
+const GONE = refusal(404, 'gone', 'этого письма больше нет в ящике')
+const letter = { ok: true, card: thread, record, letters: [{ id: 'k7m2qa-1798189200000000031', mine: false, from: 'Colegio Sur', address: thread.address, at: T, text: 'Estimadas familias: la reunión será el 12 de enero.', cut: false, files: ['programa.pdf'], spam: false }], gmail: record.gmail }, { card: _, ...one } = letter
+/** A letter the lock closed: who, when and the way to Gmail; on a card the words are ours. With a day or a question beside the secret it waits for the person. */
+const access = { ...one, record: { ...record, kind: 'access', language: null, gist: null, text: null, topic: null, state: null, request: null, term: null, files: [], sure: null }, letters: [{ ...one.letters[0], text: null, files: [] }] }
+const asked = { ok: true, kind: 'found', answer: '**Colegio Sur** зовёт на собрание 12 января и ждёт ответа.', letters: [thread], source: 'Из письма: Colegio Sur, сегодня в 11:48', looked: { from: '2026-12-26', to: '2026-12-26', letters: 19, gmail: false }, did: [], orders: [], order: null }
+const OFF = refusal(412, 'off', 'почту отключили вы: включите, и я продолжу'), SILENT = refusal(503, 'server_silent', 'Google не отвечает. Попробуйте ещё раз через несколько минут')
+
+/** The rules of the mail and their groups (step 6). A rule carries the same fields in every answer; «offers» has one more, `phrase`. */
+const rule = {
+  asked: { id: 'asked', fixed: true, ready: true, name: 'Ответы на мои запросы', text: 'Письма, которых я жду: ответы на запросы из проектов, на заявки с сайтов, на сообщения из Google Карт, мессенджеров и других сервисов.', label: { name: 'Рабочие', color: 'red' }, chat: true, letters: 12, unread: 5, at: T - 90_000 },
+  offers: { id: 'offers', fixed: false, ready: true, name: 'Рассылки и офферы', text: 'Реклама, скидки и новости магазинов. Собираю вместе и говорю одной фразой.', label: { name: 'Офферы', color: 'grey' }, chat: false, letters: 34, unread: 12, phrase: 'Срочного нет, две со скидками', at: T - 90_000 },
+  own: { id: 'r1', fixed: false, ready: false, name: 'Семья и друзья', text: 'Все письма от семьи и переписка с друзьями', label: { name: 'Личные', color: 'orange' }, chat: true, letters: 7, unread: 1, at: T },
+}
+const draft = { id: '9f2c11ab77d0', name: rule.own.name, letters: 'От семьи и друзей', text: rule.own.text, label: rule.own.label, chat: true }
+const offer = { id: 'k7m2qa-1798189200000000035', thread: 'k7m2qa-1798189200000000005', from: 'Zara', address: 'news@zara.example', subject: 'Rebajas', line: 'Скидки до 40 % на зимнее', until: '2027-01-06', at: T, unread: true }
+/** The trial of a box on hold (steps 9.6, 9.7), by the examples of the core: offered, under way, ready, ended. */
+const never = { ok: true, state: 'waiting', total: null, done: 0, trouble: null, until: null, counts: null, answered: null, list: [], next: null }
+const tried = (n, x) => ({ id: `k7m2qa-185000100000000020${n}`, thread: `k7m2qa-185000100000000020${n}`, ...x, wrong: x.wrong ?? null, gmail: `https://mail.google.com/mail/u/0/#all/19ac861b971e10c${n}` })
+const judged = { counts: { letters: 9, alive: 6, junk: 1, access: 0, doubtful: 2, wrong: 0 }, answered: { letters: 3, lost: 1 } }
+const trial = {
+  waiting: never, running: { ...never, state: 'running', total: 9, done: 4, trouble: 'Лимит Claude исчерпан. Продолжу сам после 15:00' }, over: { ...never, state: 'ended', total: 9, done: 9, ...judged },
+  ready: { ...never, state: 'ready', total: 9, done: 9, until: T + 3 * 86_400, ...judged, list: [
+    tried(1, { part: 'lost', kind: 'junk', from: 'Academia Norte', address: 'cursos@academia-norte.example', subject: 'Plazas para enero', line: null, state: null, at: T - 9000, why: 'you_answered_it', whyText: 'Вы на него отвечали', wrong: true }),
+    tried(3, { part: 'doubtful', kind: 'junk', from: 'Clínica Mar', address: 'citas@clinica-mar.example', subject: 'Cambio de horario en enero', line: null, state: null, at: T - 4000, why: 'no_header_yet_junk', whyText: 'Пометки рассылки в письме нет, а модель сочла его рассылкой' }),
+    tried(2, { part: 'doubtful', kind: 'letter', from: 'Иван, сантехник', address: 'ivan@fontanero.example', subject: 'Кран на кухне', line: 'Могу прийти в пятницу утром', state: 'wait_me', at: T - 5000, why: 'unsure', whyText: 'Модель на входе сомневалась' }),
+    tried(7, { part: 'junk', kind: 'junk', from: 'Zara', address: 'news@zara.example', subject: 'Rebajas de invierno: -30%', line: null, state: null, at: T - 6000, why: null, whyText: null })] },
+}
+const colours = ({ id, label }) => ({ id, name: label.name, color: label.color })
+
+/** What this element says by itself, at the caller's own door (step 4): the hours and the facts are ours, the words to the person are the caller's. */
+const took = { said: { ok: true, said: true }, already: { ok: true, said: false, why: 'already' }, nobody: { ok: true, said: false, why: 'nobody' } }
+const urgentCard = { ...thread, id: 'k7m2qa-1798189200000000004', state: 'act', urgent: true, line: '27 декабря с 9:00 до 18:00 без воды', term: '2026-12-27' }
+const words = [
+  { door: '/api/mail-word', method: 'POST', kind: 'digest', body: { kind: 'digest', day: '2026-12-27', from: 1798272000, to: 1798358400, letters: 44, rest: 28, closed: [{ name: 'Мой банк', count: 1 }], offers: { unread: 12, phrase: 'Срочного нет, две со скидками' }, waiting: [urgentCard, thread], waitingAll: 2, due: [{ ...thread, id: 'k7m2qa-1798189200000000002', state: 'know', request: false, term: '2026-12-28', amount: '38,20 €' }], urgent: [urgentCard.id], counted: { waitingAll: [urgentCard.letter, thread.letter], rest: ['k7m2qa-1798189200000000041'] } }, answers: took },
+  { door: '/api/mail-word', method: 'POST', kind: 'urgent', body: { kind: 'urgent', letters: [{ ...urgentCard, proven: true, links: false }] }, answers: took },
+  { door: '/api/mail-word', method: 'POST', kind: 'settled', body: { kind: 'settled', letters: [{ ...urgentCard, state: 'wait_them', urgent: false, did: 'answered', doneAt: 1798207920 }] }, answers: took },
+  { door: '/api/mail-word', method: 'POST', kind: 'group', body: { kind: 'group', rule: colours(rule.own), unread: 5, last: thread, at: T + 600, counted: { unread: [thread.letter] } }, bodies: { offers: { kind: 'group', rule: colours(rule.offers), unread: 12, phrase: rule.offers.phrase, last: { ...thread, id: offer.thread, who: offer.from, address: offer.address, line: offer.line, topic: 'mailings', state: 'noise', request: false, term: null, by: 'rule', letters: 1, files: [] }, at: 1798358400, counted: { unread: [offer.id] } }, read: { kind: 'group', rule: colours(rule.own), unread: 0, readAt: T + 1200 } }, answers: took },
+]
+
+export const CONTRACT = {
+  ok: true, part: 4, header: 'X-Node-Key', lang: 'lang in the body or in the query: ru or en, anything else is en', window: { door: 'POST /api/node/my-keys of the core', body: { ...key, lang: 'ru', link: true } },
+  words: whole(words), reasons, states: ['none', 'no_password', 'first_pass', 'working', 'trouble', 'off'],
+  doors: whole([
+    { door: '/api/mailbox', method: 'GET', query: { lang: 'ru' }, answer: box, answers: { none: { ok: true, state: 'none', password: false, key, reader: 'claude', reasons: [], boxesMax: 1 }, off: { ...box, state: 'off', password: false, next: null, settings: { ...settings, on: false }, reasons: [reasons.at(-1)] }, trouble: { ...box, state: 'trouble', next: T + 300, reasons: [reasons[3]] }, limit: { ...box, state: 'trouble', reasons: [reasons[4]] }, left: { ...box, left: { letters: 140, title: 'Ещё не прочитано писем: 140', why: 'Читаю до 60 за раз и до 300 в день, сначала самые новые' } } }, refusals: [NO_KEY, STORE] },
+    { door: '/api/mailbox', method: 'POST', body: { address: 'anna.example@gmail.com', since: '2026-12-15', lang: 'ru', consent: true, name: 'Анна', imap: { host: 'imap.example.com', port: 993 } }, optional: ['name', 'imap'], answer: { ...box, state: 'first_pass', looked: null, check: { signedIn: true, folders: 2, ms: 840 } }, refusals: [NO_KEY, STORE, refusal(422, 'no_consent', 'ничего не начнётся, пока вы не разрешите читать письма'), refusal(422, 'password_not_here', 'пароль сюда не присылают: он вводится только в защищённом окне'), refusal(422, 'servers_unknown', 'домен адреса a@firm.example не говорит, где живёт его почта: назовите сервер IMAP'), bad('address'), NO_PASSWORD] },
+    { door: '/api/mail-settings', method: 'POST', body: { on: true, gmailLabels: true, urgentNow: true, digest: { on: true, at: '08:00' }, spamOut: false, name: 'Анна', zone: 'Europe/Lisbon', lang: 'ru' }, optional: ['on', 'gmailLabels', 'urgentNow', 'digest', 'spamOut', 'name', 'zone', 'lang'], answer: { ok: true, settings }, answers: { off: { ok: true, settings: { ...settings, on: false }, off: { passwordErased: true, note: 'Почта отключена, её пароль стёрт с вашего узла. В Google пароль приложения остаётся, пока вы не удалите его там.', passwordPage: page } } }, refusals: [NO_KEY, STORE, NO_BOX, bad('digest'), bad('zone'), NO_PASSWORD] },
+    { door: '/api/mail-closed', method: 'GET', answer: closed, refusals: [NO_KEY, STORE] },
+    { door: '/api/mail-closed', method: 'POST', body: { value: '@banco.example', name: 'Мой банк' }, bodies: { switch: { id: '9f2c11ab', on: false } }, optional: ['name'], answer: closed, refusals: [NO_KEY, STORE, bad('value')] },
+    { door: '/api/mail-closed', method: 'DELETE', body: { id: '9f2c11ab' }, answer: { ok: true, list: closed.list.slice(1) }, refusals: [NO_KEY, STORE, bad('id')] },
+    { door: '/api/mail-topics', method: 'GET', query: { lang: 'ru' }, answer: topics, refusals: [NO_KEY, STORE, NO_BOX] },
+    { door: '/api/mail-topics', method: 'POST', body: { name: 'Теннис' }, answer: topics, refusals: [NO_KEY, STORE, NO_BOX, bad('name')] },
+    { door: '/api/mail-threads', method: 'GET', query: { topic: 'family', state: 'wait_me', important: '1', cursor: '1798189200.k7m2qa-1798189200000000002', ids: 'k7m2qa-1798189200000000001,k7m2qa-1798189200000000002', lang: 'ru' }, optional: ['topic', 'state', 'important', 'cursor', 'ids', 'lang'], answer: threads, refusals: [NO_KEY, STORE, NO_BOX, bad('topic'), bad('ids')] },
+    { door: '/api/mail-threads', method: 'POST', body: { id: thread.id, topic: 'home', state: 'act', remember: 'sender' }, optional: ['topic', 'state', 'remember'], answer: { ok: true, thread: { ...thread, topic: 'home', state: 'act', by: 'you' }, rule: { address: thread.address, name: thread.who, topic: 'home', state: 'act', at: T } }, refusals: [NO_KEY, STORE, NO_BOX, bad('id')] },
+    { door: '/api/mail-day', method: 'GET', query: { day: '2026-12-26', zone: 'Europe/Lisbon', lang: 'ru' }, optional: ['day', 'zone', 'lang'], answer: day, refusals: [NO_KEY, STORE, NO_BOX, bad('day'), bad('zone')] },
+    { door: '/api/mail-letter', method: 'GET', query: { id: thread.letter, talk: '1', lang: 'ru' }, optional: ['talk', 'lang'], answer: letter, answers: { one, access }, refusals: [NO_KEY, STORE, HOLD, NO_BOX, bad('id'), bad('talk'), GONE, refusal(403, 'closed', 'Есть письмо, читать его вы запретили'), OFF, NO_PASSWORD, SILENT] },
+    { door: '/api/mail-find', method: 'POST', body: { threads: [thread.id], addresses: [thread.address], about: 'собрание', until: T + 600, limit: 50, lang: 'ru' }, optional: ['threads', 'addresses', 'about', 'until', 'limit', 'lang'], answer: { ok: true, letters: [record], since: 1797292800, more: false, meaning: true }, refusals: [NO_KEY, STORE, NO_BOX, bad('threads'), bad('addresses'), bad('about'), bad('until'), bad('limit')] },
+    {
+      door: '/api/mail-ask', method: 'POST', wait: 190, body: { text: 'Кто-нибудь писал сегодня про собрание?', lang: 'ru', zone: 'Europe/Lisbon', day: '2026-12-26', threads: [thread.id], before: [{ q: 'Кто ждёт ответа?', a: 'Школа.' }], model: 'sonnet', effort: 'medium' }, optional: ['lang', 'zone', 'day', 'threads', 'before', 'model', 'effort'], answer: asked,
+      answers: {
+        none: { ...asked, kind: 'none', answer: 'Сегодня не писали. Последнее письмо пришло 20 декабря.', source: 'Из письма: Colegio Sur, 20 декабря в 10:05' }, closed: { ...asked, kind: 'closed', answer: 'Письма от «Мой банк» есть, читать их вы запретили.', letters: [], source: '' },
+        did: { ...asked, kind: 'did', answer: 'Готово: 1 письмо больше не ждёт вас.', did: [{ id: thread.id, state: 'know' }] }, order: { ...asked, kind: 'order', answer: '', orders: [{ do: 'reply', ids: [thread.id], words: 'придём вдвоём' }], order: { do: 'reply', id: thread.id, words: 'придём вдвоём' } },
+        several: { ...asked, kind: 'order', answer: '', did: [{ id: thread.id, state: 'know' }], orders: [{ do: 'remind', ids: ['k7m2qa-1798189200000000002'], words: 'в семь', at: '2026-12-26T19:00' }], order: { do: 'remind', id: 'k7m2qa-1798189200000000002', words: 'в семь' } },
+        whom: { ...asked, kind: 'order', answer: 'Согласия ждут двое', letters: threads.list, orders: [{ do: 'reply', ids: threads.list.map((c) => c.id), words: 'я согласна' }], order: null },
+      },
+      refusals: [NO_KEY, STORE, HOLD, NO_BOX, bad('text'), OFF, NO_PASSWORD, refusal(503, 'limit', 'лимит Claude исчерпан до 15:00', { until: T + 6000 }), refusal(503, 'busy', 'Claude сейчас занят, спросите ещё раз через минуту'), refusal(503, 'unavailable', 'Claude сейчас недоступен')],
+    },
+    {
+      door: '/api/mail-draft', method: 'POST', wait: 190, body: { id: thread.id, words: 'подтверди, придём вдвоём', was: 'Buenos días: asistiremos. Un saludo, Anna', lang: 'ru', zone: 'Europe/Lisbon', lines: ['Дело: Школа', 'План: вторник 12 января, 17:30, собрание'], model: 'sonnet', effort: 'low' }, optional: ['was', 'lang', 'zone', 'lines', 'model', 'effort'],
+      answer: { ok: true, card: thread, draft: { to: { name: 'Colegio Sur', address: thread.address }, subject: 'Re: Reunión', language: 'es', text: 'Buenos días: confirmamos, iremos dos a la reunión del 12 de enero. Un saludo, Anna', meaning: 'Добрый день! Подтверждаем, на собрание 12 января придём вдвоём. Анна', lines: [1, 2], day: '2027-01-12' } },
+      answers: { ask: { ok: true, card: thread, ask: 'Вы придёте на собрание 12 января?', draft: null } },
+      refusals: [NO_KEY, STORE, HOLD, NO_BOX, bad('id'), bad('words'), refusal(403, 'closed', 'Есть письмо, читать его вы запретили'), refusal(422, 'nobody_reads', 'этот адрес никто не читает: ответ не дойдёт до человека'), refusal(422, 'unsure', 'Не получилось написать этот ответ без ошибки. Напишите его сами, отправлю как есть'), OFF, NO_PASSWORD, SILENT, refusal(503, 'limit', 'лимит Claude исчерпан до 15:00', { until: T + 6000 }), refusal(503, 'busy', 'Claude сейчас занят, спросите ещё раз через минуту'), refusal(503, 'unavailable', 'Claude сейчас недоступен')],
+    },
+    {
+      door: '/api/jobs', method: 'POST', wait: 60, body: { tool: 'mail-reply', key: 'm-7f3a', lang: 'ru', answers: false, input: { thread: thread.id, to: [{ address: thread.address }], subject: 'Re: Reunión', text: 'Buenos días: confirmamos, iremos dos. Un saludo, Anna' } }, optional: ['lang', 'answers'], answer: { ok: true, key: 'm-7f3a', state: 'done', result: { sentAt: T + 9120 } },
+      answers: { running: { ok: true, key: 'm-7f3a', state: 'running' }, maybe: { ok: true, key: 'm-7f3a', state: 'done', result: { sentAt: null, why: 'Письмо на secretaria@colegiosur.example могло уйти, а могло и нет: связь оборвалась в последний момент. Посмотрите «Отправленные» в своей почте, сам я второй раз не отправлю.' } }, failed: { ok: true, key: 'm-7f3a', state: 'failed', why: 'Google отозвал пароль. Так бывает после смены пароля. Создайте новый', needs: 'box' } },
+      refusals: [NO_KEY, job(409, 'other_letter', 'this key already belongs to a job with another input: nothing was begun'), job(422, 'not_in_thread', 'этого адреса нет в переписке, или их несколько'), job(422, 'bad_input', 'это не подходит: subject'), job(422, 'nobody_reads', 'этот адрес никто не читает: ответ не дойдёт до человека'), job(403, 'closed', 'Есть письмо, читать его вы запретили'), job(404, 'no_box', 'почтовый ящик ещё не подключён'), job(503, 'store_silent', STORE.body.why)],
+    },
+    {
+      door: '/api/jobs', method: 'POST', wait: 60, body: { tool: 'mail', key: 'act7f3a0c1b2d', lang: 'ru', answers: true, input: { to: [{ address: 'pedro@carpinteria-santana.example', name: 'Pedro Santana' }, { address: 'taller@lucia-muebles.example', name: 'Lucía Muebles' }, { address: 'marcos@restaura.example' }], subject: 'Reparación de una cómoda', text: 'Buenos días: ¿cuánto costaría reparar una cómoda? Un saludo, Anna', language: 'es', meaning: 'Спрашиваем цену и день ремонта комода' } }, optional: ['lang', 'answers'], answer: { ok: true, key: 'act7f3a0c1b2d', state: 'running' },
+      answers: {
+        waiting: { ok: true, key: 'act7f3a0c1b2d', state: 'waiting', result: { sent: [{ address: 'pedro@carpinteria-santana.example', id: 'k7m2qa-1850001000000000001', thread: 'k7m2qa-1850001000000000001', at: T }], maybe: [{ address: 'taller@lucia-muebles.example', why: 'Связь оборвалась в последний миг: письмо могло уйти, а могло и нет' }], failed: [{ address: 'marcos@restaura.example', why: 'Почта не приняла этот адрес' }] }, looked: T + 600, untold: 1, trouble: 'Google отозвал пароль. Так бывает после смены пароля. Создайте новый' },
+        none: { ok: true, key: 'act7f3a0c1b2d', state: 'failed', why: 'Ни один адрес не принял письмо', result: { sent: [], maybe: [], failed: [{ address: 'marcos@restaura.example', why: 'Почта не приняла этот адрес' }] }, looked: null, untold: 0 },
+        box: { ok: true, key: 'act7f3a0c1b2d', state: 'failed', needs: 'box', why: 'Почта ещё не подключена. Письмо уйдёт само, как только вы её подключите' },
+      },
+      refusals: [NO_KEY, job(409, 'other_letter', 'this key already belongs to a job with another input: nothing was begun'), job(422, 'bad_input', 'это не подходит: to'), job(422, 'no_tool', OLDER), job(503, 'caller_silent', LATER), job(503, 'store_silent', STORE.body.why)],
+    },
+    { door: '/api/mail-rules', method: 'GET', query: { lang: 'ru' }, optional: ['lang'], answer: { ok: true, list: [rule.asked, rule.offers, rule.own] }, refusals: [NO_KEY, STORE, NO_BOX] },
+    {
+      door: '/api/mail-rules', method: 'POST', wait: 100, body: { text: 'письма от семьи и друзей в «Личные», оранжевым', lang: 'ru', zone: 'Europe/Lisbon', model: 'sonnet', effort: 'low' }, bodies: { change: { draft: draft.id, text: 'без Марты' }, kept: { keep: draft.id, chat: true }, switch: { id: 'asked', chat: false } }, optional: ['lang', 'zone', 'model', 'effort'], answer: { ok: true, draft, fits: { count: 1, list: [thread] } },
+      answers: { question: { ok: true, draft: { ...draft, name: '', letters: '', text: 'сделай зелёную папку', label: { name: '', color: 'grey' } }, fits: { count: 0, list: [] }, unclear: 'Какие письма класть в эту папку?' }, kept: { ok: true, rule: rule.own }, switch: { ok: true, rule: { ...rule.asked, chat: false } } },
+      refusals: [NO_KEY, STORE, HOLD, NO_BOX, bad('text'), bad('draft'), bad('keep'), bad('id'), OFF, refusal(409, 'rules_full', 'правил уже 20: уберите одно, и я возьму новое'), refusal(503, 'limit', 'лимит Claude исчерпан до 15:00', { until: T + 6000 }), refusal(503, 'busy', 'Claude сейчас занят, спросите ещё раз через минуту'), refusal(503, 'unavailable', 'Claude сейчас недоступен')],
+    },
+    { door: '/api/mail-rules', method: 'DELETE', body: { id: 'r1' }, answer: { ok: true }, refusals: [NO_KEY, STORE, NO_BOX, bad('id'), refusal(409, 'fixed', 'это правило есть всегда: у него меняется только сообщение в чат')] },
+    { door: '/api/mail-asked', method: 'POST', body: { key: 'form-17', how: 'form', host: 'example.com', name: 'Мебель', address: 'hola@example.com', at: T, matter: 'Ремонт комода', line: 'починить ящик', lang: 'ru' }, optional: ['host', 'name', 'address', 'matter', 'line', 'lang'], hows: ['form', 'maps', 'messenger', 'letter', 'other'], answer: { ok: true }, refusals: [NO_KEY, STORE, NO_BOX, bad('key'), bad('how'), bad('at')] },
+    { door: '/api/mail-group', method: 'GET', query: { id: 'r1', lang: 'ru', cursor: `${T + 600}.1.${T}.${thread.id}` }, optional: ['lang', 'cursor'], answer: { ok: true, rule: rule.own, unread: 1, list: [{ ...thread, unread: true }], next: null }, answers: { offers: { ok: true, rule: rule.offers, unread: 12, phrase: rule.offers.phrase, reading: false, list: [offer], next: null }, waiting: trial.waiting, running: trial.running, ready: trial.ready, ended: trial.over }, refusals: [NO_KEY, STORE, NO_BOX, bad('id'), bad('cursor'), refusal(404, 'no_trial', 'пробы на этом ящике не было')] },
+    { door: '/api/mail-group', method: 'POST', body: { id: 'r1', seen: true }, bodies: { begin: { id: 'trial', begin: true, lang: 'ru' }, press: { id: 'trial', letter: trial.ready.list[1].id, wrong: true, lang: 'ru' }, end: { id: 'trial', end: true, lang: 'ru' } }, answer: { ok: true, unread: 0, readAt: T + 1200 },
+      answers: { begin: { ok: true, state: 'running', total: null, done: 0 }, press: { ok: true, letter: trial.ready.list[1].id, wrong: true, counts: { ...trial.ready.counts, wrong: 1 } }, end: { ok: true, state: 'ended', hold: false, counts: trial.ready.counts, answered: trial.ready.answered } },
+      refusals: [NO_KEY, STORE, NO_BOX, bad('id'), bad('seen'), bad('begin'), bad('letter'), bad('wrong'), OFF, NO_PASSWORD, refusal(409, 'no_hold', 'этот ящик уже читается: пробовать нечего'), refusal(409, 'not_ready', 'проба ещё не закончена: дождитесь, пока прочитаны все её письма')] },
+    { door: '/api/mail-look', method: 'POST', body: {}, answer: { ok: true, began: true, looked: T }, refusals: [NO_KEY, STORE] },
+  ]),
+}
+export async function handle(_input, _caller) { return { status: 200, body: CONTRACT } }
