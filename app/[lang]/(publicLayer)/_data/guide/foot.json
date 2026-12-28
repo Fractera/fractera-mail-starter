@@ -1,0 +1,80 @@
+{
+  "from": "https://fractera.ai/en, read 27 December 2026: the same foot under every site of a starter",
+  "site": "https://fractera.ai",
+  "main": [
+    [
+      "/en",
+      "Fractera"
+    ],
+    [
+      "/en/launch",
+      "Launch"
+    ],
+    [
+      "/en/ai-agents-for-websites-and-apps",
+      "Building"
+    ],
+    [
+      "/en/projects",
+      "Projects"
+    ],
+    [
+      "/en/geochron",
+      "Geochron"
+    ],
+    [
+      "/en/design",
+      "Design"
+    ],
+    [
+      "/en/ai-workspace-architect",
+      "Architecture"
+    ],
+    [
+      "/en/starters",
+      "Starters"
+    ],
+    [
+      "/en/web4-a2a",
+      "Web4-A2A"
+    ],
+    [
+      "/en/blog",
+      "Blog"
+    ],
+    [
+      "/en/ai-agent-affiliate-program",
+      "Affiliate program"
+    ]
+  ],
+  "legal": [
+    [
+      "/en/terms",
+      "Terms"
+    ],
+    [
+      "/en/privacy",
+      "Privacy"
+    ],
+    [
+      "/en/cookies",
+      "Cookies"
+    ],
+    [
+      "/en/refunds",
+      "Refunds"
+    ],
+    [
+      "/en/accessibility",
+      "Accessibility"
+    ],
+    [
+      "/en/contacts",
+      "Contacts"
+    ]
+  ],
+  "powered": [
+    "https://github.com/Fractera/web4-node-starter-kit",
+    "Powered by Fractera"
+  ]
+}

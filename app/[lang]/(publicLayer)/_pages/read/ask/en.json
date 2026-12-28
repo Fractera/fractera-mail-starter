@@ -1,0 +1,11 @@
+{
+  "title": "Ask an AI Email Agent About Your Mail",
+  "description": "Ask an AI email agent who wrote and what they want, in Telegram or in the app. It answers in a few lines and names the email the answer comes from.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg010"
+    }
+  ]
+}

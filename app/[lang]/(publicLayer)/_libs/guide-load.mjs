@@ -1,0 +1,34 @@
+// THE GUIDE: 45 pages about the mail, read from the data of the branch. `dir` is the folder of the public branch. Nothing here knows of Next, so the test reads it as the page does.
+//   _data/guide/   site.json · tree.json (the menu and its order) · screens.json · covers.json · foot.json · texts.json (the sum of every text)
+//   _data/page.md  the front page · _pages/<section>[/<page>]/page.md — the others
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { parseDoc, plain } from './doc.mjs'
+
+/** @returns {import('./guide-types').Guide} */
+export function loadGuide(dir) {
+  const json = (f) => JSON.parse(readFileSync(join(dir, '_data', f), 'utf8'))
+  const conf = json('guide/site.json'), tree = json('guide/tree.json'), screens = json('guide/screens.json'), covers = json('guide/covers.json'), { canonical } = json('meta.json'), pages = []
+  const add = (path, menu, more) => {
+    const { meta, parts } = parseDoc(readFileSync(path ? join(dir, '_pages', ...path.split('/'), 'page.md') : join(dir, '_data', 'page.md'), 'utf8'), path || 'the front page')
+    const p = { kids: [], groups: [], crumbs: [], path, menu, meta, parts, lead: parts.find((b) => b.kind === 'p')?.text ?? '', ...more }
+    pages.push(p)
+    return p
+  }
+  const front = add('', conf.name, { level: 0 })
+  const sections = tree.map((s) => {
+    const top = add(s.id, s.menu, { level: 1 })
+    top.groups = (s.groups ?? [{ pages: s.pages }]).map((g) => ({ title: g.title ?? null, pages: g.pages.map((k) => add(`${s.id}/${k.id}`, k.menu, { level: 2, crumbs: [top], parent: top })) }))
+    top.kids = top.groups.flatMap((g) => g.pages)
+    return top
+  })
+  // a cover is named by its number: 01 the front page, then the sections, then the other pages in the order of the tree
+  for (const [i, p] of [...pages.filter((x) => x.level < 2), ...pages.filter((x) => x.level === 2)].entries()) [p.coverName, p.coverAlt] = covers[String(i + 1).padStart(2, '0')]
+  const by = new Map(pages.map((p) => [p.path, p]))
+  for (const p of pages) p.next = (p.meta.next ?? '').split(',').map((x) => x.trim()).filter(Boolean).map((x) => by.get(x === '/' ? '' : x) ?? (() => { throw new Error(`${p.path}: «next» names no page of the tree: ${x}`) })())
+  return { ...conf, canonical, front, sections, pages, by, screens, foot: json('guide/foot.json'), url: (path = '') => `${canonical}${path ? `/${path}` : '/'}` }
+}
+/** The addresses of the pictures. */
+export const PICTURE = { screen: (n) => `/images/guide/screens/${n}.png`, cover: (n) => `/images/guide/covers/${n}.webp`, snippet: (n) => `/images/guide/snippets/${n}.jpg`, logo: '/images/guide/logo.png' }
+/** One line about a page, for the lists. */
+export const describe = (p) => p.meta.brief || plain(p.lead)

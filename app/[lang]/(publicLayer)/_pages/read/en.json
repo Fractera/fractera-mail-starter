@@ -1,0 +1,11 @@
+{
+  "title": "AI Email Agent That Reads Your Gmail Day by Day",
+  "description": "An AI email agent reads your new Gmail and spam, shows who waits for you, and answers your questions about emails. You see what needs you each day.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg007"
+    }
+  ]
+}

@@ -12,11 +12,11 @@
 </p>
 
 <p align="center">
-  <a href="https://fractera.ai/en/starters/mail"><img src="public/repo/snippet.jpg" alt="An AI email agent sorts a Gmail inbox and brings the few emails that need you" width="100%"></a>
+  <a href="https://mail.fractera.ai"><img src="public/repo/snippet.jpg" alt="An AI email agent sorts a Gmail inbox and brings the few emails that need you" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://fractera.ai/en/starters/mail"><b>Read how it works</b></a> ·
+  <a href="https://mail.fractera.ai"><b>Read how it works</b></a> ·
   <a href="https://fractera.ai"><b>Get Fractera free</b></a> ·
   <a href="https://github.com/Fractera/web4-node-starter-kit"><b>Main repository</b></a>
 </p>

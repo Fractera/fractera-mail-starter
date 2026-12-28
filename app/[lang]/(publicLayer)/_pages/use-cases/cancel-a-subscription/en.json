@@ -1,0 +1,11 @@
+{
+  "title": "AI Email Agent: What Am I Being Charged For?",
+  "description": "Ask an AI email agent about a charge you do not know. It finds it in your mail and takes the cancellation up to the last button.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg038"
+    }
+  ]
+}

@@ -170,7 +170,7 @@ The starting vector of this element; yours to keep true with your person (sectio
 - **The whole goal** — a person's whole correspondence becomes a part of their matters; this element's part: the mailbox itself, its order and its letters.
 - **Role and field** — a native instrument every element of the node calls by code; one box for each caller, seen by nobody else.
 - **Neighbours in this goal** — the element that calls it shows the screens, keeps matters, people and events and asks the person; the first contact goes through the core.
-- **Face** — one public page; the screens of the mail are the caller's.
+- **Face** — the guide of the mail: a front page and 44 pages under it, in English, open to search at mail.fractera.ai alone; `/working-document` is there only where a node keeps one in its data folder; the screens of the mail are the caller's.
 - **Loads and data** — a look every ten minutes while a box is connected, and at the hour of the digest, asleep otherwise; kept: cards of correspondences, the list of mailings, labels, rules, what was sent, for 90 days what the person asked elsewhere; the letters stay in the person's mailbox.
 - **Not its** — the caller's screens, matters and calendars, mailings to subscribers, WhatsApp and Telegram, web sites.
 

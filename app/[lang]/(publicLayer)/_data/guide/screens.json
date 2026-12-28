@@ -1,0 +1,1944 @@
+{
+  "is-this-bill-real": {
+    "width": 456,
+    "height": 770,
+    "label": "Is the bill real",
+    "under": "Mail, Chat",
+    "alt": "A threatening hosting bill checked on the real website: there is no debt, and the email looks like a scam",
+    "when": "someone asks whether a bill or a threat to switch off their site is real",
+    "notes": [
+      {
+        "name": "How it checked",
+        "text": "By the known address of the site, never through the link."
+      },
+      {
+        "name": "What gave it away",
+        "text": "There is a zero in place of the letter “o”."
+      },
+      {
+        "name": "Your decision",
+        "text": "Takes the email out of your inbox."
+      },
+      {
+        "name": "The snapshot",
+        "text": "What the website showed at that minute."
+      }
+    ]
+  },
+  "what-am-i-charged-for": {
+    "width": 456,
+    "height": 760,
+    "label": "A subscription",
+    "under": "Mail, Chat",
+    "alt": "A question about a €9.99 charge: the agent names the subscription and stops at the last button to cancel it",
+    "when": "someone asks what a charge is for or how to cancel a subscription",
+    "notes": [
+      {
+        "name": "What was found",
+        "text": "Your mail shows how much is taken and when."
+      },
+      {
+        "name": "Where you press",
+        "text": "You do not need to sit at your computer."
+      },
+      {
+        "name": "Where it stopped",
+        "text": "The browser does not cancel without you."
+      },
+      {
+        "name": "Keep it",
+        "text": "Nothing changes on the website."
+      }
+    ]
+  },
+  "website-form-sent-and-answered": {
+    "width": 456,
+    "height": 740,
+    "label": "Request and reply",
+    "under": "Personal HQ, a matter",
+    "alt": "A matter chat with two cards: a request sent on a shop site, and the reply with a price found in spam",
+    "when": "someone asks what happens after a request is left on a website",
+    "notes": [
+      {
+        "name": "The mark",
+        "text": "By it the agent knows the reply."
+      },
+      {
+        "name": "The snapshot",
+        "text": "How the sent form looked."
+      },
+      {
+        "name": "The reply",
+        "text": "It lay in spam and still found its matter."
+      },
+      {
+        "name": "Agree",
+        "text": "Prepares a reply to the shop."
+      }
+    ]
+  },
+  "confirm-your-email-address": {
+    "width": 456,
+    "height": 690,
+    "label": "Confirm the address",
+    "under": "Personal HQ, a matter",
+    "alt": "A card asking to confirm your address: the reason, the site the link leads to and two buttons",
+    "when": "someone asks what the agent does when a site sends a confirmation link",
+    "notes": [
+      {
+        "name": "The link",
+        "text": "A link to another site is never offered."
+      },
+      {
+        "name": "Who opens it",
+        "text": "A clean browser where you are signed in nowhere."
+      },
+      {
+        "name": "One button",
+        "text": "It presses it and closes the page."
+      },
+      {
+        "name": "Confirm",
+        "text": "Without your press the link stays closed."
+      }
+    ]
+  },
+  "where-is-my-parcel": {
+    "width": 456,
+    "height": 580,
+    "label": "Where is my parcel",
+    "under": "The chat of your bot",
+    "alt": "Asking in Telegram where the parcel is: the agent says it arrives tomorrow from 10 to 14",
+    "when": "someone asks whether the agent can tell where their parcel is",
+    "notes": [
+      {
+        "name": "Your question",
+        "text": "You need no order number."
+      },
+      {
+        "name": "When",
+        "text": "The day and the hours of the delivery."
+      },
+      {
+        "name": "Who did what",
+        "text": "The number from the email, the status from the site."
+      },
+      {
+        "name": "The plan",
+        "text": "Puts tomorrow’s delivery into your day."
+      }
+    ]
+  },
+  "gmail-not-connected-on-the-home-page": {
+    "width": 456,
+    "height": 680,
+    "label": "Not connected",
+    "under": "Personal HQ, home",
+    "alt": "The home page of Personal HQ: a coloured plate says the mail is not connected, with questions below",
+    "when": "someone asks where the connection of the mail starts",
+    "notes": [
+      {
+        "name": "Not connected",
+        "text": "It has a colour of its own because it waits for you."
+      },
+      {
+        "name": "Waiting for you",
+        "text": "The questions that need your decision."
+      },
+      {
+        "name": "Answer",
+        "text": "Leads straight to the question."
+      },
+      {
+        "name": "Notifications",
+        "text": "Reminders and news, apart from the questions."
+      }
+    ]
+  },
+  "why-connect-your-gmail": {
+    "width": 456,
+    "height": 710,
+    "label": "Why connect",
+    "under": "Step 1 of 5",
+    "alt": "The first step of connecting mail: four things the agent will do and a field for your Gmail address",
+    "when": "someone asks what they get by connecting their mail",
+    "notes": [
+      {
+        "name": "Why",
+        "text": "Four jobs the agent takes on."
+      },
+      {
+        "name": "Your address",
+        "text": "Only the address, no password is asked here."
+      },
+      {
+        "name": "Only Gmail",
+        "text": "Said at once, before you type."
+      },
+      {
+        "name": "Next",
+        "text": "Leads to the choice of how to get the key."
+      }
+    ]
+  },
+  "start-the-trial-run": {
+    "width": 456,
+    "height": 560,
+    "label": "A trial first",
+    "under": "Mail, Chat",
+    "alt": "The mail is connected: the agent offers to sort the last 200 emails as a trial and change nothing",
+    "when": "someone asks whether the agent changes anything right after the connection",
+    "notes": [
+      {
+        "name": "Which mailbox",
+        "text": "The address you connected."
+      },
+      {
+        "name": "Nothing changes",
+        "text": "No labels in Gmail and no messages in the chat."
+      },
+      {
+        "name": "The button",
+        "text": "Nothing begins without this press."
+      }
+    ]
+  },
+  "check-the-trial-run": {
+    "width": 456,
+    "height": 970,
+    "label": "Check the trial",
+    "under": "Mail",
+    "alt": "The result of the trial run: emails that were lost, doubtful, locked and screened out, to check",
+    "when": "someone asks how they can see the mistakes of the agent before it starts",
+    "notes": [
+      {
+        "name": "Lost",
+        "text": "You had answered it, and the agent took it for a newsletter."
+      },
+      {
+        "name": "Doubtful",
+        "text": "Press it if you need the email."
+      },
+      {
+        "name": "Locked",
+        "text": "Press it if there is no password or code inside."
+      },
+      {
+        "name": "Screened out",
+        "text": "Every newsletter is listed here."
+      }
+    ]
+  },
+  "start-reading-the-mail": {
+    "width": 456,
+    "height": 630,
+    "label": "Let it begin",
+    "under": "Mail",
+    "alt": "The end of the trial list: a button to start reading the mail and another to run the trial again",
+    "when": "someone asks when the agent really begins to read their mail",
+    "notes": [
+      {
+        "name": "Screened out",
+        "text": "You can still mark any of these emails."
+      },
+      {
+        "name": "What begins",
+        "text": "Below it, what the agent will do next."
+      },
+      {
+        "name": "Start",
+        "text": "Before this press nothing changes in your mailbox."
+      },
+      {
+        "name": "Once more",
+        "text": "The same emails anew, and your marks stay."
+      }
+    ]
+  },
+  "gmail-connected-on-the-home-page": {
+    "width": 456,
+    "height": 820,
+    "label": "Connected",
+    "under": "Personal HQ, home",
+    "alt": "The home page with mail connected: a thin line with the address and three things that wait for you",
+    "when": "someone asks what the home page looks like after the connection",
+    "notes": [
+      {
+        "name": "Connected",
+        "text": "A thin line: there is nothing to do with it."
+      },
+      {
+        "name": "One count",
+        "text": "Matters and emails are counted together."
+      },
+      {
+        "name": "An email",
+        "text": "Who wrote and what they want, in one line."
+      },
+      {
+        "name": "Notifications",
+        "text": "They never repeat a question from the row above."
+      }
+    ]
+  },
+  "senders-the-agent-does-not-read": {
+    "width": 456,
+    "height": 560,
+    "label": "Do not read",
+    "under": "Mail settings",
+    "alt": "The list of closed senders: a bank and a clinic with switches, whose emails the agent does not read",
+    "when": "someone asks how to keep the emails of a bank or a clinic away from the agent",
+    "notes": [
+      {
+        "name": "Whole domain",
+        "text": "Any address of this bank is closed."
+      },
+      {
+        "name": "The switch",
+        "text": "You can open a sender again any day."
+      },
+      {
+        "name": "Add",
+        "text": "An address, a domain or a Gmail folder."
+      },
+      {
+        "name": "What remains",
+        "text": "One line in the summary, with no subject or text."
+      }
+    ]
+  },
+  "two-ways-to-read-the-mail": {
+    "width": 456,
+    "height": 660,
+    "label": "Two modes",
+    "under": "Mail settings",
+    "alt": "Two modes of reading, ordinary and Turbo: which company sees your emails in each of them",
+    "when": "someone asks which companies see their emails",
+    "notes": [
+      {
+        "name": "Ordinary",
+        "text": "Your Claude subscription is enough."
+      },
+      {
+        "name": "Turbo",
+        "text": "Another company meets new emails first."
+      },
+      {
+        "name": "What goes",
+        "text": "TypeSafe gets only a part of the email."
+      },
+      {
+        "name": "Closed",
+        "text": "Closed senders reach no company."
+      }
+    ]
+  },
+  "no-advertising-from-your-mailbox": {
+    "width": 456,
+    "height": 600,
+    "label": "No advertising",
+    "under": "Personal HQ, a matter",
+    "alt": "The agent declines to send ads to all cafés in town: it says why and offers another way",
+    "when": "someone asks whether the agent can send advertising from their mailbox",
+    "notes": [
+      {
+        "name": "Your request",
+        "text": "Said in your own words."
+      },
+      {
+        "name": "The reason",
+        "text": "Advertising to strangers is against the law."
+      },
+      {
+        "name": "The risk",
+        "text": "Your ordinary emails would stop arriving too."
+      },
+      {
+        "name": "Another way",
+        "text": "For example, a partnership form on a site."
+      }
+    ]
+  },
+  "describe-an-email-rule": {
+    "width": 456,
+    "height": 560,
+    "label": "A new rule",
+    "under": "Email rules",
+    "alt": "A new email rule: an empty field with an example, a button to say it by voice and a button to check it",
+    "when": "someone asks how to make an email rule of their own",
+    "notes": [
+      {
+        "name": "Your words",
+        "text": "Which emails, which folder and what colour."
+      },
+      {
+        "name": "By voice",
+        "text": "The same can be said aloud."
+      },
+      {
+        "name": "Check first",
+        "text": "Nothing is saved at this step."
+      }
+    ]
+  },
+  "check-how-the-rule-was-understood": {
+    "width": 456,
+    "height": 770,
+    "label": "Check the rule",
+    "under": "Email rules",
+    "alt": "How the agent understood a new rule: the senders, the folder and three real emails that fit it",
+    "when": "someone asks how to know that a rule was understood correctly",
+    "notes": [
+      {
+        "name": "As understood",
+        "text": "Whose emails come under the rule."
+      },
+      {
+        "name": "The folder",
+        "text": "This is how the label looks on these screens."
+      },
+      {
+        "name": "What fits",
+        "text": "Real emails from your mailbox, with sender and subject."
+      },
+      {
+        "name": "Change",
+        "text": "Say whom to remove or who is missing."
+      },
+      {
+        "name": "Save",
+        "text": "Only after this press does the rule work."
+      }
+    ]
+  },
+  "your-own-email-rule-in-the-list": {
+    "width": 456,
+    "height": 800,
+    "label": "Your rule",
+    "under": "Step 5 of 5",
+    "alt": "The list of email rules: answers to your requests, always on, and your own rule for family and friends",
+    "when": "someone asks where their own rules are and how to delete one",
+    "notes": [
+      {
+        "name": "The first rule",
+        "text": "It cannot be deleted."
+      },
+      {
+        "name": "Delete",
+        "text": "The rule goes, the emails stay where they are."
+      },
+      {
+        "name": "Your rule",
+        "text": "Its name and which emails come under it."
+      },
+      {
+        "name": "One more",
+        "text": "Add as many of your own as you need."
+      }
+    ]
+  },
+  "mail-settings": {
+    "width": 456,
+    "height": 670,
+    "label": "Mail settings",
+    "under": "Gmail",
+    "alt": "The mail settings: the state of the mailbox, switches for urgent emails and the summary, and more lines",
+    "when": "someone asks what can be changed in the mail or how to disconnect it",
+    "notes": [
+      {
+        "name": "The state",
+        "text": "The address and the hour of the last check."
+      },
+      {
+        "name": "Urgent",
+        "text": "At night the agent stays silent."
+      },
+      {
+        "name": "Spam",
+        "text": "Off until you turn it on."
+      },
+      {
+        "name": "Sorting",
+        "text": "Usual or Turbo: who meets new emails at the door."
+      },
+      {
+        "name": "Disconnect",
+        "text": "The key is erased, emails and labels stay."
+      }
+    ]
+  },
+  "why-the-mail-is-not-read": {
+    "width": 456,
+    "height": 680,
+    "label": "Not possible now",
+    "under": "Mail",
+    "alt": "Reasons why the mail is not read at the moment: each one with what to do or when it goes on",
+    "when": "someone asks why the agent has stopped reading their mail",
+    "notes": [
+      {
+        "name": "You are needed",
+        "text": "A new key from Google is needed."
+      },
+      {
+        "name": "Work mailbox",
+        "text": "Google does not say, so the agent is careful."
+      },
+      {
+        "name": "It passes",
+        "text": "The hour when reading goes on is named."
+      },
+      {
+        "name": "Your choice",
+        "text": "You can turn it on right here."
+      }
+    ]
+  },
+  "the-email-did-not-reach": {
+    "width": 456,
+    "height": 560,
+    "label": "Not delivered",
+    "under": "Personal HQ, a matter",
+    "alt": "An email did not reach Pedro because the address does not exist: buttons to use a form or to call",
+    "when": "someone asks what happens if an email does not arrive",
+    "notes": [
+      {
+        "name": "The reason",
+        "text": "The other mail server named it."
+      },
+      {
+        "name": "Another way",
+        "text": "The same text goes through the form on the site."
+      },
+      {
+        "name": "By phone",
+        "text": "The agent closes this step."
+      }
+    ]
+  },
+  "did-the-email-go": {
+    "width": 456,
+    "height": 560,
+    "label": "Did it go?",
+    "under": "Personal HQ, a matter",
+    "alt": "The connection broke while sending: the agent says it does not know whether the email went",
+    "when": "someone asks whether an email can be sent twice after a lost connection",
+    "notes": [
+      {
+        "name": "Honest",
+        "text": "The agent does not guess."
+      },
+      {
+        "name": "What it checked",
+        "text": "It has looked in the “Sent” folder."
+      },
+      {
+        "name": "Send again",
+        "text": "Only when you say so."
+      }
+    ]
+  },
+  "gmail-connected-first-check": {
+    "width": 456,
+    "height": 750,
+    "label": "The first check",
+    "under": "Mail, Chat",
+    "alt": "The first check of a connected Gmail: 214 emails sorted, 171 newsletters set aside, 6 important ones",
+    "when": "someone asks what happens right after Gmail is connected",
+    "notes": [
+      {
+        "name": "From which day",
+        "text": "From the day your Personal HQ was started. Older emails are looked up when you ask."
+      },
+      {
+        "name": "Set aside",
+        "text": "They lie together in the group “Offers”."
+      },
+      {
+        "name": "Important",
+        "text": "Somebody waits for an answer, or there is something to do."
+      },
+      {
+        "name": "Show them",
+        "text": "Opens these six emails."
+      }
+    ]
+  },
+  "todays-mail-in-three-groups": {
+    "width": 456,
+    "height": 740,
+    "label": "Today's mail",
+    "under": "Mail, Emails",
+    "alt": "Today's mail in three groups: two emails wait for you, one is handled, sixteen need no answer",
+    "when": "someone asks what they see when they open the mail of the day",
+    "notes": [
+      {
+        "name": "Waiting for you",
+        "text": "Only the emails that need your answer or decision."
+      },
+      {
+        "name": "Handled",
+        "text": "What you answered today stays in sight."
+      },
+      {
+        "name": "No answer needed",
+        "text": "Bills, notices and newsletters: read them or not."
+      },
+      {
+        "name": "All emails",
+        "text": "Everything the agent has read, sorted by topic."
+      }
+    ]
+  },
+  "reply-in-your-own-words": {
+    "width": 456,
+    "height": 760,
+    "label": "A reply",
+    "under": "Mail, Chat",
+    "alt": "Replying to an email in your own words: the agent shows the text, the recipient and the plan, and waits for Send",
+    "when": "someone asks how to answer an email without typing it, or whether they see the text before it goes",
+    "notes": [
+      {
+        "name": "To whom",
+        "text": "Opens the whole history with this person."
+      },
+      {
+        "name": "Its matter",
+        "text": "The email and your reply stay in this matter."
+      },
+      {
+        "name": "The plan",
+        "text": "The call takes its place in your day."
+      },
+      {
+        "name": "The text",
+        "text": "Written from your words. You read it before it goes."
+      },
+      {
+        "name": "Send",
+        "text": "Nothing leaves your mailbox before this press."
+      }
+    ]
+  },
+  "reply-in-another-language": {
+    "width": 456,
+    "height": 820,
+    "label": "Two languages",
+    "under": "Personal HQ, a matter",
+    "alt": "A reply in Spanish with its translation for you alone: only the upper text is sent",
+    "when": "someone asks whether the agent can answer in a language they do not speak",
+    "notes": [
+      {
+        "name": "To whom",
+        "text": "Opens everything you wrote to each other."
+      },
+      {
+        "name": "What goes",
+        "text": "Always in the language the other side writes in."
+      },
+      {
+        "name": "For you alone",
+        "text": "The same text in your language. It stays with you."
+      },
+      {
+        "name": "Send",
+        "text": "The language is named on the button."
+      }
+    ]
+  },
+  "ask-in-telegram-who-wrote": {
+    "width": 456,
+    "height": 640,
+    "label": "Ask in Telegram",
+    "under": "The chat of your bot",
+    "alt": "Asking in Telegram who wrote about investments today: the agent names two emails and says it looked at all 19",
+    "when": "someone asks whether they can ask about their mail right in Telegram",
+    "notes": [
+      {
+        "name": "Your question",
+        "text": "By text or by voice, in your own words."
+      },
+      {
+        "name": "The answer",
+        "text": "Who wrote, what they want and whether they wait."
+      },
+      {
+        "name": "Where it looked",
+        "text": "So that you know nothing was missed."
+      },
+      {
+        "name": "Next",
+        "text": "One press leads to a ready reply."
+      }
+    ]
+  },
+  "email-rules-two-ready": {
+    "width": 456,
+    "height": 820,
+    "label": "Email rules",
+    "under": "Step 5 of 5",
+    "alt": "Two ready email rules, Work and Offers, each with a switch for messages in the chat, and a button for a rule of your own",
+    "when": "someone asks how the emails are sorted from the start, or how to add a rule",
+    "notes": [
+      {
+        "name": "Always on",
+        "text": "Answers you wait for are never set aside."
+      },
+      {
+        "name": "It can go",
+        "text": "The second rule is yours to delete."
+      },
+      {
+        "name": "Offers",
+        "text": "Hundreds of emails become one line."
+      },
+      {
+        "name": "Your own",
+        "text": "Say it in your own words."
+      }
+    ]
+  },
+  "email-groups-in-telegram": {
+    "width": 456,
+    "height": 720,
+    "label": "Groups",
+    "under": "The chat of your bot",
+    "alt": "New emails in Telegram as two groups, Personal and Work, each with the number of unread ones and the last email",
+    "when": "someone asks how new emails are shown in Telegram without flooding the chat",
+    "notes": [
+      {
+        "name": "The group",
+        "text": "One label of your Gmail, one card in the chat."
+      },
+      {
+        "name": "How many",
+        "text": "The number grows in the same card."
+      },
+      {
+        "name": "The last one",
+        "text": "Who wrote and what about."
+      },
+      {
+        "name": "Open",
+        "text": "The list of these emails."
+      }
+    ]
+  },
+  "questions-in-the-list-of-emails": {
+    "width": 456,
+    "height": 590,
+    "label": "Questions in the list",
+    "under": "Mail, Emails",
+    "alt": "The list of emails asks right under two of them: start a new matter, and does this belong to the drawer repair",
+    "when": "someone asks how the agent finds out which matter an email belongs to when it is not sure",
+    "notes": [
+      {
+        "name": "A new matter",
+        "text": "One press, and the matter is filled in from the email."
+      },
+      {
+        "name": "A known matter",
+        "text": "The price and the day fit, the address is new, so it asks."
+      },
+      {
+        "name": "No question",
+        "text": "Nothing to ask here: the email only waits for an answer."
+      }
+    ]
+  },
+  "the-email-found-its-matter": {
+    "width": 456,
+    "height": 760,
+    "label": "Linked",
+    "under": "Mail, Emails",
+    "alt": "The list of emails after two presses: each email now shows the name of the matter it lies in",
+    "when": "someone asks where an email goes after they answer the question about its matter",
+    "notes": [
+      {
+        "name": "New matter",
+        "text": "The email is already inside it."
+      },
+      {
+        "name": "In a matter",
+        "text": "The email joined a matter that is already going."
+      },
+      {
+        "name": "Handled",
+        "text": "What you dealt with stays in sight."
+      }
+    ]
+  },
+  "the-same-question-inside-the-email": {
+    "width": 456,
+    "height": 800,
+    "label": "Inside the email",
+    "under": "Mail, an email",
+    "alt": "One email from Basilio with the question under it: is this about the drawer repair, yes or no",
+    "when": "someone asks why the agent thinks an email belongs to a matter",
+    "notes": [
+      {
+        "name": "Why it asks",
+        "text": "What matches and what does not."
+      },
+      {
+        "name": "Your answer",
+        "text": "Yes puts the email into the matter."
+      },
+      {
+        "name": "Other actions",
+        "text": "You can still answer the email from here."
+      }
+    ]
+  },
+  "is-this-the-answer-you-wait-for": {
+    "width": 456,
+    "height": 710,
+    "label": "Not sure",
+    "under": "Mail, an email",
+    "alt": "An email from an unknown address, found in spam: the agent asks whether it is the answer of Basilio",
+    "when": "someone asks what happens when an answer comes from an unknown address",
+    "notes": [
+      {
+        "name": "No proof",
+        "text": "The agent says why it is not sure."
+      },
+      {
+        "name": "The sender",
+        "text": "You see the address before you decide."
+      },
+      {
+        "name": "Your word",
+        "text": "Only then the email joins the matter."
+      }
+    ]
+  },
+  "an-email-asks-for-a-new-matter": {
+    "width": 456,
+    "height": 750,
+    "label": "A new matter?",
+    "under": "Mail, an email",
+    "alt": "An email from the landlady about a dripping tap, with an offer to start a new matter",
+    "when": "someone asks how the agent offers to start a matter from an email",
+    "notes": [
+      {
+        "name": "The offer",
+        "text": "The request takes several steps."
+      },
+      {
+        "name": "The deadline",
+        "text": "Taken from the email."
+      },
+      {
+        "name": "One press",
+        "text": "The email goes inside the new matter."
+      },
+      {
+        "name": "Only a reply",
+        "text": "You can answer without a matter."
+      }
+    ]
+  },
+  "a-matter-filled-in-from-an-email": {
+    "width": 456,
+    "height": 730,
+    "label": "Filled in",
+    "under": "Personal HQ, a matter",
+    "alt": "The chat of a new matter made from an email: the person, the deadline and the email are already inside",
+    "when": "someone asks what a new matter holds right after it is started",
+    "notes": [
+      {
+        "name": "Where from",
+        "text": "The email opens from here."
+      },
+      {
+        "name": "What comes next",
+        "text": "They arrive in this chat."
+      },
+      {
+        "name": "Next step",
+        "text": "The agent suggests it itself."
+      }
+    ]
+  },
+  "reply-without-a-matter-yet": {
+    "width": 456,
+    "height": 790,
+    "label": "No matter yet",
+    "under": "Mail, Chat",
+    "alt": "A ready reply to the landlady that belongs to no matter yet, with a button to create one",
+    "when": "someone asks whether they can reply without a matter, or start one from a reply",
+    "notes": [
+      {
+        "name": "Create",
+        "text": "Starts a matter with this person and deadline."
+      },
+      {
+        "name": "The plan",
+        "text": "The day is known from your words."
+      },
+      {
+        "name": "The text",
+        "text": "You read it before it goes."
+      },
+      {
+        "name": "Send",
+        "text": "The reply can go without a matter."
+      }
+    ]
+  },
+  "an-email-in-the-chat-of-a-matter": {
+    "width": 456,
+    "height": 710,
+    "label": "In the chat",
+    "under": "Personal HQ, a matter",
+    "alt": "The answer of Pedro in the chat of the drawer repair: €60, Thursday at 10:00",
+    "when": "someone asks how an answer looks inside its matter",
+    "notes": [
+      {
+        "name": "From whom",
+        "text": "The address and the hour of the email."
+      },
+      {
+        "name": "The point",
+        "text": "Who, how much and when."
+      },
+      {
+        "name": "The whole email",
+        "text": "The words of the repairman in full."
+      },
+      {
+        "name": "A mistake",
+        "text": "Takes the email out of this matter."
+      }
+    ]
+  },
+  "an-email-in-the-history-of-a-matter": {
+    "width": 456,
+    "height": 800,
+    "label": "In the history",
+    "under": "A matter, history",
+    "alt": "The history of the drawer repair: the email of Pedro stands among the events, newest on top",
+    "when": "someone asks where to find old emails of a matter",
+    "notes": [
+      {
+        "name": "The email",
+        "text": "Who, what about and what was decided."
+      },
+      {
+        "name": "What to do",
+        "text": "The buttons show when the record is open."
+      },
+      {
+        "name": "What you sent",
+        "text": "Your own emails stand here too."
+      }
+    ]
+  },
+  "move-an-email-to-another-matter": {
+    "width": 456,
+    "height": 680,
+    "label": "Move it",
+    "under": "Personal HQ, a matter",
+    "alt": "The agent asks where to put the email of Pedro after it was taken out of the drawer repair",
+    "when": "someone asks what to do when an email is in the wrong matter",
+    "notes": [
+      {
+        "name": "Already out",
+        "text": "First the action, then the question."
+      },
+      {
+        "name": "Another matter",
+        "text": "The agent names the matters that are going on."
+      },
+      {
+        "name": "No matter",
+        "text": "It stays in your mail."
+      },
+      {
+        "name": "Undo",
+        "text": "For a press made by mistake."
+      }
+    ]
+  },
+  "mail-among-your-matters": {
+    "width": 456,
+    "height": 560,
+    "label": "Among your matters",
+    "under": "Personal HQ, Matters",
+    "alt": "The page of matters: today’s mail stands first with 19 emails, three usual matters lie below",
+    "when": "someone asks where the mail of the day is found in the app",
+    "notes": [
+      {
+        "name": "Mail of the day",
+        "text": "It is a matter of its own, for one day."
+      },
+      {
+        "name": "Who waits",
+        "text": "Newsletters are not counted among those who wait."
+      },
+      {
+        "name": "Usual matters",
+        "text": "Emails about them arrive in their own chats."
+      }
+    ]
+  },
+  "close-the-rest-of-the-mail": {
+    "width": 456,
+    "height": 680,
+    "label": "Close the rest",
+    "under": "Mail, Chat",
+    "alt": "The end of sorting the mail: the reply is sent, a reminder is set and the other 16 emails are closed",
+    "when": "someone asks how to finish with the rest of the emails at once",
+    "notes": [
+      {
+        "name": "Sent",
+        "text": "The letter lies in your “Sent” folder."
+      },
+      {
+        "name": "Two tasks",
+        "text": "A reminder about one email and the rest closed."
+      },
+      {
+        "name": "The day is sorted",
+        "text": "The closed emails stay in Gmail."
+      }
+    ]
+  },
+  "one-email-with-its-summary": {
+    "width": 456,
+    "height": 700,
+    "label": "One email",
+    "under": "Mail, Chat",
+    "alt": "One email from the school: a short summary, a link to the full text and four things to do with it",
+    "when": "someone asks what they see when they open one email",
+    "notes": [
+      {
+        "name": "The summary",
+        "text": "What is wanted and by when, in your language."
+      },
+      {
+        "name": "Full text",
+        "text": "It comes straight from your mailbox."
+      },
+      {
+        "name": "Reply",
+        "text": "The agent prepares a text and waits for your yes."
+      },
+      {
+        "name": "A matter",
+        "text": "For when one answer is not enough."
+      },
+      {
+        "name": "Set aside",
+        "text": "The agent remembers it for later."
+      }
+    ]
+  },
+  "where-does-this-email-belong": {
+    "width": 456,
+    "height": 850,
+    "label": "It asks once",
+    "under": "Mail, Chat",
+    "alt": "The agent asks where a Spanish email about a kitchen estimate belongs: home, work or another topic",
+    "when": "someone asks what the agent does when it is not sure about the topic of an email",
+    "notes": [
+      {
+        "name": "Why it asks",
+        "text": "It says plainly what it doubts."
+      },
+      {
+        "name": "The choices",
+        "text": "The topics it was choosing between."
+      },
+      {
+        "name": "Your own",
+        "text": "You can name a different one."
+      },
+      {
+        "name": "Remembered",
+        "text": "The rule works for this sender."
+      }
+    ]
+  },
+  "stop-showing-such-emails": {
+    "width": 456,
+    "height": 720,
+    "label": "It learns",
+    "under": "Mail, Chat",
+    "alt": "After an email is marked unimportant, the agent asks whether to stop showing all such school emails",
+    "when": "someone asks how the agent learns which emails they do not want to see",
+    "notes": [
+      {
+        "name": "Why it asks",
+        "text": "It counts how many such emails you passed over."
+      },
+      {
+        "name": "Careful answer",
+        "text": "The similar ones will still be shown."
+      },
+      {
+        "name": "What stays",
+        "text": "Meetings and marks come as before."
+      }
+    ]
+  },
+  "ask-about-one-email": {
+    "width": 456,
+    "height": 720,
+    "label": "Ask about an email",
+    "under": "Mail, Chat",
+    "alt": "A question in the mail of the day: what the fund wants, with the answer and the email it comes from",
+    "when": "someone asks how to find out what a sender wants without opening the email",
+    "notes": [
+      {
+        "name": "The day",
+        "text": "Counted at the moment you open the chat."
+      },
+      {
+        "name": "Your question",
+        "text": "A few words are enough here."
+      },
+      {
+        "name": "The source",
+        "text": "The sender and the hour of the email."
+      },
+      {
+        "name": "Next step",
+        "text": "One press from the answer to action."
+      }
+    ]
+  },
+  "nobody-wrote-today": {
+    "width": 456,
+    "height": 560,
+    "label": "Nothing today",
+    "under": "The chat of your bot",
+    "alt": "Asking about the notary in Telegram: nothing today, and the last email came on 18 December",
+    "when": "someone asks what the agent says when there is no such email today",
+    "notes": [
+      {
+        "name": "Straight answer",
+        "text": "The answer starts with it."
+      },
+      {
+        "name": "The last email",
+        "text": "Perhaps this is the one you meant."
+      },
+      {
+        "name": "Reply",
+        "text": "Prepares an answer to that email."
+      }
+    ]
+  },
+  "ask-before-gmail-is-connected": {
+    "width": 456,
+    "height": 600,
+    "label": "No mail connected",
+    "under": "The chat of your bot",
+    "alt": "A question about mail before Gmail is connected: the agent says it does not know and offers to connect",
+    "when": "someone asks what happens if they ask about mail before connecting Gmail",
+    "notes": [
+      {
+        "name": "Honest answer",
+        "text": "It does not make emails up."
+      },
+      {
+        "name": "How long",
+        "text": "The key is pasted into a protected window."
+      },
+      {
+        "name": "Connect",
+        "text": "Opens the first of the five steps."
+      }
+    ]
+  },
+  "who-waits-for-your-decision": {
+    "width": 456,
+    "height": 600,
+    "label": "Waiting for you",
+    "under": "Personal HQ",
+    "alt": "The list of what waits for you: three decisions from the browser, mail and a matter, and one for later",
+    "when": "someone asks where they see everything that needs their decision",
+    "notes": [
+      {
+        "name": "From the browser",
+        "text": "It reached the last button and stopped."
+      },
+      {
+        "name": "From the mail",
+        "text": "The text is ready and waits for your yes."
+      },
+      {
+        "name": "From a matter",
+        "text": "All have answered, the choice is yours."
+      },
+      {
+        "name": "Later",
+        "text": "These decisions have no deadline."
+      }
+    ]
+  },
+  "whose-answer-you-wait-for": {
+    "width": 456,
+    "height": 620,
+    "label": "Waiting for an answer",
+    "under": "Mail, By topic",
+    "alt": "Emails and forms awaiting an answer: one reply to check, one received and two still awaited",
+    "when": "someone asks how to see who has not answered them",
+    "notes": [
+      {
+        "name": "You decide",
+        "text": "It looks like a reply, but there is no proof."
+      },
+      {
+        "name": "Answered",
+        "text": "The price and the day are in the line."
+      },
+      {
+        "name": "Still waiting",
+        "text": "The answer to a form comes to your mail too."
+      },
+      {
+        "name": "Last check",
+        "text": "Spam is checked together with the inbox."
+      }
+    ]
+  },
+  "morning-email-summary": {
+    "width": 456,
+    "height": 570,
+    "label": "Morning summary",
+    "under": "The chat of your bot",
+    "alt": "The morning mail summary in Telegram: who waits for an answer, a water bill and emails to leave unopened",
+    "when": "someone asks what the daily email summary looks like",
+    "notes": [
+      {
+        "name": "Who waits",
+        "text": "The people and what they wait for."
+      },
+      {
+        "name": "Money and dates",
+        "text": "The sum and the day it is taken."
+      },
+      {
+        "name": "The rest",
+        "text": "How many emails you can leave unopened."
+      },
+      {
+        "name": "The list",
+        "text": "Opens the list of the day."
+      }
+    ]
+  },
+  "urgent-email-alert": {
+    "width": 456,
+    "height": 560,
+    "label": "Urgent mail",
+    "under": "The chat of your bot",
+    "alt": "An urgent email in Telegram: a hosting payment failed, the site goes off tomorrow, the link was not opened",
+    "when": "someone asks what happens when an email cannot wait until morning",
+    "notes": [
+      {
+        "name": "What and when",
+        "text": "The reason it disturbs you."
+      },
+      {
+        "name": "Caution",
+        "text": "Such emails are often faked, so the link is left alone."
+      },
+      {
+        "name": "Later",
+        "text": "It reminds you once."
+      }
+    ]
+  },
+  "open-a-group-of-emails": {
+    "width": 456,
+    "height": 560,
+    "label": "A group is open",
+    "under": "Mail, a group",
+    "alt": "The unread emails of the group Work: five senders, each with the time and one line about what they want",
+    "when": "someone asks what they see after pressing Open on a group of emails",
+    "notes": [
+      {
+        "name": "How many",
+        "text": "The same number as in the message."
+      },
+      {
+        "name": "When it came",
+        "text": "A blue dot marks the unread ones."
+      },
+      {
+        "name": "The point",
+        "text": "One line in place of the whole email."
+      }
+    ]
+  },
+  "a-group-of-emails-is-read": {
+    "width": 456,
+    "height": 620,
+    "label": "A group is read",
+    "under": "The chat of your bot",
+    "alt": "The chat after reading the group Work: its big card is now a thin line, the group Personal is unchanged",
+    "when": "someone asks what happens to the card of a group after they read it",
+    "notes": [
+      {
+        "name": "Another group",
+        "text": "Not opened yet, so it has not changed."
+      },
+      {
+        "name": "Thin card",
+        "text": "Everything here is done."
+      },
+      {
+        "name": "When read",
+        "text": "The day and the minute."
+      }
+    ]
+  },
+  "one-more-email-in-a-group": {
+    "width": 456,
+    "height": 770,
+    "label": "One more email",
+    "under": "The chat of your bot",
+    "alt": "One more work email has come: a new card of the group stands at the bottom of the chat with one unread",
+    "when": "someone asks what happens when another email comes to a group they have read",
+    "notes": [
+      {
+        "name": "Another group",
+        "text": "It stays where it was."
+      },
+      {
+        "name": "Your talk",
+        "text": "Your words and the answers stay in the chat."
+      },
+      {
+        "name": "New card",
+        "text": "A group always has one card in the chat."
+      },
+      {
+        "name": "Counted anew",
+        "text": "Emails you read before are not counted."
+      }
+    ]
+  },
+  "newsletters-once-a-day": {
+    "width": 456,
+    "height": 740,
+    "label": "Newsletters",
+    "under": "The chat of your bot",
+    "alt": "The group Offers in the morning chat: one phrase about twelve newsletters, with a button to open them",
+    "when": "someone asks how often the agent writes about newsletters",
+    "notes": [
+      {
+        "name": "Offers",
+        "text": "A grey label, as in the rule."
+      },
+      {
+        "name": "How many",
+        "text": "Newsletters you have not seen yet."
+      },
+      {
+        "name": "One phrase",
+        "text": "Whether anything is urgent and who has discounts."
+      },
+      {
+        "name": "Open",
+        "text": "Leads to the list."
+      },
+      {
+        "name": "Another group",
+        "text": "Your emails are told at once."
+      }
+    ]
+  },
+  "open-the-newsletters": {
+    "width": 456,
+    "height": 610,
+    "label": "The newsletters",
+    "under": "Mail, a group",
+    "alt": "All newsletters in one list: a phrase about twelve of them, then one line for each with the time",
+    "when": "someone asks how to look through all the newsletters at once",
+    "notes": [
+      {
+        "name": "How many",
+        "text": "A blue dot marks those you have not seen."
+      },
+      {
+        "name": "About all",
+        "text": "One phrase for the whole list."
+      },
+      {
+        "name": "One line each",
+        "text": "What is offered and until which day."
+      },
+      {
+        "name": "When it came",
+        "text": "The hour today, or the day before."
+      }
+    ]
+  },
+  "emails-by-topic": {
+    "width": 456,
+    "height": 660,
+    "label": "By topic",
+    "under": "Mail, Emails",
+    "alt": "Mail sorted by topic: family, home, money, work, trips and newsletters, each with a count and the latest news",
+    "when": "someone asks whether the agent sorts their mail by topic",
+    "notes": [
+      {
+        "name": "Who waits",
+        "text": "Leaves those who wait for you."
+      },
+      {
+        "name": "A topic",
+        "text": "Eight are ready, and you can add your own."
+      },
+      {
+        "name": "Newsletters",
+        "text": "Set aside and not deleted."
+      },
+      {
+        "name": "Labels",
+        "text": "They appear in Gmail, and yours stay untouched."
+      }
+    ]
+  },
+  "whole-history-with-one-person": {
+    "width": 456,
+    "height": 740,
+    "label": "One history",
+    "under": "Mail, a topic",
+    "alt": "The whole history with South Furniture: a form on a site, their answers and your reply in one feed",
+    "when": "someone asks to see everything they have exchanged with one person or shop",
+    "notes": [
+      {
+        "name": "Labels",
+        "text": "The topic and who waits for whom."
+      },
+      {
+        "name": "The matter",
+        "text": "This correspondence belongs to it."
+      },
+      {
+        "name": "A site form",
+        "text": "Part of the history too, with its picture."
+      },
+      {
+        "name": "The answer",
+        "text": "Recognised by a mark in the address."
+      },
+      {
+        "name": "Write",
+        "text": "You see the text before it goes."
+      }
+    ]
+  },
+  "check-the-mail-from-the-home-page": {
+    "width": 456,
+    "height": 560,
+    "label": "On the home screen",
+    "under": "Personal HQ, home",
+    "alt": "The home screen of Personal HQ: the mail line says no emails yet and has a button to check now",
+    "when": "someone asks whether they can check the mail without opening it",
+    "notes": [
+      {
+        "name": "The button",
+        "text": "It stands here while there are no emails."
+      },
+      {
+        "name": "Last check",
+        "text": "The hour the agent last looked."
+      },
+      {
+        "name": "Waits for you",
+        "text": "Questions of your matters stay in place."
+      }
+    ]
+  },
+  "no-emails-yet-today": {
+    "width": 456,
+    "height": 560,
+    "label": "An empty day",
+    "under": "Mail, Emails",
+    "alt": "An empty day of mail: the time of the last and the next check, and a button to check the mail",
+    "when": "someone asks what to press when the day has no emails and they expect one",
+    "notes": [
+      {
+        "name": "When it looked",
+        "text": "The last check and the next one."
+      },
+      {
+        "name": "Check now",
+        "text": "The answer appears right here."
+      },
+      {
+        "name": "By topic",
+        "text": "Earlier emails open from here."
+      }
+    ]
+  },
+  "no-new-emails-check-again": {
+    "width": 456,
+    "height": 560,
+    "label": "Nothing new",
+    "under": "Mail, Emails",
+    "alt": "After a check: no new emails, the time of the check and a button to check once again",
+    "when": "someone asks how they know the check really happened",
+    "notes": [
+      {
+        "name": "The answer",
+        "text": "It stands where the button was."
+      },
+      {
+        "name": "How fresh",
+        "text": "The time shows the answer is new."
+      },
+      {
+        "name": "Once more",
+        "text": "Looks at the mail again."
+      }
+    ]
+  },
+  "one-new-email-has-come": {
+    "width": 456,
+    "height": 560,
+    "label": "It has come",
+    "under": "Mail, Emails",
+    "alt": "After a check one email has come from Norte Fund, marked with the word new, waiting for you",
+    "when": "someone asks what they see when the expected email has arrived",
+    "notes": [
+      {
+        "name": "What it found",
+        "text": "How many came and when it looked."
+      },
+      {
+        "name": "New",
+        "text": "Only emails of this check carry the word."
+      }
+    ]
+  },
+  "check-the-mail-from-the-list": {
+    "width": 456,
+    "height": 760,
+    "label": "Above the list",
+    "under": "Mail, Emails",
+    "alt": "A day with emails: a line with the last check and a check button stands above the list",
+    "when": "someone asks whether they can check the mail on a day that already has emails",
+    "notes": [
+      {
+        "name": "The button",
+        "text": "The time of the last check is beside it."
+      },
+      {
+        "name": "Waiting for you",
+        "text": "First those who need an answer."
+      },
+      {
+        "name": "Handled",
+        "text": "What you have already answered."
+      }
+    ]
+  },
+  "change-a-reply-in-your-language": {
+    "width": 456,
+    "height": 950,
+    "label": "A correction",
+    "under": "Personal HQ, a matter",
+    "alt": "A reply changed by your words: the new hour is marked in the Spanish text and in your translation",
+    "when": "someone asks how to correct a reply written in a language they do not know",
+    "notes": [
+      {
+        "name": "The old reply",
+        "text": "It folds into one line."
+      },
+      {
+        "name": "Your words",
+        "text": "You correct in your own language."
+      },
+      {
+        "name": "The new text",
+        "text": "The new hour is in the text that will go."
+      },
+      {
+        "name": "The translation",
+        "text": "It follows the new reply, so you see a mistake before sending."
+      }
+    ]
+  },
+  "choose-whom-to-answer": {
+    "width": 456,
+    "height": 640,
+    "label": "Whom to answer",
+    "under": "Mail, Chat",
+    "alt": "The agent asks whom to answer: two people are waiting for your yes, the fund and the school",
+    "when": "someone asks what happens when it is not clear which email to answer",
+    "notes": [
+      {
+        "name": "Why it asks",
+        "text": "The agent does not guess whom you mean."
+      },
+      {
+        "name": "Who and what",
+        "text": "The name and what the email was about."
+      },
+      {
+        "name": "Both",
+        "text": "Two separate emails go."
+      }
+    ]
+  },
+  "send-one-request-to-three-people": {
+    "width": 456,
+    "height": 960,
+    "label": "Before sending",
+    "under": "Personal HQ, a matter",
+    "alt": "One request to three people before sending: the names, the Spanish text and your translation",
+    "when": "someone asks whether one request can go to several people at once",
+    "notes": [
+      {
+        "name": "Separate emails",
+        "text": "Nobody learns whom else you asked."
+      },
+      {
+        "name": "To whom",
+        "text": "All the people at once."
+      },
+      {
+        "name": "What goes",
+        "text": "In their language, with a translation for you below."
+      },
+      {
+        "name": "The way",
+        "text": "Shows how the request reaches each one."
+      }
+    ]
+  },
+  "who-gets-the-email-and-how": {
+    "width": 456,
+    "height": 610,
+    "label": "Who and how",
+    "under": "Personal HQ, a matter",
+    "alt": "Who gets the request and how: two people by email, a shop through the form on its site",
+    "when": "someone asks what happens if a shop has no email address",
+    "notes": [
+      {
+        "name": "By email",
+        "text": "The whole address is in sight."
+      },
+      {
+        "name": "By a form",
+        "text": "The form is filled in, and the answer comes to your mail."
+      },
+      {
+        "name": "The text",
+        "text": "Opens, and you can change it."
+      },
+      {
+        "name": "One yes",
+        "text": "One press covers all three."
+      }
+    ]
+  },
+  "three-emails-sent": {
+    "width": 456,
+    "height": 660,
+    "label": "Sent",
+    "under": "Personal HQ, a matter",
+    "alt": "The request went to all three: who got it by email and who through a form, and the agent now waits",
+    "when": "someone asks what happens after the request is sent",
+    "notes": [
+      {
+        "name": "What went",
+        "text": "Each person is named, with the way used."
+      },
+      {
+        "name": "What next",
+        "text": "At once on a signal from Gmail, or every ten minutes."
+      },
+      {
+        "name": "The reminder",
+        "text": "It asks you before reminding anybody."
+      }
+    ]
+  },
+  "one-of-three-emails-did-not-go": {
+    "width": 456,
+    "height": 670,
+    "label": "One did not go",
+    "under": "Personal HQ, a matter",
+    "alt": "Two emails of three went: the shop did not get its one, and a button sends it again only there",
+    "when": "someone asks what happens if an email fails to send",
+    "notes": [
+      {
+        "name": "Went",
+        "text": "With the time for each person."
+      },
+      {
+        "name": "Did not go",
+        "text": "The reason is written above."
+      },
+      {
+        "name": "Again",
+        "text": "The other two get no second email."
+      },
+      {
+        "name": "Leave it",
+        "text": "The matter goes on without this shop."
+      }
+    ]
+  },
+  "answers-with-price-and-day": {
+    "width": 456,
+    "height": 700,
+    "label": "Answers",
+    "under": "Personal HQ, a matter",
+    "alt": "Two answers in the chat of a matter: each card gives the price and the day",
+    "when": "someone asks how the answers to their request are shown",
+    "notes": [
+      {
+        "name": "The point",
+        "text": "Price and day stand in the title."
+      },
+      {
+        "name": "Whose answer",
+        "text": "Known by the email it answers, whatever the signature says."
+      },
+      {
+        "name": "Full words",
+        "text": "The email itself, as it was written."
+      }
+    ]
+  },
+  "answer-found-in-spam": {
+    "width": 456,
+    "height": 660,
+    "label": "Found in spam",
+    "under": "Personal HQ, a matter",
+    "alt": "An answer found in spam: recognised by an address with a tag, its links and files left closed",
+    "when": "someone asks what happens if an answer lands in spam",
+    "notes": [
+      {
+        "name": "From where",
+        "text": "The agent checks spam too."
+      },
+      {
+        "name": "The tag",
+        "text": "An address that only this shop knows."
+      },
+      {
+        "name": "Caution",
+        "text": "In an email from spam it opens nothing."
+      }
+    ]
+  },
+  "compare-the-answers-and-choose": {
+    "width": 456,
+    "height": 700,
+    "label": "You choose",
+    "under": "Personal HQ, a matter",
+    "alt": "Three answers in one table with price and day, and a button for each name: who do you take",
+    "when": "someone asks how to compare several offers that came by email",
+    "notes": [
+      {
+        "name": "Price",
+        "text": "As the person named it."
+      },
+      {
+        "name": "Day",
+        "text": "When they can come."
+      },
+      {
+        "name": "Your choice",
+        "text": "A press on a name prepares replies to all three."
+      }
+    ]
+  },
+  "accept-one-and-thank-the-others": {
+    "width": 456,
+    "height": 790,
+    "label": "Yes and no",
+    "under": "Personal HQ, a matter",
+    "alt": "Two texts before sending: a yes for Pedro and a polite refusal for the other two",
+    "when": "someone asks how to accept one offer and decline the others",
+    "notes": [
+      {
+        "name": "The yes",
+        "text": "With the day and the hour."
+      },
+      {
+        "name": "The refusal",
+        "text": "The others do not have to guess."
+      },
+      {
+        "name": "One only",
+        "text": "The refusals are not sent."
+      }
+    ]
+  },
+  "remind-somebody-who-is-silent": {
+    "width": 456,
+    "height": 660,
+    "label": "A reminder",
+    "under": "Personal HQ, a matter",
+    "alt": "Basilio has been silent for three days: the mail is checked and a short reminder is ready",
+    "when": "someone asks what happens when somebody does not answer",
+    "notes": [
+      {
+        "name": "What was checked",
+        "text": "With the time of the last check."
+      },
+      {
+        "name": "The text",
+        "text": "You see it before it goes."
+      },
+      {
+        "name": "Remind",
+        "text": "There is no second reminder."
+      },
+      {
+        "name": "Someone else",
+        "text": "Starts the search again."
+      }
+    ]
+  },
+  "choose-how-to-get-the-gmail-key": {
+    "width": 456,
+    "height": 730,
+    "label": "Connect Gmail",
+    "under": "Two ways, step 2 of 5",
+    "alt": "Two ways to get a Gmail app password, with the agent in the browser or by yourself: step 2 of 5",
+    "when": "someone asks whether they can connect Gmail without technical knowledge, or from a phone",
+    "notes": [
+      {
+        "name": "A spare key",
+        "text": "Google calls it an app password. It is made for one program and can be taken back any day."
+      },
+      {
+        "name": "With the agent",
+        "text": "The agent opens the page in your Chrome and fills in the name."
+      },
+      {
+        "name": "By yourself",
+        "text": "Four actions on one page of Google."
+      },
+      {
+        "name": "More about it",
+        "text": "Both explanations are one press away, not on the way."
+      }
+    ]
+  },
+  "create-the-key-with-the-agent": {
+    "width": 456,
+    "height": 760,
+    "label": "With the agent",
+    "under": "It opens the right page",
+    "alt": "Creating a Gmail app password with the agent: it opens Google's page and types the name, you sign in, press Create and copy the key",
+    "when": "someone asks what exactly the agent does in their browser while Gmail is being connected",
+    "notes": [
+      {
+        "name": "The right browser",
+        "text": "The key is made for the account that is signed in there."
+      },
+      {
+        "name": "What the agent does",
+        "text": "Two things only: it opens the page and types a name."
+      },
+      {
+        "name": "What you do",
+        "text": "Signing in, creating and copying stay in your hands."
+      },
+      {
+        "name": "The start",
+        "text": "Nothing happens in the browser before you press it."
+      }
+    ]
+  },
+  "create-the-gmail-key-yourself": {
+    "width": 456,
+    "height": 760,
+    "label": "By yourself",
+    "under": "Four actions on one page",
+    "alt": "Creating a Gmail app password yourself: four actions on Google's App passwords page",
+    "when": "someone wants to create a Gmail app password by hand, or Google does not let them create one",
+    "notes": [
+      {
+        "name": "Four actions",
+        "text": "Sign in, name, create and copy, return."
+      },
+      {
+        "name": "If it does not work",
+        "text": "The two usual reasons are written on the same screen."
+      },
+      {
+        "name": "The page of Google",
+        "text": "Opens the right page at once."
+      }
+    ]
+  },
+  "paste-the-gmail-key": {
+    "width": 456,
+    "height": 560,
+    "label": "Protected window",
+    "under": "The key stays out of the chat",
+    "alt": "Pasting the Gmail app password into a protected window with one field: step 4 of 5",
+    "when": "someone asks where the Gmail password goes, or whether the AI can see it",
+    "notes": [
+      {
+        "name": "The field",
+        "text": "The key is pasted once."
+      },
+      {
+        "name": "The protected window",
+        "text": "The key goes past the chat, the log and the model."
+      },
+      {
+        "name": "Connect",
+        "text": "The agent tries to open the mailbox and tells you at once if the key does not fit."
+      }
+    ]
+  },
+  "ask-about-hotel-check-in": {
+    "width": 456,
+    "height": 720,
+    "label": "Ask in the chat",
+    "under": "The answer from an email",
+    "alt": "Asking the email agent about hotel check-in in the chat of a trip: the answer comes from the hotel's email",
+    "when": "someone asks whether the agent can find a booking detail in old emails",
+    "notes": [
+      {
+        "name": "The question",
+        "text": "No need to name the hotel: the trip knows its own emails."
+      },
+      {
+        "name": "The money",
+        "text": "You did not ask, but you will need it at the desk."
+      },
+      {
+        "name": "Where it is from",
+        "text": "The sender and the day, so that you can check."
+      }
+    ]
+  },
+  "a-new-matter-finds-its-emails": {
+    "width": 456,
+    "height": 760,
+    "label": "Matters",
+    "under": "Emails find their matter",
+    "alt": "A new matter finds three similar emails in the mailbox and asks whether to add them",
+    "when": "someone asks what happens to emails that came before they started the matter",
+    "notes": [
+      {
+        "name": "Older than the trip",
+        "text": "The day and the gist of each email."
+      },
+      {
+        "name": "Your word",
+        "text": "They take their places in the history of the trip, each on its own day."
+      },
+      {
+        "name": "No",
+        "text": "The trip will not ask about these emails again."
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Is This Bill a Scam? Ask an AI Email Agent to Check",
+  "description": "An email says your site will be cut off. The AI email agent checks the real website for a debt and does not use the link in the email.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg037"
+    }
+  ]
+}

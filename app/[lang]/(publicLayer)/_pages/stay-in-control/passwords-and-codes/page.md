@@ -1,0 +1,57 @@
+---
+title: Passwords and Login Codes: What an AI Email Agent Hides
+h1: What happens to passwords in your emails
+description: Before a model reads an email, code on your computer looks for passwords, keys and login codes. See what it stops, what it hides and what it misses.
+snippet: Code on your computer looks for passwords and codes before a model reads the email
+status: open
+updated: 2026-12-27
+next: stay-in-control/who-sees-email, stay-in-control/closed-senders, connect-gmail/app-password
+---
+
+A model that reads an email also reads any password in it. So code on your computer looks at every email first.
+
+> "Did the hosting company send me new login details?"
+
+## What happens to each kind
+
+The code judges by the word next to a value, by its length and by what it is made of.
+
+| What is in the email | What happens |
+|---|---|
+| A login with a password, a key, a sign-in code | The email is stopped |
+| A password without a login, a card number | The value is replaced with “hidden” and the email goes on |
+| A door code | The email goes on and the code shows in the summary of the matter |
+
+## What you see
+
+For a stopped email you see a line such as “Sign-in details · Hosting · 15:20” and a button “In Gmail”. You read the email there.
+
+The agent does not keep the password itself anywhere, its log included.
+
+## How well it works
+
+The code was checked without a model, on invented emails and on test lines.
+
+| What was checked | Result |
+|---|---|
+| 20 invented emails with a password or a code | 19 hidden |
+| 152 ordinary emails | none damaged |
+| 163 lines with passwords from Samsung’s tests | 141 hidden |
+
+## What it can miss
+
+The code does not see a password in a picture or in a PDF, or a password that is one ordinary word.
+
+If a password gets past the code, the next step, which meets new emails, stops such an email, and it goes no further.
+
+For mail you never want read at all, [close the sender](/stay-in-control/closed-senders).
+
+## Questions
+
+### Why does a door code stay visible?
+
+You need it at the entrance. A door code is usually made of digits, no more than eight, while a password of eight characters mixes letters with digits.
+
+### Is the password of my mailbox treated the same way?
+
+The key to your mailbox is kept on your computer, apart from the emails. It does not go into the chat, the log or the model.

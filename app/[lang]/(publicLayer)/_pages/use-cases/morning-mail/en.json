@@ -1,0 +1,11 @@
+{
+  "title": "Anything Important in the Mail? Ask an AI Email Agent",
+  "description": "The AI email agent tells you what is urgent, who waits for an answer, what will be charged and which emails you can leave unopened.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg044"
+    }
+  ]
+}

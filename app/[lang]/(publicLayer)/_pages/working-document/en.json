@@ -1,0 +1,11 @@
+{
+  "title": "Working document",
+  "description": "The working document of the mail of this node: what it does, what is proven and what is not built yet.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-page",
+      "bid": "mp001"
+    }
+  ]
+}

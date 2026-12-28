@@ -130,6 +130,7 @@
     "check:mail-store": "node scripts/check-mail-store.mjs",
     "check:mail-lock": "node scripts/check-mail-lock.mjs",
     "test:mail-whole": "node lib/mail/whole.test.mjs",
+    "test:mail-guide": "node \"app/[lang]/(publicLayer)/_libs/guide.test.mjs\"",
     "test:mail-day": "node app/api/mail-day/mail-day.test.mjs",
     "test:mail-letter": "node app/api/mail-letter/mail-letter.test.mjs",
     "test:mail-draft": "node app/api/mail-draft/mail-draft.test.mjs",

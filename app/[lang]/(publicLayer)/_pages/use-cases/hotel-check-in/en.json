@@ -1,0 +1,11 @@
+{
+  "title": "Ask an AI Email Agent: What Time Is Hotel Check-In?",
+  "description": "You are on the way and need one line from an old email. The AI email agent finds the booking, says the time and what is left to pay, and shows the source.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg041"
+    }
+  ]
+}

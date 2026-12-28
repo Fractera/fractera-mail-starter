@@ -100,6 +100,8 @@ const PUBLIC_API_PREFIXES = [
   // 518-7: поиск по страницам отзывов — то же, что и так видно в списке `/reviews`. Запись (POST, DELETE) стережёт сам обработчик:
   // ключ элемента или вход архитектора.
   "/api/reviews",
+  // Step 11: the pictures of the open page /working-document; they lie in the data folder, not in public/.
+  "/api/working-document",
 ];
 
 // Non-content root pages that live at the ROOT and never take a language prefix
@@ -326,7 +328,9 @@ function languageRouter(request: NextRequest): NextResponse {
       url.pathname = without;
       return withLangCookie(NextResponse.redirect(url, 301), singleLang, request);
     }
-    return withLangCookie(internalRewrite(request, `/${singleLang}${pathname}`), singleLang, request);
+    // Step 11, measured 27 December 2026 on a built server: a rewrite made here goes out as `http://localhost:<port>/en/…` (Next writes 127.0.0.1 so), and a server started with HOSTNAME=127.0.0.1 took it
+    // for a foreign address: it asked itself over the network, and this very rule answered 301 to the plain address, for ever. The language is put by `rewrites()` of next.config.ts, inside the server.
+    return withLangCookie(NextResponse.next(), singleLang, request);
   }
 
   // Multi-language mode: language already present in the URL → pass through.
@@ -636,7 +640,7 @@ async function architectPagesGate(request: NextRequest): Promise<NextResponse | 
   // выше («день, когда у узла появится вход, — день, когда здесь появится проверка
   // роли»), наступил в 259-8/260 и не был закрыт: вход на `auth.<зона>` работал, а
   // ворота по-прежнему отвечали 404 всем. ✗ увидено владельцем: «Начать строить» на
-  // главной → страница ошибки браузера на `example.com/ru/architect/...`.
+  // главной → страница ошибки браузера на `throughsongs.com/ru/architect/...`.
   //
   // 🔒 ОТКАЗ ГОВОРИТ ОКНО ЗАМКА, А НЕ ПРОКСИ. Слово владельца 2026-09-21: «как это было
   // реализовано на образцовой странице… всплывало модальное окно, которое говорило, какая

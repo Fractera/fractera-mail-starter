@@ -1,0 +1,11 @@
+{
+  "title": "Gmail Connected: the First Check by Your AI Email Agent",
+  "description": "After you connect Gmail, the AI email agent counts what came in, sets newsletters aside and shows how many emails are important and what waits for you.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg006"
+    }
+  ]
+}

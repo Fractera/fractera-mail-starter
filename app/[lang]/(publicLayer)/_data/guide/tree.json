@@ -1,0 +1,220 @@
+[
+  {
+    "id": "connect-gmail",
+    "menu": "Connect Gmail",
+    "pages": [
+      {
+        "id": "why-connect",
+        "menu": "Why connect your mailbox"
+      },
+      {
+        "id": "app-password",
+        "menu": "Gmail app password"
+      },
+      {
+        "id": "trial-run",
+        "menu": "Trial run on 200 emails"
+      },
+      {
+        "id": "first-check",
+        "menu": "The first check"
+      }
+    ]
+  },
+  {
+    "id": "read",
+    "menu": "Read",
+    "pages": [
+      {
+        "id": "today",
+        "menu": "Today's mail"
+      },
+      {
+        "id": "one-email",
+        "menu": "One email, one summary"
+      },
+      {
+        "id": "ask",
+        "menu": "Ask about your mail"
+      },
+      {
+        "id": "waiting",
+        "menu": "Who is waiting for whom"
+      },
+      {
+        "id": "daily-summary",
+        "menu": "Daily summary and urgent mail"
+      },
+      {
+        "id": "groups",
+        "menu": "Groups of emails in the chat"
+      },
+      {
+        "id": "topics-and-people",
+        "menu": "Topics and people"
+      },
+      {
+        "id": "check-now",
+        "menu": "Check the mail now"
+      }
+    ]
+  },
+  {
+    "id": "reply",
+    "menu": "Reply",
+    "pages": [
+      {
+        "id": "in-your-words",
+        "menu": "Reply in your own words"
+      },
+      {
+        "id": "several-people",
+        "menu": "Write to several people"
+      },
+      {
+        "id": "answers",
+        "menu": "When the answers come"
+      },
+      {
+        "id": "choose-and-decline",
+        "menu": "Choose, decline, remind"
+      }
+    ]
+  },
+  {
+    "id": "run-matters",
+    "menu": "Run matters",
+    "pages": [
+      {
+        "id": "find-its-matter",
+        "menu": "How an email finds its matter"
+      },
+      {
+        "id": "new-matter",
+        "menu": "A new matter from an email"
+      },
+      {
+        "id": "inside-a-matter",
+        "menu": "Emails inside a matter"
+      },
+      {
+        "id": "files",
+        "menu": "Files from emails"
+      }
+    ]
+  },
+  {
+    "id": "stay-in-control",
+    "menu": "Stay in control",
+    "pages": [
+      {
+        "id": "passwords-and-codes",
+        "menu": "Passwords, keys and codes"
+      },
+      {
+        "id": "closed-senders",
+        "menu": "Senders it must not read"
+      },
+      {
+        "id": "who-sees-email",
+        "menu": "Who sees your email"
+      },
+      {
+        "id": "what-it-never-does",
+        "menu": "What it never does"
+      },
+      {
+        "id": "rules",
+        "menu": "Email rules"
+      },
+      {
+        "id": "settings",
+        "menu": "Settings"
+      },
+      {
+        "id": "troubleshooting",
+        "menu": "When something goes wrong"
+      }
+    ]
+  },
+  {
+    "id": "use-cases",
+    "menu": "Use cases",
+    "groups": [
+      {
+        "title": "Home",
+        "pages": [
+          {
+            "id": "find-a-repairman",
+            "menu": "“Find somebody to fix the drawer”"
+          },
+          {
+            "id": "email-to-task",
+            "menu": "“Make a matter of this email”"
+          }
+        ]
+      },
+      {
+        "title": "Money",
+        "pages": [
+          {
+            "id": "is-this-bill-real",
+            "menu": "“Will they really cut the site off?”"
+          },
+          {
+            "id": "cancel-a-subscription",
+            "menu": "“What am I being charged for?”"
+          }
+        ]
+      },
+      {
+        "title": "Shopping",
+        "pages": [
+          {
+            "id": "website-request",
+            "menu": "“I sent a request on a site”"
+          },
+          {
+            "id": "where-is-my-parcel",
+            "menu": "“Where is my parcel?”"
+          }
+        ]
+      },
+      {
+        "title": "Travel",
+        "pages": [
+          {
+            "id": "hotel-check-in",
+            "menu": "“What time is check-in?”"
+          }
+        ]
+      },
+      {
+        "title": "Family and school",
+        "pages": [
+          {
+            "id": "answer-the-school",
+            "menu": "“Say that two of us will come”"
+          }
+        ]
+      },
+      {
+        "title": "Work",
+        "pages": [
+          {
+            "id": "who-wrote-about",
+            "menu": "“Who wrote about investments?”"
+          },
+          {
+            "id": "morning-mail",
+            "menu": "“Anything important in the mail?”"
+          },
+          {
+            "id": "forward-the-contract",
+            "menu": "“Forward me the contract”"
+          }
+        ]
+      }
+    ]
+  }
+]

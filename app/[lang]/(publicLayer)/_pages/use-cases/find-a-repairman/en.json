@@ -1,0 +1,11 @@
+{
+  "title": "AI Email Agent: Find Somebody to Fix a Drawer",
+  "description": "Ask an AI email agent to write to repairmen, collect their prices and days, and answer the one you choose. Every email waits for your yes.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg035"
+    }
+  ]
+}

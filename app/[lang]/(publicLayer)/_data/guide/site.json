@@ -1,0 +1,40 @@
+{
+  "name": "AI email agent",
+  "brand": "Fractera Mail",
+  "starter": {
+    "href": "https://fractera.ai/en/starters/mail",
+    "key": "AI email agent starter kit",
+    "button": "Get the mail starter"
+  },
+  "code": {
+    "href": "https://github.com/Fractera/fractera-mail-starter",
+    "id": "Fractera/fractera-mail-starter",
+    "button": "Code on GitHub"
+  },
+  "maker": {
+    "name": "Fractera",
+    "href": "https://fractera.ai/en",
+    "logo": "logo.png"
+  },
+  "social": [
+    {
+      "name": "Telegram",
+      "href": "https://t.me/claude_ai_agents_in_telegram"
+    },
+    {
+      "name": "X",
+      "href": "https://x.com/ikovalchuk15716",
+      "handle": "@ikovalchuk15716"
+    }
+  ],
+  "snippet": {
+    "ticks": [
+      "Open source",
+      "Your data stays yours",
+      "Sends only after your yes",
+      "Works in Telegram",
+      "Free"
+    ]
+  },
+  "summary": "An AI email agent for Gmail that runs on your own computer and talks to you in Telegram: it reads the mailbox, tells you what needs you, writes replies and sends them only after your yes."
+}

@@ -1,0 +1,11 @@
+{
+  "title": "AI Email Agent: Save Files From Emails Into a Matter",
+  "description": "Your AI email agent shows the files of an email in its matter. A file is saved only when you press the button, and you know who reads it.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg025"
+    }
+  ]
+}

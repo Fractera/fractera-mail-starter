@@ -46,8 +46,8 @@
     "Reads its own name from this passport at start (lib/own-id.ts); no name of the element is written in its code."
   ],
   "languages": {
-    "count": 2,
-    "note": "en is the base, ru the translation; the set is this site's own setting (NEXT_PUBLIC_SUPPORTED_LANGUAGES, kind own)."
+    "count": 1,
+    "note": "en alone (step 11: the site of the mail speaks English, its addresses have no language); the set is this site's own setting (NEXT_PUBLIC_SUPPORTED_LANGUAGES, kind own)."
   },
   "license": "MIT"
 }

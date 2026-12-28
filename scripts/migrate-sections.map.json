@@ -250,10 +250,15 @@
       "sign-in events, block",
       "\\bblocks the server\\b",
       "MCP у блоков",
-      "нижний блок с информации"
+      "нижний блок с информации",
+      "Both blocks change by one thought",
+      "The upper block is what goes, in their language",
+      "The lower block is a translation only for you",
+      "Both blocks change, so you can check the new text",
+      "the person sees one block and the key says"
     ],
     "files": [
-      "components/block-highlight/", "lib/mail/examples.json"
+      "components/block-highlight/"
     ]
   },
   "skip": [

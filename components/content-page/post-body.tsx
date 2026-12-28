@@ -3,7 +3,7 @@ import type { PageItem } from '@/lib/content/page-items'
 import { renderPage, type KindSet } from '@/components/sections/page-body'
 
 /** Виджеты ветки: имя → отрисовка на языке страницы (`<ветка>/_widgets/index.tsx`). */
-export type WidgetSet = Record<string, (lang: string) => ReactNode>
+export type WidgetSet = Record<string, (lang: string, slug?: string) => ReactNode>
 
 // PostBody — тонкая обёртка над набором секций элемента (`components/sections/index.ts`, фабрика `page-body`).
 // Любая поверхность с содержимым рисует тело одинаково; новая секция — одна папка и строка набора (314-2, 717-2).

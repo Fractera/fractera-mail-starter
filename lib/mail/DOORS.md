@@ -1,5 +1,5 @@
 ## The doors, field by field
-The number is the screen of the caller's drawings that shows the field; «code» — no screen shows it, the caller's code needs it. Times are unix seconds. Every answer also has `ok` (code). Words (`title`, `why`, `line`, `note`) come in `lang`.
+The number is the screen of our page (the working document of the data folder) that shows the field; «code» — no screen shows it, the caller's code needs it. Times are unix seconds. Every answer also has `ok` (code). Words (`title`, `why`, `line`, `note`) come in `lang`.
 
 ### A refusal of any door — `{ok:false, error, why}`
 | Field | What | Screen |

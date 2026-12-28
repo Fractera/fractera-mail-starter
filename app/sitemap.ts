@@ -4,6 +4,8 @@ import { SUPPORTED_LANGUAGES } from "@/config/translations/translations.config"
 import { urlFor } from "@/lib/seo/alternates"
 import { indexableLanguages } from "@/lib/seo/translation-state"
 import { branchRoot, branchChildren } from "@/lib/page-tree"
+import { guide, isCanonicalHere } from "@/app/[lang]/(publicLayer)/_libs/guide"
+import { PICTURE } from "@/app/[lang]/(publicLayer)/_libs/guide-load.mjs"
 
 // ГЛАВНАЯ КАРТА САЙТА — страницы, множество которых конечно и авторское.
 //
@@ -65,15 +67,25 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Источник правды один на все три сигнала: `lib/seo/translation-state.ts`.
   const out: MetadataRoute.Sitemap = []
 
+  // Step 11: the pages of the guide, both levels, with their pictures. On an address that is not their own they are closed to search, so its map is empty.
+  const s = guide()
+  if (!isCanonicalHere(s.canonical)) return []
+  const picture = (a: string) => s.url(a.slice(1))
+  for (const p of s.pages) {
+    out.push({ url: s.url(p.path), lastModified: p.meta.updated, changeFrequency: "weekly", priority: p.path ? 0.8 : 1,
+      images: [picture(PICTURE.cover(p.coverName)), ...p.parts.flatMap((b) => (b.kind === "screens" ? b.names : [])).map((n) => picture(PICTURE.screen(n)))] })
+  }
+
   // 🪦 БЛОГ УДАЛЁН ИЗ ПРОЕКТА (229-2, 2026-09-18, по слову владельца). Здесь
   // стоял перечень раздела /blog и всех его постов — вместе с разделом он
   // потерял предмет.
   const home = branchRoot("(publicLayer)")
-  if (home) for (const lang of indexableLanguages(home)) {
+  if (home && !s.by.has("")) for (const lang of indexableLanguages(home)) {
     out.push({ url: urlFor(lang, ""), changeFrequency: "daily", priority: 1 })
   }
 
   for (const page of branchChildren("(publicLayer)")) {
+    if (s.by.has(page.slug) || page.meta.noindex === true) continue
     for (const lang of indexableLanguages(page)) {
       out.push({ url: urlFor(lang, `/${page.slug}`), changeFrequency: "weekly", priority: 0.5 })
     }

@@ -39,6 +39,10 @@ const ALLOWED = new Map([
   ['app/[lang]/(publicLayer)/[slug]/snippet.png/route.ts', 'сниппет любого ребёнка публичной ветки'],
   ['app/api/own-service-props/route.ts', 'паспорт элемента — главная дверь (шаг узла 417; владелец 2026-10-06: «сервер который возвращает этот файл наружу, пока … без ключа»)'],
   ['app/api/a2a/route.ts', 'конечная точка A2A (привязка JSON-RPC, A2A v1.0; владелец 2026-10-05: «сейчас, делай конечную точку A2A»)'],
+  // step 11 (the owner's yes of 2026-12-27 to the 45 pages): the second level of the public branch, /<section>/<page>
+  ['app/[lang]/(publicLayer)/[slug]/[page]/page.tsx', 'второй уровень публичной ветки — страницы _pages/<раздел>/<страница>/'],
+  ['app/[lang]/(publicLayer)/[slug]/[page]/index.md/route.ts', 'markdown-двойник страницы второго уровня'],
+  ['app/[lang]/(publicLayer)/[slug]/[page]/snippet.png/route.ts', 'сниппет страницы второго уровня'],
   ['app/.well-known/agent-card.json/route.ts', 'визитка A2A элемента (спецификация A2A v1.0, шаг узла 406-3)'],
   ['app/api/a2a/tasks/[id]/route.ts', 'ответ агента элемента в задачу A2A (шаг узла 409-2; владелец 2026-10-05: «Разрешить дверь»)'],
   // защищённый слой: четыре ветки-категории
@@ -95,6 +99,7 @@ const ALLOWED = new Map([
   ['app/api/shell/[lang]/route.ts', 'шапка и подвал для служб узла'],
   ['app/api/users/[id]/route.ts', 'одна учётная запись'],
   ['app/api/users/route.ts', 'учётные записи'],
+  ['app/api/working-document/[file]/route.ts', 'a picture of the working document, kept in the data folder outside git (step 11, the word of the core of 28 December 2026)'],
   ['app/api/mailbox/route.ts', 'door mailbox: name the caller\'s mailbox, sign in, tell its state (door:add, node step 548-16)'],
   ['app/api/mail-settings/route.ts', 'door mail-settings: switch the mail on or off and keep its settings (door:add, node step 548-16)'],
   ['app/api/mail-closed/route.ts', 'door mail-closed: keep the senders whose letters are never read (door:add, node step 548-16)'],

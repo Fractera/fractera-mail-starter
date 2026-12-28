@@ -31,11 +31,14 @@ const ogImageOf = (own: string | undefined, segments: string[], subPath: string)
  *  маршрут — проект чистый»); страница ставит виджет в последовательность `body` на своё место (423). */
 export type { WidgetSet }
 
+/** Step 11: what a page says of itself when its own data says it (the guide of the mail); null — the common metadata. */
+export type OwnMetadata = (slug: string) => Metadata | null
+
 /** 423: страница без рамки — только её виджеты, по порядку последовательности. */
 function bareWidgets(page: TreePage, lang: string, set: WidgetSet | undefined) {
   return wordsIn(page, lang).body
     .filter((b) => b.kind.startsWith('widget-'))
-    .map((b, i) => <Fragment key={`${b.kind}-${i}`}>{set?.[b.kind]?.(lang) ?? null}</Fragment>)
+    .map((b, i) => <Fragment key={`${b.kind}-${i}`}>{set?.[b.kind]?.(lang, page.slug) ?? null}</Fragment>)
 }
 
 const ARCHITECT_PAGE = /^\/([a-z]{2})\/architect\/(build\/[a-z-]+)$/
@@ -105,12 +108,13 @@ function contentOf(page: TreePage, lang: string, segments: string[]) {
 type Crumb = { label: string; href?: string }
 
 /**
- * АДРЕС СТРАНИЦЫ ДЛЯ ПОДСВЕТКИ (317-2): обёртка `display: contents` (на вёрстку не влияет) с `data-page` — адрес страницы —
+ * 🔒 The wrapper HAS A BOX (28 December 2026): with `display: contents` Next skipped it after a click on a link and scrolled to its next sibling, the footer.
+ * АДРЕС СТРАНИЦЫ ДЛЯ ПОДСВЕТКИ (317-2): обёртка (колонка во всю высоту) с `data-page` — адрес страницы —
  * и `data-file` — файл данных, из которого нарисован этот язык. Рамка подсветки берёт отсюда «страница · файл», а из
  * части — её `bid`; этого достаточно, чтобы агент открыл ровно тот абзац.
  */
 function PageAddress({ page, file, children }: { page: string; file: string; children: React.ReactNode }) {
-  return <div data-page={page} data-file={file} style={{ display: 'contents' }}>{children}</div>
+  return <div data-page={page} data-file={file} style={{ display: 'flex', flexDirection: 'column', flex: '1 1 auto', minWidth: 0 }}>{children}</div>
 }
 
 function dataFile(tree: TreePage, dir: string[], lang: string): string {
@@ -122,7 +126,7 @@ function dataFile(tree: TreePage, dir: string[], lang: string): string {
  * Корень ветки: `segments` — путь папки ветки внутри `app/[lang]`, `subPath` — её адрес без языка.
  * 🔒 Данные читаются при каждой отрисовке, не при загрузке модуля: иначе правка JSON не дошла бы до сайта без перезапуска.
  */
-export function rootPage(opts: { segments: string[]; subPath: string; titleInBody?: boolean; crumbs?: boolean; widgets?: WidgetSet }) {
+export function rootPage(opts: { segments: string[]; subPath: string; titleInBody?: boolean; crumbs?: boolean; widgets?: WidgetSet; metadata?: OwnMetadata }) {
   function build() {
     const page = branchRoot(...opts.segments)
     if (!page) throw new Error(`branch root without _data/en.json: ${opts.segments.join('/')}`)
@@ -141,7 +145,7 @@ export function rootPage(opts: { segments: string[]; subPath: string; titleInBod
     })
   }
   async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
-    return build().generateMetadata({ params })
+    return opts.metadata?.('') ?? build().generateMetadata({ params })
   }
   async function Page({ params }: { params: Promise<{ lang: string }> }) {
     const { lang } = await params
@@ -169,7 +173,7 @@ type SlugParam = string | string[]
 const slugOf = (slug: SlugParam) => (Array.isArray(slug) ? slug.join('/') : slug)
 
 // 717-3: `moreSections` — the sections a child draws besides the element's set, by its slug (a design prototype's own, until the pin).
-export function childRoute(opts: { segments: string[]; subPath: string; widgets?: WidgetSet; moreSections?: (slug: string) => KindSet | undefined }) {
+export function childRoute(opts: { segments: string[]; subPath: string; widgets?: WidgetSet; metadata?: OwnMetadata; closed?: () => boolean; moreSections?: (slug: string) => KindSet | undefined }) {
   function build(slug: string) {
     const page = branchChild(opts.segments, slug)
     if (!page) return null
@@ -180,7 +184,7 @@ export function childRoute(opts: { segments: string[]; subPath: string; widgets?
     const factory = createContentPage({
       data: { overrides: page.overrides },
       closedBranch: !isPublic(opts.segments),
-      noindex: page.meta.noindex === true,
+      noindex: page.meta.noindex === true || opts.closed?.() === true,
       meta: { subPath: `${opts.subPath}/${slug}`, ogImage: ogImageOf(page.meta.ogImage, opts.segments, `${opts.subPath}/${slug}`), service: page.meta.service },
       resolve: (lang) => contentOf(page, lang, opts.segments),
       widgets: opts.widgets,
@@ -200,7 +204,8 @@ export function childRoute(opts: { segments: string[]; subPath: string; widgets?
   async function generateMetadata({ params }: { params: Promise<{ lang: string; slug: SlugParam }> }): Promise<Metadata> {
     const { lang } = await params
     const slug = slugOf((await params).slug)
-    const b = build(slug)
+    const b = build(slug), own = b && opts.metadata?.(slug)
+    if (own) return own
     return b ? b.factory.generateMetadata({ params: Promise.resolve({ lang }) }) : {}
   }
 

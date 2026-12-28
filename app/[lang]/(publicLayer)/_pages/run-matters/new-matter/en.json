@@ -1,0 +1,11 @@
+{
+  "title": "Email Agent: Start a New Matter From an Email",
+  "description": "When an email asks for something that takes several steps, your AI email agent offers a matter. One press, and the deadline and the person are inside.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg023"
+    }
+  ]
+}

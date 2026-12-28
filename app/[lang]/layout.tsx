@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import Script from "next/script";
+import { AnalyticsConsent } from "@/components/analytics-consent.client";
 import { notFound } from "next/navigation";
 import { Toaster } from "sonner";
 import { ThemeProvider } from "@/providers/theme-provider.client";
@@ -113,7 +113,7 @@ export default async function LangLayout({
   const { css: designCss, fontLinks: designFontLinks } = buildDesignCss();
 
   return (
-    <html lang={lang} suppressHydrationWarning className="scroll-smooth">
+    <html lang={lang} suppressHydrationWarning className="scroll-smooth" data-scroll-behavior="smooth">
       <head>
         <meta name="generator" content="Fractera" />
 
@@ -144,16 +144,6 @@ export default async function LangLayout({
             dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
           />
         ))}
-        {gaId && (
-          <>
-            <Script src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`} strategy="afterInteractive" />
-            <Script id="ga-init" strategy="afterInteractive">
-              {/* Consent Mode v2: denied until the visitor accepts in the banner; an earlier choice (localStorage
-                  `fractera-cookie-consent`, written by the banner) is applied before the first hit. */}
-              {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}var c=null;try{c=localStorage.getItem('fractera-cookie-consent')}catch(e){}var g=c==='accepted'?'granted':'denied';gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});gtag('js',new Date());gtag('config','${gaId}');`}
-            </Script>
-          </>
-        )}
       </head>
       <body className={`${bodyFontClass} min-h-screen flex flex-col`}>
         <ThemeProvider>
@@ -190,6 +180,7 @@ export default async function LangLayout({
             {/* Выключатель панели решает, есть ли баннер вообще. До 2026-08-12
                 он не проверялся: баннер показывался всегда, а переключатель в
                 панели не значил ничего. */}
+            {gaId && <AnalyticsConsent id={gaId} />}
             {bannerOn && <CookieBanner lang={lang} strings={bannerStrings} />}
             <Toaster position="bottom-right" richColors closeButton />
             {/* 260-3: плашка «вы вошли» — сверху, своим контейнером, как просил владелец. */}

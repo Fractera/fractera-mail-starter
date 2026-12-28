@@ -2,6 +2,8 @@ import { publicSurfaces, mdUrlFor, type Surface } from './surfaces'
 import { urlFor } from '@/lib/seo/alternates'
 import { getAppConfig, metaForLang } from '@/config/app-config'
 import { SUPPORTED_LANGUAGES, SINGLE_LANG_MODE } from '@/config/translations/translations.config'
+import { guide } from '@/app/[lang]/(publicLayer)/_libs/guide'
+import { llms, llmsFull } from '@/app/[lang]/(publicLayer)/_libs/guide-texts.mjs'
 import LLMS_EXTRA_JSON from './llms-extra.generated.json'
 
 // 451-5: документы для llms-full.txt, собранные `scripts/build-llms-extra.mjs` из `assets/llms-extra/<язык>/`.
@@ -42,6 +44,9 @@ function sectionTitle(section: Surface['section'], lang: string): string {
 
 /** Карта сайта для модели: H1, цитата, разделы со ссылками. */
 export function buildLlmsTxt(lang: string): string {
+  // step 11: the map of the guide, made of the parts its pages are drawn of; the other public pages stand under it
+  const rest = publicSurfaces(lang).filter((s) => s.subPath)
+  if (guide().pages.length) return `${llms(guide())}${rest.length ? `\n## Optional\n\n${rest.map((s) => `- [${s.title}](${mdUrlFor(lang, s.subPath)}): ${s.description}`).join('\n')}\n` : ''}`
   const cfg = getAppConfig()
   const meta = metaForLang(lang)
   const surfaces = publicSurfaces(lang)
@@ -80,6 +85,7 @@ export function buildLlmsTxt(lang: string): string {
 
 /** Полные тексты тех же страниц, одним документом. */
 export function buildLlmsFullTxt(lang: string): string {
+  if (guide().pages.length) return llmsFull(guide())
   const meta = metaForLang(lang)
   const surfaces = publicSurfaces(lang)
   const out: string[] = [

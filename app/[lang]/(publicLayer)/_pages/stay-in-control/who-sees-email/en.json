@@ -1,0 +1,11 @@
+{
+  "title": "Who Sees Your Email When an AI Email Agent Reads It?",
+  "description": "Who reads your mail with an AI email agent: Anthropic in the ordinary mode, TypeSafe too in Turbo, Telegram for short answers. Closed senders go nowhere.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg029"
+    }
+  ]
+}

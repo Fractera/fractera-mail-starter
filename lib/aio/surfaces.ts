@@ -2,6 +2,8 @@ import { pageToMarkdown, faqToMarkdown } from '@/lib/aio/page-to-markdown'
 import { urlFor, mdUrlFor } from '@/lib/seo/alternates'
 import { getAppConfig, metaForLang } from '@/config/app-config'
 import { branchChildren, branchRoot, wordsIn } from '@/lib/page-tree'
+import { guide } from '@/app/[lang]/(publicLayer)/_libs/guide'
+import { twin } from '@/app/[lang]/(publicLayer)/_libs/guide-texts.mjs'
 import { WIDGET_MARKDOWN } from '@/app/[lang]/(publicLayer)/_widgets/markdown'
 
 // ПЕРЕЧЕНЬ ПУБЛИЧНЫХ ПОВЕРХНОСТЕЙ — ОДИН НА ВЕСЬ AIO (шаг 505).
@@ -68,7 +70,10 @@ export function publicSurfaces(lang: string): Surface[] {
   // 🪦 РАЗДЕЛ /blog И ЕГО ПОСТЫ УДАЛЕНЫ (229-2, 2026-09-18).
 
   // 314-2: дети публичной ветки — из дерева данных; новая папка страницы попадает в карту для ИИ сама.
+  const pages = guide().by
   for (const child of branchChildren('(publicLayer)')) {
+    // step 11: the pages of the guide are named by the guide itself (lib/aio/llms.ts); a page closed to search is not offered to an agent
+    if (pages.has(child.slug) || child.meta.noindex === true) continue
     const page = wordsIn(child, lang)
     surfaces.push({
       subPath: `/${child.slug}`,
@@ -89,5 +94,8 @@ function widgetText(lang: string) {
 }
 
 export function surfaceFor(lang: string, subPath: string): Surface | undefined {
+  // step 11: a page of the guide gives its whole twin, made of the parts it is drawn of
+  const s = guide(), page = s.by.get(subPath.replace(/^\//, ''))
+  if (page) return { subPath, title: page.meta.title, description: page.meta.description, section: 'main', body: () => twin(s, page) }
   return publicSurfaces(lang).find(s => s.subPath === subPath)
 }

@@ -1,0 +1,11 @@
+{
+  "title": "Website Request Sent: an AI Email Agent Waits for the Reply",
+  "description": "You leave a request on a site and wait. The AI email agent catches the reply, even in spam, and puts it into the matter it belongs to.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg039"
+    }
+  ]
+}

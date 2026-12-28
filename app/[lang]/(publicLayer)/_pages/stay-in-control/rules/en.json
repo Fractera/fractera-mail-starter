@@ -1,0 +1,11 @@
+{
+  "title": "AI Email Agent Rules: Sort Your Mail in Your Own Words",
+  "description": "Tell your AI email agent which emails go where, in your own words. See which real emails fit, then save the rule. Two rules are ready from the start.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg031"
+    }
+  ]
+}

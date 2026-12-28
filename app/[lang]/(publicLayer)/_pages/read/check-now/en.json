@@ -1,0 +1,11 @@
+{
+  "title": "Check Mail Now: Ask Your AI Email Agent to Look at Once",
+  "description": "When you wait for an email, press one button: the AI email agent looks at once and shows what came, or says there is nothing new.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg015"
+    }
+  ]
+}

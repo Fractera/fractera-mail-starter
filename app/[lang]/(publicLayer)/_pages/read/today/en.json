@@ -1,0 +1,11 @@
+{
+  "title": "AI Email Agent: See Today’s Mail and Who Waits for You",
+  "description": "Your AI email agent sorts the day’s mail into emails that wait for you, handled ones and those that need no answer. Close the rest with one phrase.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg008"
+    }
+  ]
+}

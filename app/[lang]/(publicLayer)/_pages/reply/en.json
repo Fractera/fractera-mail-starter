@@ -1,0 +1,11 @@
+{
+  "title": "AI Email Agent That Writes Replies and Waits for Your Yes",
+  "description": "An AI email agent writes the reply from your words, shows it to you and sends it only after your yes. Then it waits for the answer.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg016"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# widget-static-mail-guide — the 45 pages about the mail
+
+One drawing for the front page and the 44 pages under it (step 11). A page's text is its own `page.md`; what they share lies in `(publicLayer)/_data/guide/`.
+
+- **Read** — `(publicLayer)/_libs/`: `doc.mjs` (the kinds a text is made of), `guide-load.mjs` (all pages, their order, next, covers), `guide.ts` (metadata, data for search, the switch of search), `guide-texts.mjs` (the twin, `llms.txt`, `llms-full.txt`).
+- **Drawn** — `frame.tsx` (the head with the menu, the page, the foot), `parts.tsx` (each kind of the text), `guide.module.css` (the parchment sheet; its colours live here alone). No script of ours.
+- **Pictures** — `public/images/guide/`: `covers/`, `screens/`, `snippets/`, `logo.png`. The blur in the HTML is made by `images:previews`.
+- **A text changes** only by the person's word: `npm run test:mail-guide` is red until its sum in `_data/guide/texts.json` is the new one.
+- **The working document** — `working-document.tsx`, a link in the foot that is there only where its words are, in the data folder (`widget-static-mail-page`).

@@ -4,9 +4,8 @@ A branch of the element's frame (node step 314-2). Lock of the branch: none — 
 
 ## The home page (node step 542)
 
-The sequence of `_data/<lang>.json` holds the widget `widget-static-reference-title` — one line in the centre of the screen,
-the page's own `title` — and `_data/meta.json` → `"bare": true` draws it alone, without the page frame. Replace the widget and the
-words to build your own home page.
+The front page of the guide of the mail and its 44 pages (step 11): each has a text `page.md` beside its `en.json`, one widget `widget-static-mail-guide` draws them all; what they share — the menu, the
+pictures' words — lies in `_data/guide/`. `_data/meta.json` → `"canonical"` is the address where they are open to search; on any other they are for people alone. `/working-document` is the architect's, on this node.
 
 ## What is here
 
@@ -14,6 +13,7 @@ words to build your own home page.
 |---|---|
 | `page.tsx` | the ROOT of the branch — `/<lang>`, words in `_data/{meta,en,ru}.json` |
 | `[slug]/page.tsx` | the ONE child route — draws every folder of `_pages/` |
+| `[slug]/[page]/page.tsx` | the second level — draws every folder of `_pages/<section>/` |
 | `_data/` | the words of the root: `meta.json`, `en.json` (required), `ru.json` |
 | `_components/` | required — the branch's own components (server by default, islands `*.client.tsx`); see its README |
 | `_libs/` | required — the branch's own logic without markup; see its README |

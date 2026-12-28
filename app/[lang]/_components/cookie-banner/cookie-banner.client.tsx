@@ -36,6 +36,7 @@ export function CookieBanner({
     if (typeof w.gtag === "function") {
       w.gtag("consent", "update", { analytics_storage: choice === "accepted" ? "granted" : "denied" });
     }
+    window.dispatchEvent(new Event("fractera-cookie-consent"));
     setVisible(false);
   }
 

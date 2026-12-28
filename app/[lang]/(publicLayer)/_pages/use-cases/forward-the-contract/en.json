@@ -1,0 +1,11 @@
+{
+  "title": "Find a Contract in Your Mail With an AI Email Agent",
+  "description": "Ask for the contract somebody sent you. The AI email agent shows the file name and who it is from, and saves it to a matter when you say so.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg045"
+    }
+  ]
+}

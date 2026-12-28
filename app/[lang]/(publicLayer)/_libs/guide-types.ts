@@ -1,0 +1,14 @@
+/** The shapes of the guide (`guide-load.mjs`, `doc.mjs`). */
+export type Part =
+  | { kind: 'p'; text: string } | { kind: 'h2' | 'h3'; text: string; id: string } | { kind: 'say' | 'list' | 'steps'; items: string[] }
+  | { kind: 'table'; head: string[]; rows: string[][] } | { kind: 'screens'; names: string[] } | { kind: 'pages' }
+export type Screen = { width: number; height: number; label: string; under: string; alt: string; when: string; notes: { name: string; text: string }[] }
+export type GuidePage = {
+  path: string; menu: string; level: number; meta: Record<string, string>; parts: Part[]; lead: string
+  crumbs: GuidePage[]; parent?: GuidePage; next: GuidePage[]; kids: GuidePage[]; groups: { title: string | null; pages: GuidePage[] }[]; coverName: string; coverAlt: string
+}
+export type Guide = {
+  name: string; brand: string; summary: string; canonical: string; starter: { href: string; key: string; button: string }; code: { href: string; id: string; button: string }
+  maker: { name: string; href: string; logo: string }; social: { name: string; href: string; handle?: string }[]; foot: { site: string; main: [string, string][]; legal: [string, string][]; powered: [string, string] }
+  front: GuidePage; sections: GuidePage[]; pages: GuidePage[]; by: Map<string, GuidePage>; screens: Record<string, Screen>; url: (path?: string) => string
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Where Is My Parcel? Ask Your AI Email Agent",
+  "description": "Ask where your parcel is. The AI email agent takes the number from the shop’s email, checks the delivery site and says when it comes.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg040"
+    }
+  ]
+}

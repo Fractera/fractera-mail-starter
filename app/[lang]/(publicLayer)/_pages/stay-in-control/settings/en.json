@@ -1,0 +1,11 @@
+{
+  "title": "AI Email Agent Settings: What You Can Change for Your Mail",
+  "description": "The settings of your AI email agent on one page: urgent emails, the morning summary, answers in spam, closed senders and how to disconnect the mail.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg032"
+    }
+  ]
+}

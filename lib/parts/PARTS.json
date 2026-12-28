@@ -1326,6 +1326,8 @@
         "app/[lang]/(protectedLayer)/admin/_widgets/dynamic/widget-dynamic-users-table/index.client.tsx",
         "app/[lang]/(protectedLayer)/admin/_widgets/dynamic/widget-dynamic-users-table/row.client.tsx",
         "app/[lang]/(protectedLayer)/admin/_widgets/dynamic/widget-dynamic-users-table/skeleton.tsx",
+        "app/[lang]/(publicLayer)/_widgets/static/widget-static-mail-guide/parts.tsx",
+        "app/[lang]/(publicLayer)/_widgets/static/widget-static-mail-page/index.tsx",
         "app/[lang]/(publicLayer)/_widgets/static/widget-static-native-landing/index.tsx",
         "app/[lang]/(publicLayer)/_widgets/static/widget-static-policy-analytics/index.tsx",
         "lib/content/text-set.tsx"
@@ -1419,6 +1421,7 @@
         "app/[lang]/(protectedLayer)/admin/_widgets/dynamic/widget-dynamic-site-settings/socials-field.client.tsx",
         "app/[lang]/(protectedLayer)/admin/_widgets/dynamic/widget-dynamic-users-table/pager.client.tsx",
         "app/[lang]/(protectedLayer)/admin/_widgets/dynamic/widget-dynamic-users-table/toolbar.client.tsx",
+        "app/[lang]/(publicLayer)/_widgets/static/widget-static-mail-page/index.tsx",
         "app/[lang]/(publicLayer)/_widgets/static/widget-static-native-landing/index.tsx",
         "app/[lang]/(publicLayer)/_widgets/static/widget-static-policy-analytics/index.tsx",
         "app/[lang]/(publicLayer)/_widgets/static/widget-static-reference-title/index.tsx",

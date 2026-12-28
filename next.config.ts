@@ -10,6 +10,12 @@ import type { NextConfig } from "next"
 // the project root and tried to compile the node's own proxy.ts.
 const root = path.resolve(__dirname)
 
+// Step 11: with one language the addresses are plain (`/connect-gmail`). An address with another language, from the time there were two, leads to the plain one; the Markdown twin has the plain address too
+// (the language is put here, inside the server: see `languageRouter` of proxy.ts).
+const languages = (process.env.NEXT_PUBLIC_SUPPORTED_LANGUAGES ?? "").split(",").map((x) => x.trim()).filter(Boolean)
+const only = languages.length === 1 ? languages[0] : null
+const notOnly = `(?!${only}(?:/|$))`
+
 const nextConfig: NextConfig = {
   output: "standalone",
   // 280-9: the node builds this site into a NEIGHBOUR folder (.next-a / .next-b) while the running
@@ -18,7 +24,7 @@ const nextConfig: NextConfig = {
   outputFileTracingRoot: root,
   // 314-2: данные страниц (JSON дерева) едут в standalone-сборку — запасной источник, когда `ELEMENT_DIR` не задан.
   outputFileTracingIncludes: {
-    '/**': ['./app/**/_data/*.json', './app/**/_data/*.md', './app/**/_pages/**/*.json'],
+    '/**': ['./app/**/_data/**/*.json', './app/**/_data/*.md', './app/**/_pages/**/*.json', './app/**/_pages/**/*.md'],
     // 458-3: шрифт сниппетов читается с диска (lib/snippet/render.mjs), сборщик сам его не находит.
     '/[lang]/**': ['./node_modules/@fontsource/inter/files/inter-*-normal.woff'],
   },
@@ -37,7 +43,19 @@ const nextConfig: NextConfig = {
       ...(process.env.ARCHITECT_URL
         ? [{ source: "/:lang/architect/:path*", destination: process.env.ARCHITECT_URL.replace(/\/+$/, "") + "/:lang/architect/:path*", permanent: false }]
         : []),
+      ...(only ? [{ source: `/:lang(${notOnly}[a-z]{2})`, destination: "/", permanent: false }, { source: `/:lang(${notOnly}[a-z]{2})/:path+`, destination: "/:path+", permanent: false }] : []),
     ]
+  },
+  async rewrites() {
+    return only
+      ? [
+          { source: "/", destination: `/${only}` },
+          // a page; an address with a dot is a file, but for the Markdown twin of a page
+          { source: `/:path((?!${only}(?:/|$)|api(?:/|$)|_next/)[^.]+)`, destination: `/${only}/:path` },
+          { source: "/index.md", destination: `/${only}/index.md` },
+          { source: `/:path((?!${only}/)[^.]+)/index.md`, destination: `/${only}/:path/index.md` },
+        ]
+      : []
   },
 
   // The build moment is computed once, here: `/api/health` reports when the site

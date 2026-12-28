@@ -1,0 +1,11 @@
+{
+  "title": "AI Email Agent: See All the Emails of One Matter",
+  "description": "In each matter your AI email agent shows the emails in the chat and in the history. Open one, move it to another matter or ask what it said.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg024"
+    }
+  ]
+}
