@@ -5,7 +5,7 @@ description: What an AI email agent does with your Gmail: urgent news at once, r
 snippet: Urgent mail at once, replies only after your yes, and one summary in the morning
 status: open
 updated: 2026-12-28
-next: connect-gmail/app-password, stay-in-control/who-sees-email, connect-gmail/trial-run
+next: connect-gmail/app-password, stay-in-control/who-sees-email, connect-gmail/folders-and-filters
 ---
 
 Once your Gmail is connected, the agent watches your mail, finds what matters and prepares replies for you. An email can become a matter, an event or an answer.

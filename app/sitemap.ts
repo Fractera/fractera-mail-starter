@@ -73,7 +73,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const picture = (a: string) => s.url(a.slice(1))
   for (const p of s.pages) {
     out.push({ url: s.url(p.path), lastModified: p.meta.updated, changeFrequency: "weekly", priority: p.path ? 0.8 : 1,
-      images: [picture(PICTURE.cover(p.coverName)), ...p.parts.flatMap((b) => (b.kind === "screens" ? b.names : [])).map((n) => picture(PICTURE.screen(n)))] })
+      images: [...(p.coverName ? [picture(PICTURE.cover(p.coverName))] : []), ...p.parts.flatMap((b) => (b.kind === "screens" ? b.names : [])).map((n) => picture(PICTURE.screen(n)))] })
   }
 
   // 🪦 БЛОГ УДАЛЁН ИЗ ПРОЕКТА (229-2, 2026-09-18, по слову владельца). Здесь

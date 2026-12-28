@@ -15,7 +15,7 @@ Fractera Mail is one Next.js app in one folder: a server with its own port, its 
 
 | What | How many |
 |---|---|
-| Pages of this guide | 49 |
+| Pages of this guide | 50 |
 | Doors of the mail | 17 |
 | Doors every element of a node has | 26 |
 | Modules in `lib/mail` | 49 |
@@ -100,7 +100,7 @@ The screens you see in Telegram belong to the element that calls the mail. The m
 
 | Address | Who opens it | What is there |
 |---|---|---|
-| `/` | Anyone | This guide: the front page and 48 pages under it, open to search only at mail.fractera.ai. |
+| `/` | Anyone | This guide: the front page and 49 pages under it, open to search only at mail.fractera.ai. |
 | `/index.md`, `/llms.txt`, `/llms-full.txt` | Anyone, an agent first of all | The same guide as plain text. Every page has a twin that ends with `/index.md`. |
 | `/privacy`, `/terms`, `/cookies`, `/accessibility` | Anyone | The legal pages of the server the mail runs on. |
 | `/working-document` | Anyone | The working paper of whoever builds the mail, on a node that keeps one. |

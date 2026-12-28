@@ -42,9 +42,29 @@ If you switch on messages about newsletters, they come once a day with the morni
 
 “Open” shows them as a list, one line each. They leave this list after 30 days and stay in your Gmail.
 
+## The group beside every email
+
+{screen:the-group-beside-every-email}
+
+In the list of emails each one has its group beside the time. Where nothing fits, it says “No group”: the agent does not guess.
+
+## Move an email to another group
+
+{screen:the-group-inside-an-email}
+
+Open an email, and its group stands under it. “Add a group” opens the list of your groups.
+
+{screen:choose-the-group-of-an-email}
+
+An email can lie in several groups. New emails from the same person follow it there, unless you switch that off.
+
+{screen:an-email-moved-to-another-group}
+
+The label in Gmail changes with the group. “Undo” puts the email back.
+
 ## How it works
 
-A group is the emails of one of your [rules](/stay-in-control/rules) that has messages in the chat switched on. Two rules are ready from the start: answers to your requests, and newsletters with offers.
+Your [rules](/stay-in-control/rules) put emails into groups, and a group has its card in the chat when messages are switched on in its rule. Two rules are ready from the start: answers to your requests, and newsletters with offers.
 
 An email you have already read or answered in Gmail does not count as new.
 

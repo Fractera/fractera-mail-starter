@@ -1,0 +1,11 @@
+{
+  "title": "Sort 200 Emails Into Groups With an AI Email Agent",
+  "description": "The AI email agent reads your last 200 emails, finds groups in them and shows how many went to each. You keep the ones you like, and then the labels appear.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg005"
+    }
+  ]
+}

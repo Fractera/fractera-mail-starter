@@ -1,0 +1,11 @@
+{
+  "title": "Bring Gmail Labels and Filters to an AI Email Agent",
+  "description": "Your Gmail labels come to the AI email agent with the emails inside. Filters come from a file that Gmail exports, or you skip them. Gmail stays as it is.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg050"
+    }
+  ]
+}

@@ -28,6 +28,20 @@ For a stopped email you see a line such as “Sign-in details · Hosting · 15:2
 
 The agent does not keep the password itself anywhere, its log included.
 
+## The card above your rules
+
+{screen:emails-with-passwords-protected}
+
+The protection is on from the start. It has a card of its own above the email rules, and nobody can delete it.
+
+{screen:turn-off-password-protection}
+
+You can switch the protection off, and the agent asks first. Without it Claude reads emails with passwords too, so the passwords leave for a server that is not yours. We advise against it.
+
+{screen:password-protection-is-off}
+
+While the protection is off, the card is red and its lock is open. One press brings the protection back, with no questions.
+
 ## How well it works
 
 The code was checked without a model, on invented emails and on test lines.

@@ -34,6 +34,26 @@ The agent shows how it understood you and which of your real emails fit. The rul
 
 All rules stand in one list, and each has its own switch for messages in the chat. For newsletters it is off at first, and the label is put on them anyway.
 
+## A group of your own
+
+{screen:add-your-own-email-group}
+
+A group is a name and a label with a colour. Only the name is needed. Say which emails go there, or leave it empty and add emails later.
+
+{screen:a-rule-names-a-new-group}
+
+You do not have to make a group first. Name a new one in a rule, and the agent creates both together.
+
+{screen:choose-a-group-for-a-rule}
+
+If your rule names no group, the agent asks. Tick one or several, and an email gets the label of each.
+
+## By voice
+
+{screen:add-an-email-group-by-voice}
+
+The microphone stands at the bottom of every screen of rules and groups. You see your words in full and what was done, with “Undo” beside it.
+
 ## Labels in Gmail
 
 In Gmail a folder and a label are the same thing. The agent puts the label there, and only you can choose its colour in Gmail. On the agent’s screens a label always has its colour.

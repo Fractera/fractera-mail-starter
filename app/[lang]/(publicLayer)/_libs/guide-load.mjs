@@ -1,4 +1,4 @@
-// THE GUIDE: 45 pages about the mail, read from the data of the branch. `dir` is the folder of the public branch. Nothing here knows of Next, so the test reads it as the page does.
+// THE GUIDE: the pages about the mail, read from the data of the branch. `dir` is the folder of the public branch. Nothing here knows of Next, so the test reads it as the page does.
 //   _data/guide/   site.json · tree.json (the menu and its order) · screens.json · covers.json · foot.json · texts.json (the sum of every text)
 //   _data/page.md  the front page · _pages/<section>[/<page>]/page.md — the others
 import { readFileSync } from 'node:fs'
@@ -22,8 +22,8 @@ export function loadGuide(dir) {
     top.kids = top.groups.flatMap((g) => g.pages)
     return top
   })
-  // a cover is named by its number: 01 the front page, then the sections, then the other pages in the order of the tree
-  for (const [i, p] of [...pages.filter((x) => x.level < 2), ...pages.filter((x) => x.level === 2)].entries()) [p.coverName, p.coverAlt] = covers[String(i + 1).padStart(2, '0')]
+  // covers.json: the address of a page and its picture with the alt. A page that has none is drawn without one, and a link to it shows the picture of its chapter, else of the front page
+  for (const p of pages) { [p.coverName, p.coverAlt] = covers[p.path || '/'] ?? []; p.snippetFrom = [p, p.parent, front].find((x) => x?.coverName) }
   const by = new Map(pages.map((p) => [p.path, p]))
   for (const p of pages) p.next = (p.meta.next ?? '').split(',').map((x) => x.trim()).filter(Boolean).map((x) => by.get(x === '/' ? '' : x) ?? (() => { throw new Error(`${p.path}: «next» names no page of the tree: ${x}`) })())
   return { ...conf, canonical, front, sections, pages, by, screens, foot: json('guide/foot.json'), url: (path = '') => `${canonical}${path ? `/${path}` : '/'}` }

@@ -2,7 +2,7 @@ import { guide, pageOf, structured } from "../../../_libs/guide"
 import { Foot, Head, PageView } from "./frame"
 import css from "./guide.module.css"
 
-// THE GUIDE (step 11): one drawing for all 45 pages. The look is the parchment sheet of fractera.ai's documents (the design skill «kami» by tw93, MIT) with its own colours, which stay inside this widget.
+// THE GUIDE (step 11): one drawing for every page. The look is the parchment sheet of fractera.ai's documents (the design skill «kami» by tw93, MIT) with its own colours, which stay inside this widget.
 export function MailGuide({ slug }: { slug: string }) {
   const s = guide(), page = pageOf(s, slug)
   if (!page) return null

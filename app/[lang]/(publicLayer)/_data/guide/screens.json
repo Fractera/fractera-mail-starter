@@ -129,6 +129,80 @@
       }
     ]
   },
+  "stripe-payment-in-the-list-of-emails": {
+    "width": 456,
+    "height": 640,
+    "label": "Which order is it",
+    "under": "Mail, Emails",
+    "alt": "Emails from Stripe in the list of the day: a payment with the question whether it is about order 2041, and a dispute with its deadline",
+    "when": "someone asks what the agent does with payment emails from Stripe, or how a payment finds its order",
+    "notes": [
+      {
+        "name": "The payment",
+        "text": "Who paid, how much and for what, in one line."
+      },
+      {
+        "name": "Its order",
+        "text": "The email is from Stripe, not from Laura, so the agent asks once."
+      },
+      {
+        "name": "The dispute",
+        "text": "The last day is taken from the email."
+      }
+    ]
+  },
+  "stripe-payment-in-the-chat-of-an-order": {
+    "width": 456,
+    "height": 730,
+    "label": "In the order",
+    "under": "Personal HQ, a matter",
+    "alt": "The chat of order 2041: the Stripe email says Laura paid €180, and the agent answers the question whether she has paid",
+    "when": "someone asks how to check whether a customer has paid without opening Stripe",
+    "notes": [
+      {
+        "name": "One event",
+        "text": "A payment is one more record in the matter of the order."
+      },
+      {
+        "name": "Why it is here",
+        "text": "The proof is your own press."
+      },
+      {
+        "name": "Your question",
+        "text": "No need to open the Dashboard of Stripe."
+      },
+      {
+        "name": "Where it is from",
+        "text": "So that you can check it."
+      }
+    ]
+  },
+  "stripe-dispute-with-its-deadline": {
+    "width": 456,
+    "height": 790,
+    "label": "A dispute",
+    "under": "Mail, an email",
+    "alt": "An email from Stripe about a disputed payment of €95: the customer, the order, the reason and the last day to answer",
+    "when": "someone asks whether the agent notices a Stripe dispute or chargeback and its deadline",
+    "notes": [
+      {
+        "name": "The last day",
+        "text": "It stands first: this is what costs money."
+      },
+      {
+        "name": "The words",
+        "text": "The line of the email the deadline was taken from."
+      },
+      {
+        "name": "One press",
+        "text": "The order, the sum and the deadline go inside."
+      },
+      {
+        "name": "The plan",
+        "text": "The day appears in your plan."
+      }
+    ]
+  },
   "gmail-not-connected-on-the-home-page": {
     "width": 456,
     "height": 680,
@@ -159,7 +233,7 @@
     "width": 456,
     "height": 710,
     "label": "Why connect",
-    "under": "Step 1 of 5",
+    "under": "Step 1 of 7",
     "alt": "The first step of connecting mail: four things the agent will do and a field for your Gmail address",
     "when": "someone asks what they get by connecting their mail",
     "notes": [
@@ -178,80 +252,6 @@
       {
         "name": "Next",
         "text": "Leads to the choice of how to get the key."
-      }
-    ]
-  },
-  "start-the-trial-run": {
-    "width": 456,
-    "height": 560,
-    "label": "A trial first",
-    "under": "Mail, Chat",
-    "alt": "The mail is connected: the agent offers to sort the last 200 emails as a trial and change nothing",
-    "when": "someone asks whether the agent changes anything right after the connection",
-    "notes": [
-      {
-        "name": "Which mailbox",
-        "text": "The address you connected."
-      },
-      {
-        "name": "Nothing changes",
-        "text": "No labels in Gmail and no messages in the chat."
-      },
-      {
-        "name": "The button",
-        "text": "Nothing begins without this press."
-      }
-    ]
-  },
-  "check-the-trial-run": {
-    "width": 456,
-    "height": 970,
-    "label": "Check the trial",
-    "under": "Mail",
-    "alt": "The result of the trial run: emails that were lost, doubtful, locked and screened out, to check",
-    "when": "someone asks how they can see the mistakes of the agent before it starts",
-    "notes": [
-      {
-        "name": "Lost",
-        "text": "You had answered it, and the agent took it for a newsletter."
-      },
-      {
-        "name": "Doubtful",
-        "text": "Press it if you need the email."
-      },
-      {
-        "name": "Locked",
-        "text": "Press it if there is no password or code inside."
-      },
-      {
-        "name": "Screened out",
-        "text": "Every newsletter is listed here."
-      }
-    ]
-  },
-  "start-reading-the-mail": {
-    "width": 456,
-    "height": 630,
-    "label": "Let it begin",
-    "under": "Mail",
-    "alt": "The end of the trial list: a button to start reading the mail and another to run the trial again",
-    "when": "someone asks when the agent really begins to read their mail",
-    "notes": [
-      {
-        "name": "Screened out",
-        "text": "You can still mark any of these emails."
-      },
-      {
-        "name": "What begins",
-        "text": "Below it, what the agent will do next."
-      },
-      {
-        "name": "Start",
-        "text": "Before this press nothing changes in your mailbox."
-      },
-      {
-        "name": "Once more",
-        "text": "The same emails anew, and your marks stay."
       }
     ]
   },
@@ -415,7 +415,7 @@
     "width": 456,
     "height": 800,
     "label": "Your rule",
-    "under": "Step 5 of 5",
+    "under": "Step 7 of 7",
     "alt": "The list of email rules: answers to your requests, always on, and your own rule for family and friends",
     "when": "someone asks where their own rules are and how to delete one",
     "notes": [
@@ -675,7 +675,7 @@
     "width": 456,
     "height": 820,
     "label": "Email rules",
-    "under": "Step 5 of 5",
+    "under": "Step 7 of 7",
     "alt": "Two ready email rules, Work and Offers, each with a switch for messages in the chat, and a button for a rule of your own",
     "when": "someone asks how the emails are sorted from the start, or how to add a rule",
     "notes": [
@@ -742,6 +742,396 @@
       {
         "name": "No question",
         "text": "Nothing to ask here: the email only waits for an answer."
+      }
+    ]
+  },
+  "bring-your-gmail-folders": {
+    "width": 456,
+    "height": 910,
+    "label": "Gmail folders",
+    "under": "Step 5 of 7",
+    "alt": "Six Gmail folders with ticks, the number of emails and the day of the last one: what comes along when Gmail is connected",
+    "when": "someone asks whether their Gmail folders or labels come along",
+    "notes": [
+      {
+        "name": "Bring my folders",
+        "text": "Switched on from the start. The folders come as they are, and nothing changes in Gmail."
+      },
+      {
+        "name": "The last email",
+        "text": "This day shows whether a folder is in use or forgotten."
+      },
+      {
+        "name": "The tick",
+        "text": "Take it off if you no longer need the folder."
+      }
+    ]
+  },
+  "gmail-filters-can-be-skipped": {
+    "width": 456,
+    "height": 620,
+    "label": "Filters, or not",
+    "under": "Step 6 of 7",
+    "alt": "The step about Gmail filters with its switch off: the button “Next” works, and the filters can be skipped",
+    "when": "someone asks whether they must move their Gmail filters",
+    "notes": [
+      {
+        "name": "Bring the filters too",
+        "text": "Switched off at first: the filters need a file from Gmail."
+      },
+      {
+        "name": "Next",
+        "text": "Works at once, no file is needed."
+      }
+    ]
+  },
+  "export-gmail-filters-to-a-file": {
+    "width": 456,
+    "height": 810,
+    "label": "The file",
+    "under": "Step 6 of 7",
+    "alt": "Four steps to export Gmail filters to a file and a place to upload it; “Next” stays closed until the file is there",
+    "when": "someone asks how to export their Gmail filters, or why “Next” does not work",
+    "notes": [
+      {
+        "name": "How to get the file",
+        "text": "Google gives filters only as a file, and only on a computer."
+      },
+      {
+        "name": "Upload the file",
+        "text": "If the file is on another device, send it to the chat with the agent."
+      },
+      {
+        "name": "What is missing",
+        "text": "The reason stands above the button."
+      },
+      {
+        "name": "Next",
+        "text": "Opens when there is a file or the switch is off."
+      }
+    ]
+  },
+  "gmail-filters-become-rules": {
+    "width": 456,
+    "height": 760,
+    "label": "Filters read",
+    "under": "Step 6 of 7",
+    "alt": "Fourteen Gmail filters read from the file: twelve become email rules in plain words, each with its folder, two stay out",
+    "when": "someone asks what happens to their Gmail filters, or which of them do not come along",
+    "notes": [
+      {
+        "name": "The file",
+        "text": "How many filters were found in it."
+      },
+      {
+        "name": "What comes along",
+        "text": "Each filter in plain words, with its folder beside it."
+      },
+      {
+        "name": "What stays out",
+        "text": "Filters that forward or delete emails. In Gmail they keep working."
+      }
+    ]
+  },
+  "emails-with-passwords-protected": {
+    "width": 456,
+    "height": 830,
+    "label": "Protection on",
+    "under": "Email rules",
+    "alt": "The email rules with a green card and a shield above them: emails with passwords are kept out of Personal HQ",
+    "when": "someone asks whether the agent reads passwords and login codes in their mail",
+    "notes": [
+      {
+        "name": "Emails with passwords",
+        "text": "The card stands apart from the rules and cannot be deleted."
+      },
+      {
+        "name": "Who checks",
+        "text": "Code on your own computer, without AI. The email goes nowhere meanwhile."
+      },
+      {
+        "name": "What it misses",
+        "text": "A password in a picture, in a PDF, or one that is an ordinary word."
+      },
+      {
+        "name": "Rules",
+        "text": "They begin below, under the line."
+      }
+    ]
+  },
+  "turn-off-password-protection": {
+    "width": 456,
+    "height": 800,
+    "label": "Turn it off?",
+    "under": "Email rules",
+    "alt": "A question before the protection goes off: passwords from emails will be read by Claude, with “Keep it on” and “Turn it off”",
+    "when": "someone wants the agent to read emails with passwords too",
+    "notes": [
+      {
+        "name": "What changes",
+        "text": "Said before the press, not after it."
+      },
+      {
+        "name": "Not recommended",
+        "text": "The decision and the risk are yours."
+      },
+      {
+        "name": "Two buttons",
+        "text": "The bright one keeps the protection."
+      }
+    ]
+  },
+  "password-protection-is-off": {
+    "width": 456,
+    "height": 830,
+    "label": "Protection off",
+    "under": "Email rules",
+    "alt": "The same email rules with a red card and an open lock: the protection from passwords is off, and one press brings it back",
+    "when": "someone asks how to see that the protection is off, or how to bring it back",
+    "notes": [
+      {
+        "name": "The open lock",
+        "text": "Another colour and another sign: you see the state at once."
+      },
+      {
+        "name": "Who reads",
+        "text": "Claude, on a server that is not yours."
+      },
+      {
+        "name": "The reminder",
+        "text": "It stays on the card as long as the protection is off."
+      }
+    ]
+  },
+  "add-your-own-email-group": {
+    "width": 456,
+    "height": 740,
+    "label": "Your own group",
+    "under": "Email rules",
+    "alt": "The form of a new email group: its name, the colour of the label, which emails go there and how the label will look",
+    "when": "someone wants to make a group or a label for their emails by hand",
+    "notes": [
+      {
+        "name": "The name",
+        "text": "The only field you have to fill in."
+      },
+      {
+        "name": "The colour",
+        "text": "It is chosen for you, and you can change it."
+      },
+      {
+        "name": "Which emails",
+        "text": "In your own words, or nothing for now."
+      },
+      {
+        "name": "The microphone",
+        "text": "You can say the same aloud."
+      }
+    ]
+  },
+  "add-an-email-group-by-voice": {
+    "width": 456,
+    "height": 800,
+    "label": "By voice",
+    "under": "Email rules",
+    "alt": "An email group added by voice: the words that were heard, the new group with its label and a button to undo it",
+    "when": "someone asks what they can do by voice in the rules of the mail",
+    "notes": [
+      {
+        "name": "You said",
+        "text": "Your words in full: you see at once if it misheard you."
+      },
+      {
+        "name": "Undo",
+        "text": "Puts everything back as it was."
+      },
+      {
+        "name": "The microphone",
+        "text": "It stands at the bottom of every screen of rules and groups, and does by voice all that is on them."
+      }
+    ]
+  },
+  "a-rule-names-a-new-group": {
+    "width": 456,
+    "height": 740,
+    "label": "A new group",
+    "under": "Email rules",
+    "alt": "An email rule as the agent understood it: which emails, a group that does not exist yet and two real emails that fit",
+    "when": "someone asks whether they must create a group before they make a rule",
+    "notes": [
+      {
+        "name": "Your words",
+        "text": "Said aloud or typed."
+      },
+      {
+        "name": "A new group",
+        "text": "You do not have to create it first."
+      },
+      {
+        "name": "What fits",
+        "text": "Real emails from your own mailbox."
+      }
+    ]
+  },
+  "choose-a-group-for-a-rule": {
+    "width": 456,
+    "height": 870,
+    "label": "Which group?",
+    "under": "Email rules",
+    "alt": "An email rule without a group: the agent asks which one and shows the list of groups with ticks",
+    "when": "someone asks what happens if a rule does not say where the emails go",
+    "notes": [
+      {
+        "name": "The matter",
+        "text": "You named a matter, so the email goes into it. The group gives the email its label."
+      },
+      {
+        "name": "Which group",
+        "text": "The agent does not guess, it asks."
+      },
+      {
+        "name": "Ticks",
+        "text": "The email gets the label of every group you tick."
+      },
+      {
+        "name": "A new group",
+        "text": "If none of them fits."
+      }
+    ]
+  },
+  "gmail-connected-and-the-next-step": {
+    "width": 456,
+    "height": 760,
+    "label": "Connected",
+    "under": "The last screen",
+    "alt": "Gmail is connected: the address, six folders, twelve rules and the lock on passwords, then the offer to sort 200 emails",
+    "when": "someone asks how the connection ends and what comes after it",
+    "notes": [
+      {
+        "name": "The result",
+        "text": "The connection ends here."
+      },
+      {
+        "name": "The next step",
+        "text": "It opens after the connection: before it the agent sees no emails."
+      },
+      {
+        "name": "Recommended",
+        "text": "The mail works without it too, but groups make it easier."
+      },
+      {
+        "name": "Later",
+        "text": "Nothing is lost, the button waits in the rules of the mail."
+      }
+    ]
+  },
+  "last-200-emails-in-groups": {
+    "width": 456,
+    "height": 870,
+    "label": "200 emails",
+    "under": "Email rules",
+    "alt": "The last 200 emails sorted into five new groups with ticks and bars, one group you already have and 19 emails without a group",
+    "when": "someone asks how the agent makes groups out of their mail by itself",
+    "notes": [
+      {
+        "name": "Ten at most",
+        "text": "So many new groups the agent offers at a time. You can add more by hand or by voice."
+      },
+      {
+        "name": "How many emails",
+        "text": "The length of the bar says the same."
+      },
+      {
+        "name": "You have this group",
+        "text": "The agent does not make a second one like it."
+      },
+      {
+        "name": "No group",
+        "text": "These emails stay without a label."
+      },
+      {
+        "name": "Your own group",
+        "text": "By hand or by voice."
+      }
+    ]
+  },
+  "the-group-beside-every-email": {
+    "width": 456,
+    "height": 870,
+    "label": "Every email",
+    "under": "Mail, Emails",
+    "alt": "The emails of a day, each with its group beside the time: Shopping, Clients, School, Bank and bills, one with no group",
+    "when": "someone asks where they see which group an email went to",
+    "notes": [
+      {
+        "name": "No group",
+        "text": "The agent found no group that fits and did not guess."
+      },
+      {
+        "name": "The group",
+        "text": "The same colour as the label in the rule."
+      },
+      {
+        "name": "A question about a matter",
+        "text": "It stays where it was: a group and a matter are different things."
+      }
+    ]
+  },
+  "the-group-inside-an-email": {
+    "width": 456,
+    "height": 740,
+    "label": "Inside an email",
+    "under": "Mail, an email",
+    "alt": "An email from the repairman with its group under it: Shopping, and a button to add another group",
+    "when": "someone asks how to change the group of one email",
+    "notes": [
+      {
+        "name": "The group",
+        "text": "The agent chose it."
+      },
+      {
+        "name": "Add a group",
+        "text": "Press it if the group is wrong or the email needs one more."
+      }
+    ]
+  },
+  "choose-the-group-of-an-email": {
+    "width": 456,
+    "height": 860,
+    "label": "Choose a group",
+    "under": "Mail, an email",
+    "alt": "The list of groups over an email: Home is ticked, and new emails from the same person go there too",
+    "when": "someone asks how to move an email to another group, or to have the next ones go there",
+    "notes": [
+      {
+        "name": "One or several",
+        "text": "Take the tick off a group that does not fit."
+      },
+      {
+        "name": "A new group",
+        "text": "Opens the same form as a group of your own."
+      },
+      {
+        "name": "Remember it",
+        "text": "New emails from this person go there too. You can switch it off."
+      }
+    ]
+  },
+  "an-email-moved-to-another-group": {
+    "width": 456,
+    "height": 830,
+    "label": "Moved",
+    "under": "Mail, an email",
+    "alt": "The same email after the change: it is in the group Home now, with a line about what was done and a button to undo it",
+    "when": "someone asks how to take back a change of the group",
+    "notes": [
+      {
+        "name": "The new group",
+        "text": "The label in Gmail changes with it."
+      },
+      {
+        "name": "What was done",
+        "text": "Where the email was and what the agent remembered."
       }
     ]
   },
@@ -1805,8 +2195,8 @@
     "width": 456,
     "height": 730,
     "label": "Connect Gmail",
-    "under": "Two ways, step 2 of 5",
-    "alt": "Two ways to get a Gmail app password, with the agent in the browser or by yourself: step 2 of 5",
+    "under": "Two ways, step 2 of 7",
+    "alt": "Two ways to get a Gmail app password, with the agent in the browser or by yourself: step 2 of 7",
     "when": "someone asks whether they can connect Gmail without technical knowledge, or from a phone",
     "notes": [
       {
@@ -1880,7 +2270,7 @@
     "height": 560,
     "label": "Protected window",
     "under": "The key stays out of the chat",
-    "alt": "Pasting the Gmail app password into a protected window with one field: step 4 of 5",
+    "alt": "Pasting the Gmail app password into a protected window with one field: step 4 of 7",
     "when": "someone asks where the Gmail password goes, or whether the AI can see it",
     "notes": [
       {
@@ -1938,80 +2328,6 @@
       {
         "name": "No",
         "text": "The trip will not ask about these emails again."
-      }
-    ]
-  },
-  "stripe-payment-in-the-list-of-emails": {
-    "width": 456,
-    "height": 640,
-    "label": "Which order is it",
-    "under": "Mail, Emails",
-    "alt": "Emails from Stripe in the list of the day: a payment with the question whether it is about order 2041, and a dispute with its deadline",
-    "when": "someone asks what the agent does with payment emails from Stripe, or how a payment finds its order",
-    "notes": [
-      {
-        "name": "The payment",
-        "text": "Who paid, how much and for what, in one line."
-      },
-      {
-        "name": "Its order",
-        "text": "The email is from Stripe, not from Laura, so the agent asks once."
-      },
-      {
-        "name": "The dispute",
-        "text": "The last day is taken from the email."
-      }
-    ]
-  },
-  "stripe-payment-in-the-chat-of-an-order": {
-    "width": 456,
-    "height": 730,
-    "label": "In the order",
-    "under": "Personal HQ, a matter",
-    "alt": "The chat of order 2041: the Stripe email says Laura paid €180, and the agent answers the question whether she has paid",
-    "when": "someone asks how to check whether a customer has paid without opening Stripe",
-    "notes": [
-      {
-        "name": "One event",
-        "text": "A payment is one more record in the matter of the order."
-      },
-      {
-        "name": "Why it is here",
-        "text": "The proof is your own press."
-      },
-      {
-        "name": "Your question",
-        "text": "No need to open the Dashboard of Stripe."
-      },
-      {
-        "name": "Where it is from",
-        "text": "So that you can check it."
-      }
-    ]
-  },
-  "stripe-dispute-with-its-deadline": {
-    "width": 456,
-    "height": 790,
-    "label": "A dispute",
-    "under": "Mail, an email",
-    "alt": "An email from Stripe about a disputed payment of €95: the customer, the order, the reason and the last day to answer",
-    "when": "someone asks whether the agent notices a Stripe dispute or chargeback and its deadline",
-    "notes": [
-      {
-        "name": "The last day",
-        "text": "It stands first: this is what costs money."
-      },
-      {
-        "name": "The words",
-        "text": "The line of the email the deadline was taken from."
-      },
-      {
-        "name": "One press",
-        "text": "The order, the sum and the deadline go inside."
-      },
-      {
-        "name": "The plan",
-        "text": "The day appears in your plan."
       }
     ]
   }

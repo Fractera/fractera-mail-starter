@@ -1,4 +1,4 @@
-# widget-static-mail-guide — the 45 pages about the mail
+# widget-static-mail-guide — the pages about the mail
 
 One drawing for the front page and the 44 pages under it (step 11). A page's text is its own `page.md`; what they share lies in `(publicLayer)/_data/guide/`.
 

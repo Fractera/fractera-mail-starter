@@ -1,4 +1,4 @@
-// npm run test:mail-guide — the 45 pages of the guide against the texts they were given (step 11): word for word, nothing without its picture, and what is said to machines is said of the same pages.
+// npm run test:mail-guide — the pages of the guide against the texts they were given (step 11): word for word, nothing without its picture, and what is said to machines is said of the same pages.
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
 import { cpSync, existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
@@ -16,8 +16,8 @@ const fileOf = (p) => (p === '/' ? '_data/page.md' : `_pages/${p}/page.md`)
 /** The pages whose text is not the one that was given. */
 export const changed = (d) => Object.entries(JSON.parse(read(d, '_data/guide/texts.json'))).filter(([p, sum]) => createHash('sha256').update(readFileSync(join(d, fileOf(p)))).digest('hex') !== sum).map(([p]) => p)
 
-test('45 pages: every text is the one that was given, and one changed word is noticed', () => {
-  assert.equal(s.pages.length, 45); assert.deepEqual(Object.keys(JSON.parse(read(dir, '_data/guide/texts.json'))), s.pages.map((p) => p.path || '/')); assert.deepEqual(changed(dir), [])
+test('50 pages: every text is the one that was given, and one changed word is noticed', () => {
+  assert.equal(s.pages.length, 50); assert.deepEqual(Object.keys(JSON.parse(read(dir, '_data/guide/texts.json'))), s.pages.map((p) => p.path || '/')); assert.deepEqual(changed(dir), [])
   const d = mkdtempSync(join(tmpdir(), 'guide-'))
   try {
     for (const f of ['_data', '_pages']) cpSync(join(dir, f), join(d, f), { recursive: true })
@@ -32,19 +32,23 @@ test('a page checked out on Windows, with CRLF, has the same parts; a page witho
   const t = '---\ntitle: One\n---\n## Two\n\nWords\nof a line\n\n- a\n- b\n'; assert.deepEqual(parseDoc(t.replaceAll('\n', '\r\n')), parseDoc(t)); assert.throws(() => parseDoc('## Two\r\n'), /the head/)
 })
 test('every picture is there, every link inside leads to a page', () => {
-  const file = (a) => assert.ok(existsSync(join(root, 'public', a)), a), used = new Set()
+  const file = (a) => assert.ok(existsSync(join(root, 'public', a)), a), used = new Set(), bare = []
   file(PICTURE.logo)
   for (const p of s.pages) {
-    file(PICTURE.cover(p.coverName)); file(PICTURE.snippet(p.coverName)); assert.ok(p.coverAlt.length > 39, p.path)
-    for (const b of p.parts) { if (b.kind === 'screens') for (const x of b.names) { assert.ok(s.screens[x], x); file(PICTURE.screen(x)); used.add(x) } for (const t of [b.text, ...(b.items ?? []), ...(b.rows ?? []).flat()]) for (const m of (t ?? '').matchAll(/\]\((\/[^)]*)\)/g)) assert.ok(s.by.has(m[1].slice(1)), `${p.path}: ${m[1]}`) }
+    if (p.coverName) { file(PICTURE.cover(p.coverName)); assert.ok(p.coverAlt.length > 39, p.path) } else bare.push(p.path)
+    file(PICTURE.snippet(p.snippetFrom.coverName))
+    for (const b of p.parts) { if (b.kind === 'screens') for (const x of b.names) { assert.ok(s.screens[x], x); file(PICTURE.screen(x)); used.add(x) } for (const t of [b.text, ...(b.items ?? []), ...(b.rows ?? []).flat()]) for (const m of (t ?? '').matchAll(/\]\((\/[^)]*)\)/g)) assert.ok(s.by.has(m[1].slice(1).replace(/\/index\.md$/, '')), `${p.path}: ${m[1]}`) }
   }
-  assert.equal(used.size, 79)
+  assert.equal(used.size, 96)
+  // a cover is found by the address of its page: one that names no page is a cover lost, and the pages that wait for a drawing are named here
+  assert.deepEqual(Object.keys(JSON.parse(read(dir, '_data/guide/covers.json'))).filter((k) => !s.by.has(k === '/' ? '' : k)), [])
+  assert.deepEqual(bare, ['connect-gmail/folders-and-filters', 'use-cases/did-the-customer-pay', 'under-the-hood', 'under-the-hood/app-structure', 'under-the-hood/the-skill'])
 })
 test('no address of a foreign computer, no id of Google and no word about the state of the work in the data', () => {
   const all = [...s.pages.map((p) => twin(s, p)), llms(s), llmsFull(s), ...['site', 'tree', 'covers', 'screens', 'foot'].map((f) => read(dir, `_data/guide/${f}.json`))].join('\n')
   assert.doesNotMatch(all, /\bG-[A-Z0-9]{8,}|localhost|127\.0\.0\.1|coming soon|under construction|work in progress|not (?:yet )?(?:built|implemented|proven)/i); assert.equal(s.canonical, 'https://mail.fractera.ai')
 })
-test('the twin and the two texts for agents name all 45 pages and all 79 pictures by their open address', () => {
+test('the twin and the two texts for agents name every page and every picture by its open address', () => {
   const short = llms(s), long = llmsFull(s)
   for (const p of s.pages) { assert.ok(twin(s, p).startsWith(`# ${p.meta.h1}\n\nPage: ${s.url(p.path)}\n`)); assert.ok(long.includes(`\nPage: ${s.url(p.path)}\n`), p.path); if (p.path) assert.ok(short.includes(`(${s.url(p.path)})`), p.path) }
   for (const x of Object.keys(s.screens)) assert.ok(long.includes(`${s.url()}images/guide/screens/${x}.png`), x)

@@ -12,8 +12,12 @@
         "menu": "Gmail app password"
       },
       {
-        "id": "trial-run",
-        "menu": "Trial run on 200 emails"
+        "id": "folders-and-filters",
+        "menu": "Folders and filters"
+      },
+      {
+        "id": "sort-200-emails",
+        "menu": "Sort 200 emails"
       },
       {
         "id": "first-check",

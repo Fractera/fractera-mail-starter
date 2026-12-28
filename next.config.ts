@@ -35,6 +35,8 @@ const nextConfig: NextConfig = {
   // redirect, not a 404.
   async redirects() {
     return [
+      // the trial on 200 emails became the groups found in them (28 December 2026)
+      ...["", "/index.md"].map((x) => ({ source: `/connect-gmail/trial-run${x}`, destination: `/connect-gmail/sort-200-emails${x}`, permanent: true })),
       { source: "/:lang/architecture", destination: "/:lang/m2m", permanent: true },
       { source: "/:lang/architecture/index.md", destination: "/:lang/m2m/index.md", permanent: true },
       // The architect pages live in the node's core (280), on its own address. The installer

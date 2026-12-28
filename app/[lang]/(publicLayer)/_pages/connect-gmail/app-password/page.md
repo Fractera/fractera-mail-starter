@@ -4,7 +4,7 @@ h1: Get a Gmail app password for the agent
 description: Create a Gmail app password in a few minutes, with the agent in Chrome or by yourself. What it opens, who sees it, and why Google may refuse to make one.
 status: open
 updated: 2026-12-28
-next: connect-gmail/trial-run, stay-in-control/passwords-and-codes, stay-in-control/troubleshooting
+next: connect-gmail/folders-and-filters, stay-in-control/passwords-and-codes, stay-in-control/troubleshooting
 ---
 
 An app password is a spare key of 16 characters that Google makes for one program. The agent opens your mailbox with it, and your main password stays with you.
