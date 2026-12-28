@@ -16,7 +16,7 @@
   .top { display: flex; gap: 1.6rem; } .top > * { padding: .7rem 0; }
   .menu { margin-left: auto; } .menu summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: .5rem; min-height: 2.75rem; } .menu summary::-webkit-details-marker { display: none; }
   .panel { position: absolute; left: 0; right: 0; top: 100%; max-height: calc(100dvh - 3.5rem); overflow: auto; overscroll-behavior: contain; background: var(--sheet); color: var(--ink); border-bottom: 1px solid var(--line); box-shadow: 0 18px 30px -18px #14141340; font: 400 1rem/1.4 var(--serif); }
-  .columns { max-width: 80rem; margin: 0 auto; padding: 1.75rem 2rem 2.25rem; display: grid; grid-template-columns: repeat(5, 1fr) 2fr; gap: 1.5rem; }
+  .columns { max-width: 80rem; margin: 0 auto; padding: 1.75rem 2rem 2.25rem; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)) minmax(0, 1.9fr) minmax(0, 1fr); gap: 1.25rem; }
   .broad .groups { columns: 2; column-gap: 1.5rem; } .groups > div { break-inside: avoid; } .groups p { font: 600 .75rem/1.4 var(--serif); letter-spacing: .08em; text-transform: uppercase; color: var(--soft); padding-top: .5rem; } .groups > div + div p { margin-top: .5rem; }
   .panel ul { list-style: none; padding: 0; } .panel li > * { display: block; padding: .34rem 0; color: var(--soft); } .panel li a:hover, .panel .name:hover { color: var(--blue); text-decoration: underline; }
   .panel .name { display: block; font-weight: 600; color: var(--blue); padding-bottom: .5rem; margin-bottom: .4rem; border-bottom: 1px solid var(--line); }
@@ -48,6 +48,6 @@
   @media (max-width: 62rem) { .top { display: none; } .columns { grid-template-columns: repeat(3, 1fr); } .broad { grid-column: 1 / -1; } }
   @media (max-width: 40rem) {
     & { font-size: 1.0625rem; } .row { padding: 0 1.5rem; gap: 1rem; } article { padding: 3.25rem 1.5rem 4rem; } h2 { margin-top: 2.75rem; } .menu summary span { display: none; } .menu summary { padding: 0 .6rem; margin-right: -.6rem; }
-    .broad .groups { columns: 1; } .columns { grid-template-columns: 1fr; padding: 1.25rem 1.5rem 2.5rem; } .panel li > * { padding: .55rem 0; } .screen { grid-template-columns: 1fr; gap: 1.2rem; } article .lead { font-size: 1.1875rem; } table { font-size: .9375rem; }
+    .broad .groups { columns: 1; } .columns { grid-template-columns: 1fr; padding: 1.25rem 1.5rem 2.5rem; } .panel li > * { padding: .55rem 0; } .screen { grid-template-columns: 1fr; gap: 1.2rem; } article .lead { font-size: 1.1875rem; } table { font-size: .9375rem; } td:first-child a { font-size: .875rem; overflow-wrap: anywhere; }
   }
 }
