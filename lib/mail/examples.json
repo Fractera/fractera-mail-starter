@@ -1174,7 +1174,7 @@
    "part": 1,
    "asks": "mail",
    "call": "POST /api/mail-letters",
-   "caller": "browser",
+   "caller": "other",
    "body": {
     "do": "whose",
     "lang": "ru",

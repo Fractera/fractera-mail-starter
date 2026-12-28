@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto'
 import { cpSync, existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
+import { parseDoc } from './doc.mjs'
 import { loadGuide, PICTURE } from './guide-load.mjs'
 import { llms, llmsFull, twin } from './guide-texts.mjs'
 
@@ -26,6 +27,9 @@ test('45 pages: every text is the one that was given, and one changed word is no
 test('title and description of a page are those of its head; one widget draws it; a page of the menu has a folder and a folder has its place in the menu', () => {
   for (const p of s.pages) { const w = JSON.parse(read(dir, `${p.path ? `_pages/${p.path}` : '_data'}/en.json`)); assert.deepEqual([w.title, w.description, w.body.map((b) => b.kind)], [p.meta.title, p.meta.description, ['widget-static-mail-guide']], p.path) }
   const laid = readdirSync(join(dir, '_pages'), { recursive: true }).map(String).filter((f) => f.endsWith('page.md')).map((f) => f.replaceAll('\\', '/').slice(0, -8)).sort(); assert.deepEqual(laid, s.pages.filter((p) => p.path).map((p) => p.path).sort())
+})
+test('a page checked out on Windows, with CRLF, has the same parts; a page without a head is refused', () => {
+  const t = '---\ntitle: One\n---\n## Two\n\nWords\nof a line\n\n- a\n- b\n'; assert.deepEqual(parseDoc(t.replaceAll('\n', '\r\n')), parseDoc(t)); assert.throws(() => parseDoc('## Two\r\n'), /the head/)
 })
 test('every picture is there, every link inside leads to a page', () => {
   const file = (a) => assert.ok(existsSync(join(root, 'public', a)), a), used = new Set()

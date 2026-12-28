@@ -1,6 +1,6 @@
 {
-  "name": "fractera-native-item-starter",
-  "version": "0.1.0",
+  "name": "mail",
+  "version": "0.2.0",
   "private": true,
   "scripts": {
     "check:routes": "node scripts/check-routes.mjs",
@@ -118,6 +118,9 @@
     "test:mail": "node scripts/test-mail.mjs",
     "test:mail-lock": "node lib/mail/lock.test.mjs",
     "test:mail-inputs": "node lib/mail/inputs.test.mjs",
+    "test:mail-stay-on": "node lib/mail/stay-on.test.mjs",
+    "test:mail-callers-apart": "node lib/mail/callers-apart.test.mjs",
+    "test:mail-safety": "node lib/mail/safety.test.mjs",
     "test:mail-store": "node lib/mail/store.test.mjs",
     "test:mail-cut": "node lib/mail/cut.test.mjs",
     "test:mail-names": "node lib/mail/names.test.mjs",

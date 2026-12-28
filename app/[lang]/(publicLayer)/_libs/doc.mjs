@@ -7,7 +7,8 @@ export const slug = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/
 
 /** @returns {{ meta: Record<string, string>, parts: import('./guide-types').Part[] }} */
 export function parseDoc(text, name = 'page') {
-  const m = /^---\n([^]*?)\n---\n([^]*)$/.exec(text)
+  // a copy made on Windows may have CRLF
+  const m = /^---\n([^]*?)\n---\n([^]*)$/.exec(text.replaceAll('\r\n', '\n'))
   if (!m) throw new Error(`${name}: the head between --- is missing`)
   const meta = {}
   for (const line of m[1].split('\n').filter((l) => l.trim())) {

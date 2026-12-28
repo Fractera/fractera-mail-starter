@@ -8,6 +8,7 @@
   "designSkill": "impeccable",
   "isFracteraArchitecture": true,
   "framework": "next",
+  "languages": "own",
   "elementType": "native",
   "visibility": "node",
   "network": {
@@ -26,9 +27,14 @@
     "a2a": false
   },
   "power": {
-    "default": "on",
+    "default": "off",
+    "asleep": true,
+    "wakeOnCall": true,
     "switch": "manual",
-    "wakeOnCall": false
+    "reason": {
+      "en": "It reads letters only once a mailbox is connected; until then it sleeps and wakes on a call.",
+      "ru": "Она читает письма, только когда подключён ящик; до того спит и просыпается от обращения."
+    }
   },
   "provides": [
     "mailbox",
