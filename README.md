@@ -31,6 +31,14 @@
 - Leaves alone the senders you close, a bank or a doctor for example.
 - Serves the other agents of your node: any of them can ask for an email or wait for an answer.
 
+## Change it with its own agent
+
+This starter is an element with a **Claude Code agent of its own**, as every element of a Fractera node is. You do not have to write code: tell that agent what should work another way, in its terminal in the panel or in a Telegram bot you connect to it.
+
+> "In the summary of a bill, show the sum first."
+
+It changes the code in its own folder and shows you a preview. You accept or reject it, and an accepted change can be rolled back. The code, the agent's instructions and the tests are all in this repository; the agent works on your own Claude subscription.
+
 ## Gemini in Gmail or this starter
 
 | | Gemini in Gmail | Fractera mail starter |
