@@ -1,10 +1,10 @@
 ---
-title: AI Email Agent Settings: What You Can Change for Your Mail
+title: Email Settings: Digest Hour, Labels and Access
 h1: See and change how your mail works
 description: The settings of your AI email agent on one page: urgent emails, the morning summary, answers in spam, closed senders and how to disconnect the mail.
 snippet: One page with every switch for your mail, and the hour the agent last checked it
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: stay-in-control/rules, stay-in-control/closed-senders, stay-in-control/troubleshooting
 ---
 

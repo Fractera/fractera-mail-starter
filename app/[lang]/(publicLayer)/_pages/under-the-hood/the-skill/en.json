@@ -1,0 +1,11 @@
+{
+  "title": "Claude Code Skill for Gmail: Laws, Doors and Fields",
+  "description": "The whole skill in the open: the laws an agent keeps with your letters, what it can do, and every door of the mail with its fields, straight from the code.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg049"
+    }
+  ]
+}

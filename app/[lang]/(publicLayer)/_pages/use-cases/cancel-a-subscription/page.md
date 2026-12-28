@@ -1,10 +1,10 @@
 ---
-title: AI Email Agent: What Am I Being Charged For?
+title: What Am I Being Charged For? Find the Subscription
 h1: “What am I being charged for?”
 description: Ask an AI email agent about a charge you do not know. It finds it in your mail and takes the cancellation up to the last button.
 snippet: The agent finds the charge in your mail and takes the cancellation up to the last button
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: use-cases/is-this-bill-real, read/ask, stay-in-control/what-it-never-does
 ---
 

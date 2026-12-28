@@ -1,10 +1,10 @@
 ---
-title: How an AI Email Agent Tracks Replies, Even the Ones in Spam
+title: Track Email Replies: Who Answered and at What Price
 h1: See who answered, what price and when
 description: The AI email agent waits for the answers, checks spam too, gives you the price and the day from each one and puts them side by side.
 snippet: The agent waits for answers, finds them even in spam and puts price and day side by side.
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: reply/choose-and-decline, read/waiting, stay-in-control/what-it-never-does
 ---
 

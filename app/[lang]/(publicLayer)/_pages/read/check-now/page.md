@@ -1,10 +1,10 @@
 ---
-title: Check Mail Now: Ask Your AI Email Agent to Look at Once
+title: Check Gmail Right Now From Telegram
 h1: Check for a new email right now
 description: When you wait for an email, press one button: the AI email agent looks at once and shows what came, or says there is nothing new.
 snippet: One button, and the agent looks for new mail at once and shows what came
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: read/today, read/daily-summary, stay-in-control/troubleshooting
 ---
 

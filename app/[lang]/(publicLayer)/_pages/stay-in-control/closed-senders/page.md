@@ -1,10 +1,10 @@
 ---
-title: Which Senders Should an AI Email Agent Never Read?
+title: Stop AI From Reading Certain Senders in Gmail
 h1: Close the senders it must not read
 description: Close your bank or clinic to your email agent. Code filters those emails out before a model sees them, and you can open a sender again any day.
 snippet: Close a sender, and code filters its emails out before a model sees them
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: stay-in-control/passwords-and-codes, stay-in-control/who-sees-email, stay-in-control/settings
 ---
 

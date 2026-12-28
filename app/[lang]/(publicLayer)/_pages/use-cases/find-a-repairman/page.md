@@ -1,10 +1,10 @@
 ---
-title: AI Email Agent: Find Somebody to Fix a Drawer
+title: Find a Repairman by Email: Ask Several at Once
 h1: “Find somebody to fix the drawer”
 description: Ask an AI email agent to write to repairmen, collect their prices and days, and answer the one you choose. Every email waits for your yes.
 snippet: The agent writes to each repairman, gathers prices and days, and waits for your yes
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: reply/several-people, reply/answers, use-cases/email-to-task
 ---
 

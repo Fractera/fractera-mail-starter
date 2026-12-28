@@ -1,10 +1,10 @@
 ---
-title: Answer a School Email With an AI Email Agent
+title: Reply to a School Email in One Sentence
 h1: “Say that two of us will come”
 description: Tell the AI email agent that two of you will come. It writes the reply in the sender’s language, shows you a translation and waits for your yes.
 snippet: Say it in your words: the agent writes the reply, shows a translation and waits for your yes
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: reply/in-your-words, reply/answers, use-cases/morning-mail
 ---
 

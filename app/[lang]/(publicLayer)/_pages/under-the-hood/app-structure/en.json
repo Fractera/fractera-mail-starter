@@ -1,0 +1,11 @@
+{
+  "title": "App Structure: Next.js Routes, API Doors and Files",
+  "description": "How the self-hosted mail is built: the path of one letter, every page and API door, the folders, each module of lib/mail and the tables it keeps.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg048"
+    }
+  ]
+}

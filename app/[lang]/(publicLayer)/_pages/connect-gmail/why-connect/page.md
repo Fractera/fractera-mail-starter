@@ -1,10 +1,10 @@
 ---
-title: Why Connect Your Gmail to an AI Email Agent?
+title: Why Connect Gmail: What You Get From the First Day
 h1: What you get when you connect mail
 description: What an AI email agent does with your Gmail: urgent news at once, replies sent after your yes, answers from old mail and one summary in the morning.
 snippet: Urgent mail at once, replies only after your yes, and one summary in the morning
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: connect-gmail/app-password, stay-in-control/who-sees-email, connect-gmail/trial-run
 ---
 

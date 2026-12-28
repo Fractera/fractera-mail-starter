@@ -1,10 +1,10 @@
 ---
-title: AI Email Agent: Save Files From Emails Into a Matter
+title: Save Email Attachments Into a Project
 h1: Keep invoices and drafts with their matter
 description: Your AI email agent shows the files of an email in its matter. A file is saved only when you press the button, and you know who reads it.
 snippet: The agent shows the files of an email, saves one when you press, and tells you who reads it
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: run-matters/inside-a-matter, stay-in-control/who-sees-email, stay-in-control/what-it-never-does
 ---
 

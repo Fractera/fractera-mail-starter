@@ -1,10 +1,10 @@
 ---
-title: AI Email Agent Rules: Sort Your Mail in Your Own Words
+title: Email Rules in Plain Words, With Gmail Labels
 h1: Sort your mail with rules in plain words
 description: Tell your AI email agent which emails go where, in your own words. See which real emails fit, then save the rule. Two rules are ready from the start.
 snippet: Say which emails go where, see the real ones that fit, and save the rule
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: read/groups, stay-in-control/settings, stay-in-control/closed-senders
 ---
 

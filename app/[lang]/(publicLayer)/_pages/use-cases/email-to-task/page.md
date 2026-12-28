@@ -1,10 +1,10 @@
 ---
-title: AI Email Agent: How to Turn an Email Into a Task
+title: Email to Task: Make a To-Do From a Message
 h1: “Make a matter of this email”
 description: An AI email agent turns a request in your mail into a matter: the deadline, the sum and the address go in, and the email stays at hand.
 snippet: The agent turns a request in your mail into a matter with its deadline and the email inside
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: run-matters/new-matter, run-matters/find-its-matter, use-cases/find-a-repairman
 ---
 

@@ -1,10 +1,10 @@
 ---
-title: Daily Email Summary and Urgent Mail From an AI Email Agent
+title: Daily Email Digest and Urgent Mail in Telegram
 h1: See what needs you in today’s mail
 description: A morning message in Telegram says who waits for your answer and what will be charged. Urgent news from your mail comes to you at once.
 snippet: Who waits for your answer, what will be charged, and what cannot wait until morning
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: read/today, read/groups, read/check-now
 ---
 

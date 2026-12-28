@@ -1,10 +1,10 @@
 ---
-title: Find a Contract in Your Mail With an AI Email Agent
+title: Find a Contract in Email and Forward It
 h1: “Forward me the contract”
 description: Ask for the contract somebody sent you. The AI email agent shows the file name and who it is from, and saves it to a matter when you say so.
 snippet: The agent shows the file name and the sender, and saves the file to a matter when you press
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: run-matters/files, run-matters/inside-a-matter, stay-in-control/who-sees-email
 ---
 

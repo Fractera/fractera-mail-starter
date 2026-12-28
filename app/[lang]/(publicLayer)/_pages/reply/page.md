@@ -1,10 +1,10 @@
 ---
-title: AI Email Agent That Writes Replies and Waits for Your Yes
+title: Reply to Email From Telegram, Sent After Your Yes
 h1: Reply to mail in your own words
 description: An AI email agent writes the reply from your words, shows it to you and sends it only after your yes. Then it waits for the answer.
 snippet: Say what to answer, read the text, and it goes only after your yes.
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: reply/in-your-words, reply/several-people, stay-in-control/what-it-never-does
 ---
 

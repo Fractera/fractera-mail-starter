@@ -1,10 +1,10 @@
 ---
-title: Website Request Sent: an AI Email Agent Waits for the Reply
+title: Contact Form Sent: Never Miss the Answer
 h1: “I sent a request on a site”
 description: You leave a request on a site and wait. The AI email agent catches the reply, even in spam, and puts it into the matter it belongs to.
 snippet: The agent catches the reply to your request, even in spam, and puts it into the right matter
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: use-cases/find-a-repairman, run-matters/find-its-matter, stay-in-control/what-it-never-does
 ---
 

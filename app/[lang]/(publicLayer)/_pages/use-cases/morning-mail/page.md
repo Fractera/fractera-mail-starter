@@ -1,10 +1,10 @@
 ---
-title: Anything Important in the Mail? Ask an AI Email Agent
+title: Anything Important in My Email This Morning?
 h1: “Anything important in the mail?”
 description: The AI email agent tells you what is urgent, who waits for an answer, what will be charged and which emails you can leave unopened.
 snippet: The agent says who waits for you, what is due and what you can leave unopened
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: read/daily-summary, read/today, stay-in-control/rules
 ---
 

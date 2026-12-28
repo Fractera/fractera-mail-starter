@@ -1,10 +1,10 @@
 ---
-title: AI Email Agent That Sorts Mail by Topic and by Person
+title: Sort Gmail by Topic and by Person
 h1: Find your mail by topic or person
 description: See your mail sorted by topic, with who waits for whom, and open the whole history with one person or shop in a single feed.
 snippet: Your mail by topic, and everything you had with one person or shop in one feed
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: read/ask, read/waiting, run-matters/inside-a-matter
 ---
 

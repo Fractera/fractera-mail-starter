@@ -1,10 +1,10 @@
 ---
-title: Email Groups in Telegram, Sorted by an AI Email Agent
+title: Gmail in Telegram: New Emails as Groups
 h1: See new emails as groups in Telegram
 description: New emails come to Telegram as one card per group, with the number of unread ones. Newsletters are told once a day, if you switch that on.
 snippet: One card per group in Telegram, with the number of unread emails and the last one
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: stay-in-control/rules, read/daily-summary, read/topics-and-people
 ---
 

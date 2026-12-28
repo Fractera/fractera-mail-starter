@@ -1,182 +1,182 @@
 {
-  "10": [
-    "trial-run-on-200-emails",
-    "One envelope is pulled halfway out of a long tray with a padlock: a safe trial run on 200 emails"
-  ],
-  "11": [
-    "important-emails-outweigh-newsletters",
-    "Six envelopes outweigh a heap of flyers on a balance scale: the first check tells important emails from newsletters"
-  ],
-  "12": [
-    "todays-email-in-two-stacks",
-    "A small orange stack of envelopes stands by a desk calendar, a larger one lies tied with string: today's mail sorted by importance"
-  ],
-  "13": [
-    "long-email-to-short-summary",
-    "A long letter goes through a hand press and comes out as one small card: a long email turned into a short summary"
-  ],
-  "14": [
-    "ask-ai-to-find-an-email",
-    "A fishing rod lifts one envelope out of a pond full of letters: asking the AI to find an email in your mailbox"
-  ],
-  "15": [
-    "who-is-waiting-for-a-reply",
-    "An hourglass runs between two empty chairs, a letter lies on one of them: seeing who is waiting for an email reply"
-  ],
-  "16": [
-    "daily-email-summary-with-coffee",
-    "A coffee cup, a folded sheet and a ringing bell on a breakfast tray: a daily email summary and an alert for urgent mail"
-  ],
-  "17": [
-    "emails-grouped-like-pigeonholes",
-    "A rack of nine pigeonholes with one tied orange bundle in the middle: emails sorted into groups in the chat"
-  ],
-  "18": [
-    "emails-by-topic-and-person",
-    "Strings on a cork board join three portraits and three envelopes at one orange pin: emails linked by topic and by person"
-  ],
-  "19": [
-    "check-new-email-now",
-    "One fresh envelope in an open gate mailbox, a bicycle beside it: checking for new email right now"
-  ],
-  "20": [
-    "dictate-an-email-reply",
-    "A tangled ribbon runs from a microphone and becomes even lines on a sheet: dictated words turned into a clear email reply"
-  ],
-  "21": [
-    "one-email-to-several-people",
-    "A seal stamp stands before five sealed envelopes that point in different directions: one request sent to several people, a letter for each"
-  ],
-  "22": [
-    "replies-to-your-email-arrive",
-    "Paper planes land on a window sill while an orange one is still in the air: tracking who has answered your email"
-  ],
-  "23": [
-    "choose-an-offer-decline-the-rest",
-    "A bird with an envelope sits on a signpost at a fork in the path: choosing one offer and declining the others by email"
-  ],
-  "24": [
-    "email-filed-into-its-matter",
-    "An envelope floats into the one open drawer of a card cabinet: each email finds the matter it belongs to"
-  ],
-  "25": [
-    "new-task-grows-from-an-email",
-    "A young plant grows out of an open envelope next to a watering can: a new matter started from an email"
-  ],
-  "26": [
-    "email-history-inside-a-matter",
-    "Four envelopes clipped one under another in an open ring binder: the email history of one matter in order"
-  ],
-  "27": [
-    "save-email-attachments",
-    "A blueprint, a photo and a clipped sheet slide out of an envelope next to a box with dividers: email attachments kept in one place"
-  ],
-  "28": [
-    "passwords-and-codes-in-email",
-    "An envelope with a key goes into the slot of a locked strongbox, folded glasses in front: passwords and codes in email stay private"
-  ],
-  "29": [
-    "block-ai-from-a-sender",
-    "Two garden doors stand open and the third is barred, a letter on its step: senders whose email the AI must not read"
-  ],
-  "30": [
-    "who-can-see-your-email",
-    "A letter on a desk inside a small cutaway house, empty street lamps outside: who can see your email"
-  ],
-  "31": [
-    "ai-never-sends-without-approval",
-    "A wooden stop hand stands between a finished letter and a post box: no email is sent without your approval"
-  ],
-  "32": [
-    "email-rules-sort-the-mail",
-    "Envelopes slide down a marble run and three gates lead them into baskets: email rules that sort incoming mail"
-  ],
-  "33": [
-    "email-agent-settings",
-    "A table radio with one orange knob turned aside and an envelope leaning on it: tuning the settings of an email agent"
-  ],
-  "34": [
-    "fix-an-email-connection-problem",
-    "A footbridge with a missing plank, a new orange plank and a hammer ready beside it: fixing an email connection problem"
-  ],
-  "35": [
-    "find-a-repairman-by-email",
-    "A chest with a crooked orange drawer and three toolboxes, a letter on each: asking several repairmen for a price by email"
-  ],
-  "36": [
-    "turn-an-email-into-a-task",
-    "A letter unfolds in zigzags and ends as a clipboard with check boxes: turning an email into a task"
-  ],
-  "37": [
-    "is-this-bill-a-scam",
-    "A bill under a desk lamp casts a shadow shaped like a fishing hook: checking whether an invoice email is a scam"
-  ],
-  "38": [
-    "find-and-cancel-subscriptions",
-    "Coins drip from a tap into a full bucket beside an open envelope: finding and cancelling a forgotten subscription by email"
-  ],
-  "39": [
-    "reply-to-a-website-request",
-    "A paper boat sails off as a bottle with an orange letter washes ashore: getting the reply to a request sent through a website"
-  ],
-  "40": [
-    "where-is-my-parcel",
-    "A parcel stands on a map near a dashed route that leads to a tiny house: finding parcel tracking details in your email"
-  ],
-  "41": [
-    "hotel-check-in-time-from-email",
-    "An orange room key lies on an open envelope by a hotel key board and a suitcase: hotel check-in time found in the booking email"
-  ],
-  "42": [
-    "reply-to-a-school-email",
-    "Two orange paper dolls hold hands before a school satchel with an envelope in its pocket: replying to an email from school"
-  ],
-  "43": [
-    "find-emails-about-investments",
-    "A horseshoe magnet lifts two envelopes with coins out of a long row: finding every email about investments"
-  ],
-  "44": [
-    "important-morning-email",
-    "Letters lie on the door mat and one orange envelope leans on the slippers: the one important email of the morning"
-  ],
-  "45": [
-    "forward-a-contract-by-email",
-    "One hand passes a rolled orange document to another above an empty envelope: forwarding a contract from your email"
-  ],
-  "01": [
+  "/": [
     "ai-email-agent-sorts-inbox",
     "Emails pour from a laptop through a sieve and only three reach the phone: an AI email agent sorts a Gmail inbox"
   ],
-  "02": [
+  "connect-gmail": [
     "connect-gmail-with-a-key",
     "A sealed envelope with a keyhole and an orange key in front of a laptop: connecting Gmail to an AI email agent"
   ],
-  "03": [
+  "read": [
     "ai-reads-and-summarizes-email",
     "One letter from a tall pile lies under a magnifying glass, and a phone shows its short summary: AI reads the email for you"
   ],
-  "04": [
+  "reply": [
     "reply-to-email-by-voice",
     "A voice message on a phone turns into a handwritten letter and flies off as a winged envelope: replying to email by voice"
   ],
-  "05": [
+  "run-matters": [
     "emails-grouped-by-matter",
     "Envelopes fly into an open orange folder with a calendar, a wrench and a chest of drawers: emails gathered around one matter"
   ],
-  "06": [
+  "stay-in-control": [
     "control-what-ai-reads-in-email",
     "A half-open safe with envelopes on its shelves and one switch turned on: you control what the AI may do with your email"
   ],
-  "07": [
+  "use-cases": [
     "ai-email-agent-use-cases",
     "One envelope joined by lines to a house, a coin, a shopping bag, a plane, a school bell and a briefcase: use cases of an email agent"
   ],
-  "08": [
+  "connect-gmail/why-connect": [
     "overflowing-mailbox-one-email-matters",
     "A hand takes one envelope out of an overflowing mailbox: finding the email that matters among hundreds"
   ],
-  "09": [
+  "connect-gmail/app-password": [
     "gmail-app-password-spare-key",
     "A small orange spare key lies apart from the main key on its ring: a Gmail app password next to your Google password"
+  ],
+  "connect-gmail/trial-run": [
+    "trial-run-on-200-emails",
+    "One envelope is pulled halfway out of a long tray with a padlock: a safe trial run on 200 emails"
+  ],
+  "connect-gmail/first-check": [
+    "important-emails-outweigh-newsletters",
+    "Six envelopes outweigh a heap of flyers on a balance scale: the first check tells important emails from newsletters"
+  ],
+  "read/today": [
+    "todays-email-in-two-stacks",
+    "A small orange stack of envelopes stands by a desk calendar, a larger one lies tied with string: today's mail sorted by importance"
+  ],
+  "read/one-email": [
+    "long-email-to-short-summary",
+    "A long letter goes through a hand press and comes out as one small card: a long email turned into a short summary"
+  ],
+  "read/ask": [
+    "ask-ai-to-find-an-email",
+    "A fishing rod lifts one envelope out of a pond full of letters: asking the AI to find an email in your mailbox"
+  ],
+  "read/waiting": [
+    "who-is-waiting-for-a-reply",
+    "An hourglass runs between two empty chairs, a letter lies on one of them: seeing who is waiting for an email reply"
+  ],
+  "read/daily-summary": [
+    "daily-email-summary-with-coffee",
+    "A coffee cup, a folded sheet and a ringing bell on a breakfast tray: a daily email summary and an alert for urgent mail"
+  ],
+  "read/groups": [
+    "emails-grouped-like-pigeonholes",
+    "A rack of nine pigeonholes with one tied orange bundle in the middle: emails sorted into groups in the chat"
+  ],
+  "read/topics-and-people": [
+    "emails-by-topic-and-person",
+    "Strings on a cork board join three portraits and three envelopes at one orange pin: emails linked by topic and by person"
+  ],
+  "read/check-now": [
+    "check-new-email-now",
+    "One fresh envelope in an open gate mailbox, a bicycle beside it: checking for new email right now"
+  ],
+  "reply/in-your-words": [
+    "dictate-an-email-reply",
+    "A tangled ribbon runs from a microphone and becomes even lines on a sheet: dictated words turned into a clear email reply"
+  ],
+  "reply/several-people": [
+    "one-email-to-several-people",
+    "A seal stamp stands before five sealed envelopes that point in different directions: one request sent to several people, a letter for each"
+  ],
+  "reply/answers": [
+    "replies-to-your-email-arrive",
+    "Paper planes land on a window sill while an orange one is still in the air: tracking who has answered your email"
+  ],
+  "reply/choose-and-decline": [
+    "choose-an-offer-decline-the-rest",
+    "A bird with an envelope sits on a signpost at a fork in the path: choosing one offer and declining the others by email"
+  ],
+  "run-matters/find-its-matter": [
+    "email-filed-into-its-matter",
+    "An envelope floats into the one open drawer of a card cabinet: each email finds the matter it belongs to"
+  ],
+  "run-matters/new-matter": [
+    "new-task-grows-from-an-email",
+    "A young plant grows out of an open envelope next to a watering can: a new matter started from an email"
+  ],
+  "run-matters/inside-a-matter": [
+    "email-history-inside-a-matter",
+    "Four envelopes clipped one under another in an open ring binder: the email history of one matter in order"
+  ],
+  "run-matters/files": [
+    "save-email-attachments",
+    "A blueprint, a photo and a clipped sheet slide out of an envelope next to a box with dividers: email attachments kept in one place"
+  ],
+  "stay-in-control/passwords-and-codes": [
+    "passwords-and-codes-in-email",
+    "An envelope with a key goes into the slot of a locked strongbox, folded glasses in front: passwords and codes in email stay private"
+  ],
+  "stay-in-control/closed-senders": [
+    "block-ai-from-a-sender",
+    "Two garden doors stand open and the third is barred, a letter on its step: senders whose email the AI must not read"
+  ],
+  "stay-in-control/who-sees-email": [
+    "who-can-see-your-email",
+    "A letter on a desk inside a small cutaway house, empty street lamps outside: who can see your email"
+  ],
+  "stay-in-control/what-it-never-does": [
+    "ai-never-sends-without-approval",
+    "A wooden stop hand stands between a finished letter and a post box: no email is sent without your approval"
+  ],
+  "stay-in-control/rules": [
+    "email-rules-sort-the-mail",
+    "Envelopes slide down a marble run and three gates lead them into baskets: email rules that sort incoming mail"
+  ],
+  "stay-in-control/settings": [
+    "email-agent-settings",
+    "A table radio with one orange knob turned aside and an envelope leaning on it: tuning the settings of an email agent"
+  ],
+  "stay-in-control/troubleshooting": [
+    "fix-an-email-connection-problem",
+    "A footbridge with a missing plank, a new orange plank and a hammer ready beside it: fixing an email connection problem"
+  ],
+  "use-cases/find-a-repairman": [
+    "find-a-repairman-by-email",
+    "A chest with a crooked orange drawer and three toolboxes, a letter on each: asking several repairmen for a price by email"
+  ],
+  "use-cases/email-to-task": [
+    "turn-an-email-into-a-task",
+    "A letter unfolds in zigzags and ends as a clipboard with check boxes: turning an email into a task"
+  ],
+  "use-cases/is-this-bill-real": [
+    "is-this-bill-a-scam",
+    "A bill under a desk lamp casts a shadow shaped like a fishing hook: checking whether an invoice email is a scam"
+  ],
+  "use-cases/cancel-a-subscription": [
+    "find-and-cancel-subscriptions",
+    "Coins drip from a tap into a full bucket beside an open envelope: finding and cancelling a forgotten subscription by email"
+  ],
+  "use-cases/website-request": [
+    "reply-to-a-website-request",
+    "A paper boat sails off as a bottle with an orange letter washes ashore: getting the reply to a request sent through a website"
+  ],
+  "use-cases/where-is-my-parcel": [
+    "where-is-my-parcel",
+    "A parcel stands on a map near a dashed route that leads to a tiny house: finding parcel tracking details in your email"
+  ],
+  "use-cases/hotel-check-in": [
+    "hotel-check-in-time-from-email",
+    "An orange room key lies on an open envelope by a hotel key board and a suitcase: hotel check-in time found in the booking email"
+  ],
+  "use-cases/answer-the-school": [
+    "reply-to-a-school-email",
+    "Two orange paper dolls hold hands before a school satchel with an envelope in its pocket: replying to an email from school"
+  ],
+  "use-cases/who-wrote-about": [
+    "find-emails-about-investments",
+    "A horseshoe magnet lifts two envelopes with coins out of a long row: finding every email about investments"
+  ],
+  "use-cases/morning-mail": [
+    "important-morning-email",
+    "Letters lie on the door mat and one orange envelope leans on the slippers: the one important email of the morning"
+  ],
+  "use-cases/forward-the-contract": [
+    "forward-a-contract-by-email",
+    "One hand passes a rolled orange document to another above an empty envelope: forwarding a contract from your email"
   ]
 }

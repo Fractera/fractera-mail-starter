@@ -1,10 +1,10 @@
 ---
-title: Who Wrote About Investments? Ask an AI Email Agent
+title: Who Wrote About Investments? Search Email by Topic
 h1: “Who wrote about investments?”
 description: Ask the AI email agent who wrote about investments today. It names the people, says what they want and who is waiting for your answer.
 snippet: The agent names who wrote, what they want and who is waiting for your answer
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: read/ask, read/topics-and-people, read/waiting
 ---
 

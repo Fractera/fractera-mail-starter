@@ -1,10 +1,10 @@
 ---
-title: AI Email Agent: Who Is Waiting for Whose Answer
+title: Emails Waiting for a Reply: Yours and Theirs
 h1: Who waits for you, and for whom
 description: An AI email agent lists what waits for your decision and whose answer you wait for, with times and matters. It asks you when it is unsure of a reply.
 snippet: The agent keeps two lists: what waits for your decision and whose answer you wait for
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: reply/answers, reply/choose-and-decline, read/today
 ---
 

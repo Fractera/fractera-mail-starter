@@ -1,10 +1,10 @@
 ---
-title: Who Sees Your Email When an AI Email Agent Reads It?
+title: Who Sees Your Email When AI Reads It?
 h1: See which companies meet your emails
 description: Who reads your mail with an AI email agent: Anthropic in the ordinary mode, TypeSafe too in Turbo, Telegram for short answers. Closed senders go nowhere.
 snippet: Which companies see your mail in each mode, and what never reaches them
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: stay-in-control/closed-senders, stay-in-control/passwords-and-codes, connect-gmail/why-connect
 ---
 

@@ -1,10 +1,10 @@
 ---
-title: Email Agent: Start a New Matter From an Email
+title: Start a Project From an Email
 h1: Turn an email into a matter
 description: When an email asks for something that takes several steps, your AI email agent offers a matter. One press, and the deadline and the person are inside.
 snippet: The agent offers a matter for a bigger request, with the deadline and the person filled in
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: run-matters/inside-a-matter, run-matters/find-its-matter, use-cases/email-to-task
 ---
 

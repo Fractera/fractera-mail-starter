@@ -1,10 +1,10 @@
 ---
-title: What Can an AI Email Agent Do for You? Everyday Use Cases
+title: What to Ask About Your Email: Everyday Examples
 h1: Everyday things to ask about your mail
 description: See what an AI email agent does with everyday mail: prices from repairmen, odd bills, old bookings, and when another way suits you better.
 snippet: Everyday jobs for the agent with your mail, and the cases where another way is better
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: use-cases/find-a-repairman, use-cases/is-this-bill-real, reply
 ---
 

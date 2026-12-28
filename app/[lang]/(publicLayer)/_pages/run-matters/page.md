@@ -1,10 +1,10 @@
 ---
-title: How an AI Email Agent Turns Your Mail Into Matters
+title: Organize Email by Project: Each Matter in One Place
 h1: Keep each piece of your life together
 description: See how an AI email agent gathers emails into matters such as a trip or a repair, asks you when it is unsure, and keeps their history and files.
 snippet: The agent gathers emails into matters, such as a trip or a repair, and asks when it is unsure
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: run-matters/find-its-matter, run-matters/new-matter, run-matters/inside-a-matter
 ---
 

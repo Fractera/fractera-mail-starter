@@ -1,10 +1,10 @@
 ---
-title: AI Email Agent That Reads Your Gmail Day by Day
+title: Gmail Sorted Day by Day, Without Opening the Inbox
 h1: Your mail, sorted for each day
 description: An AI email agent reads your new Gmail and spam, shows who waits for you, and answers your questions about emails. You see what needs you each day.
 snippet: The agent reads your Gmail, shows who waits for you and answers your questions about your mail
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: read/today, read/ask, read/waiting
 ---
 

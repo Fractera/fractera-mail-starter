@@ -212,8 +212,26 @@
           {
             "id": "forward-the-contract",
             "menu": "“Forward me the contract”"
+          },
+          {
+            "id": "did-the-customer-pay",
+            "menu": "“Did Laura pay for the order?”"
           }
         ]
+      }
+    ]
+  },
+  {
+    "id": "under-the-hood",
+    "menu": "Under the hood",
+    "pages": [
+      {
+        "id": "app-structure",
+        "menu": "App structure"
+      },
+      {
+        "id": "the-skill",
+        "menu": "The skill"
       }
     ]
   }

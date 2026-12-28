@@ -1,0 +1,11 @@
+{
+  "title": "Open Source Email Agent: the Code, the Routes, the Skill",
+  "description": "Read how a self-hosted email agent is built before you trust it: its routes and files, the path of one letter, and the skill its agent works by. MIT licence.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg047"
+    }
+  ]
+}

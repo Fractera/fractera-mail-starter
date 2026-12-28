@@ -1,0 +1,225 @@
+{
+  "_": "What the code cannot say of itself, for `npm run guide:structure`: the sentence of a folder, a file, a page or a table, the chapter of a module of lib/mail, the English of a Russian word in our own papers, the lines of DOORS.md that speak of our drawings alone (`leave`). A module without a chapter goes under «More».",
+  "path": [
+    "`clock.mjs` comes round every ten minutes, and `look.mjs` takes one look at one mailbox.",
+    "`read.mjs` fetches what is new, a hundred letters at a time, from a folder opened read-only.",
+    "`closed.mjs` drops the senders you closed before their subject or text is fetched.",
+    "`lock.mjs` takes out letters with passwords and codes before a model, a table or a door sees their words.",
+    "`heads.mjs` asks the model two things through `think.mjs`, the only door to a model: is this a living letter, and what does it want from you.",
+    "`answers.mjs` checks what the model said against the letter before anything uses it.",
+    "`store.mjs` keeps one row for the letter, and `threads.mjs` makes one card of the conversation.",
+    "`labels.mjs` puts the same labels in Gmail, `tell.mjs` tells the element that keeps your matters, and `word.mjs` decides whether you need to hear about it now."
+  ],
+  "routes": [
+    [
+      "/",
+      "Anyone",
+      "This guide: the front page and {under} pages under it, open to search only at mail.fractera.ai."
+    ],
+    [
+      "/index.md, /llms.txt, /llms-full.txt",
+      "Anyone, an agent first of all",
+      "The same guide as plain text. Every page has a twin that ends with `/index.md`."
+    ],
+    [
+      "/privacy, /terms, /cookies, /accessibility",
+      "Anyone",
+      "The legal pages of the server the mail runs on."
+    ],
+    [
+      "/working-document",
+      "Anyone",
+      "The working paper of whoever builds the mail, on a node that keeps one."
+    ],
+    [
+      "/guest",
+      "A visitor with no account",
+      "A branch for visitors who are known without signing in."
+    ],
+    [
+      "/account",
+      "Whoever is signed in",
+      "A branch for a person’s own pages."
+    ],
+    [
+      "/staff, /finance, /admin",
+      "People with that role",
+      "One branch for each group of roles. A page added there is closed to everybody else and to search."
+    ],
+    [
+      "/messenger-h2a",
+      "The architect of the node",
+      "The list of conversations with the agent."
+    ],
+    [
+      "/prototypes",
+      "The architect of the node",
+      "Drafts of a design, before one of them is chosen."
+    ]
+  ],
+  "folders": {
+    "app": "Routes. Pages lie under `app/[lang]`, doors under `app/api`.",
+    "lib": "The code behind the routes. `lib/mail` is the mail itself, `lib/callers` knows whose mailbox it is, `lib/jobs` sends letters, `lib/cron` is the clock.",
+    "components": "Parts of the interface: shadcn/ui and the frame of the site.",
+    "scripts": "Checks, tests and the commands of `npm run`.",
+    "OWN-SERVICE-PROPS": "What the mail says about itself to other agents: its passport, its A2A card, its clock.",
+    "APP-CONFIG": "What the app is: name, description, brand, icons.",
+    "DESIGN-CONFIG": "How it looks: colours, fonts, spacing.",
+    "PLATFORM-CONFIG": "Which parts of the site are switched on.",
+    "config": "The code that reads and checks the three folders above.",
+    ".claude": "How the mail’s own Claude Code agent works: its modes, skills, hooks and what it knows of the node.",
+    "development-docs": "The plan, the current step, the glossary and the proofs of whoever builds it.",
+    "public": "Pictures, icons and fonts.",
+    "services": "Upload of a file into the storage of the node.",
+    "providers": "React providers: the theme and the drawer.",
+    "styles": "Global CSS and the design tokens.",
+    "assets": "The source of the brand mark.",
+    ".github": "The same checks on Ubuntu, macOS and Windows after every push."
+  },
+  "files": {
+    "CLAUDE.md": "What the agent reads at the start of every session. Its section 11 is shown on [the page of the skill](/under-the-hood/the-skill).",
+    "NODE-CONTRACT.json": "What a node needs to install, run and watch the mail: the port, the health check, the build, the keys.",
+    "proxy.ts": "The gate in front of every route.",
+    "instrumentation.ts": "What happens when the server starts: the settings are read, the clock begins.",
+    "next.config.ts": "The settings of Next.js and the redirects.",
+    "package.json": "Dependencies and every `npm run` command.",
+    ".env.example": "The names of the settings a server gives it, without their values."
+  },
+  "chapters": [
+    {
+      "title": "Reading the mailbox",
+      "files": [
+        "clock",
+        "look",
+        "box",
+        "hosts",
+        "read",
+        "closed",
+        "letter",
+        "names",
+        "left",
+        "open",
+        "stay-on",
+        "wall"
+      ]
+    },
+    {
+      "title": "Sorting a letter",
+      "files": [
+        "lock",
+        "inputs",
+        "heads",
+        "think",
+        "answers",
+        "sort",
+        "meaning",
+        "labels"
+      ]
+    },
+    {
+      "title": "Cards, days and lists",
+      "files": [
+        "threads",
+        "lists",
+        "day",
+        "unread"
+      ]
+    },
+    {
+      "title": "Questions about the mail",
+      "files": [
+        "ask",
+        "ask-input",
+        "ask-check",
+        "find",
+        "asked",
+        "orders"
+      ]
+    },
+    {
+      "title": "Replies and letters",
+      "files": [
+        "draft",
+        "draft-check",
+        "talk",
+        "send",
+        "letters",
+        "smtp"
+      ]
+    },
+    {
+      "title": "Rules and groups",
+      "files": [
+        "groups",
+        "fit",
+        "group",
+        "group-word",
+        "offers"
+      ]
+    },
+    {
+      "title": "What it tells you and your matters",
+      "files": [
+        "word",
+        "words",
+        "tell"
+      ]
+    },
+    {
+      "title": "What it keeps",
+      "files": [
+        "store",
+        "schema",
+        "move"
+      ]
+    },
+    {
+      "title": "A trial of a box on hold",
+      "files": [
+        "trial",
+        "trial-list"
+      ]
+    }
+  ],
+  "tables": {
+    "mail_boxes": "A connected mailbox: its address, your switches, how far the reading is.",
+    "mail_marks": "How far each folder is read, and how many closed letters were left out.",
+    "mail_letters": "A letter: who, when, one line about it, its topic and its state.",
+    "mail_talks": "A conversation as one card, with what you corrected in it.",
+    "mail_rules": "Your rules and topics. They stay when the mailbox changes.",
+    "mail_closed": "The senders whose letters are never read.",
+    "mail_asked": "What you asked on a site or in a messenger, so that its answer is recognised. Kept for 90 days.",
+    "mail_jobs": "A letter that goes out, one row for each address, from new to sent.",
+    "mail_gone": "Letters that are gone and whose vectors are still to be forgotten. Names alone.",
+    "mail_trials": "A trial run: its numbers, which stay.",
+    "mail_trial": "The letters of a trial run, for three days."
+  },
+  "words": {
+    "«Данные для входа»": "“Sign-in details”",
+    "«Ещё один ящик»": "“Another mailbox”",
+    "«Отключить почту»": "“Turn the mail off”",
+    "«Срочное сразу»": "“Urgent at once”",
+    "«Доставать ответы из спама»": "“Bring answers back from spam”",
+    "«Мой банк»": "“My bank”",
+    "«закрыт вами 25 дек»": "“closed by you on 25 Dec”",
+    "«Есть письмо от банка»": "“There is a letter from the bank”",
+    "«Ждут меня»": "“Waiting for me”",
+    "«Жду я»": "“I am waiting”",
+    "«Рассылки»": "“Mailings”",
+    "«Показать важное»": "“Show what matters”",
+    "«без Марты»": "“without Marta”",
+    "«Изменить»": "“Change”",
+    "«Сохранить правило»": "“Keep the rule”",
+    "«Писать в чат о новых»": "“Tell me of new ones in the chat”",
+    "«Рассылки и офферы»": "“Mailings and offers”",
+    "«Личные»": "“Personal”",
+    " (not drawn)": "",
+    "; the field stays for one release": "",
+    " and stays for one release": "",
+    " for one release more": "",
+    "what the screens 28, 9 and the lists behind them show": "what the lists show"
+  },
+  "leave": [
+    "«Behind 14 and 35»"
+  ]
+}

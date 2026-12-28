@@ -1,10 +1,10 @@
 ---
-title: Where Is My Parcel? Ask Your AI Email Agent
+title: Where Is My Parcel? Find It in Your Email
 h1: “Where is my parcel?”
 description: Ask where your parcel is. The AI email agent takes the number from the shop’s email, checks the delivery site and says when it comes.
 snippet: The agent takes the number from the email, checks the delivery site and says when it comes
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: read/ask, use-cases/website-request, use-cases/hotel-check-in
 ---
 

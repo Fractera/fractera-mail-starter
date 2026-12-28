@@ -1,10 +1,10 @@
 ---
-title: AI Email Agent: See Today’s Mail and Who Waits for You
+title: Today’s Email: Who Is Waiting for Your Reply
 h1: See which emails need you today
 description: Your AI email agent sorts the day’s mail into emails that wait for you, handled ones and those that need no answer. Close the rest with one phrase.
 snippet: The agent sorts the day’s mail by what you need to do with it, and you close the rest in one phrase
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: read/one-email, read/waiting, read/daily-summary
 ---
 

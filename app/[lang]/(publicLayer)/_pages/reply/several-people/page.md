@@ -1,10 +1,10 @@
 ---
-title: Email Agent: Send One Request to Several People Separately
+title: Send One Request to Several People Separately
 h1: Ask several people with one request
 description: Your email agent writes to several people at once: each gets a separate email, nobody sees the others, and you see the text before it goes.
 snippet: One request goes out as separate emails, and nothing is sent before your yes.
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: reply/answers, reply/choose-and-decline, use-cases/find-a-repairman
 ---
 

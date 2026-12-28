@@ -1,10 +1,10 @@
 ---
-title: Gmail Connected: the First Check by Your AI Email Agent
+title: Gmail Connected: What the First Check Finds
 h1: What the agent finds right after connecting
 description: After you connect Gmail, the AI email agent counts what came in, sets newsletters aside and shows how many emails are important and what waits for you.
 snippet: The agent counts your new mail, sets newsletters aside and shows what is important
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: read/today, read/daily-summary, stay-in-control/rules
 ---
 

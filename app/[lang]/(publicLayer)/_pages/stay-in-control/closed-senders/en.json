@@ -1,5 +1,5 @@
 {
-  "title": "Which Senders Should an AI Email Agent Never Read?",
+  "title": "Stop AI From Reading Certain Senders in Gmail",
   "description": "Close your bank or clinic to your email agent. Code filters those emails out before a model sees them, and you can open a sender again any day.",
   "keywords": "",
   "body": [

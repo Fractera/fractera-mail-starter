@@ -1,10 +1,10 @@
 ---
-title: Ask an AI Email Agent: What Time Is Hotel Check-In?
+title: What Time Is Hotel Check-In? Ask Your Email
 h1: “What time is check-in?”
 description: You are on the way and need one line from an old email. The AI email agent finds the booking, says the time and what is left to pay, and shows the source.
 snippet: The agent finds the booking email, says the time and what is left to pay, and shows where it read it
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: read/ask, run-matters/inside-a-matter, use-cases/find-a-repairman
 ---
 

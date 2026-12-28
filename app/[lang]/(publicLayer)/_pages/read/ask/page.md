@@ -1,10 +1,10 @@
 ---
-title: Ask an AI Email Agent About Your Mail
+title: Search Gmail by Asking a Question in Your Words
 h1: Ask about your mail in your words
 description: Ask an AI email agent who wrote and what they want, in Telegram or in the app. It answers in a few lines and names the email the answer comes from.
 snippet: Ask who wrote and what they want, and the agent answers and names the email it read
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: read/today, read/one-email, use-cases/who-wrote-about
 ---
 

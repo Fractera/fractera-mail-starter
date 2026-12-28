@@ -1940,5 +1940,79 @@
         "text": "The trip will not ask about these emails again."
       }
     ]
+  },
+  "stripe-payment-in-the-list-of-emails": {
+    "width": 456,
+    "height": 640,
+    "label": "Which order is it",
+    "under": "Mail, Emails",
+    "alt": "Emails from Stripe in the list of the day: a payment with the question whether it is about order 2041, and a dispute with its deadline",
+    "when": "someone asks what the agent does with payment emails from Stripe, or how a payment finds its order",
+    "notes": [
+      {
+        "name": "The payment",
+        "text": "Who paid, how much and for what, in one line."
+      },
+      {
+        "name": "Its order",
+        "text": "The email is from Stripe, not from Laura, so the agent asks once."
+      },
+      {
+        "name": "The dispute",
+        "text": "The last day is taken from the email."
+      }
+    ]
+  },
+  "stripe-payment-in-the-chat-of-an-order": {
+    "width": 456,
+    "height": 730,
+    "label": "In the order",
+    "under": "Personal HQ, a matter",
+    "alt": "The chat of order 2041: the Stripe email says Laura paid €180, and the agent answers the question whether she has paid",
+    "when": "someone asks how to check whether a customer has paid without opening Stripe",
+    "notes": [
+      {
+        "name": "One event",
+        "text": "A payment is one more record in the matter of the order."
+      },
+      {
+        "name": "Why it is here",
+        "text": "The proof is your own press."
+      },
+      {
+        "name": "Your question",
+        "text": "No need to open the Dashboard of Stripe."
+      },
+      {
+        "name": "Where it is from",
+        "text": "So that you can check it."
+      }
+    ]
+  },
+  "stripe-dispute-with-its-deadline": {
+    "width": 456,
+    "height": 790,
+    "label": "A dispute",
+    "under": "Mail, an email",
+    "alt": "An email from Stripe about a disputed payment of €95: the customer, the order, the reason and the last day to answer",
+    "when": "someone asks whether the agent notices a Stripe dispute or chargeback and its deadline",
+    "notes": [
+      {
+        "name": "The last day",
+        "text": "It stands first: this is what costs money."
+      },
+      {
+        "name": "The words",
+        "text": "The line of the email the deadline was taken from."
+      },
+      {
+        "name": "One press",
+        "text": "The order, the sum and the deadline go inside."
+      },
+      {
+        "name": "The plan",
+        "text": "The day appears in your plan."
+      }
+    ]
   }
 }

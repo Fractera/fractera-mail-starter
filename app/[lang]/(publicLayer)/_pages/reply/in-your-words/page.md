@@ -1,10 +1,10 @@
 ---
-title: How an AI Email Agent Writes a Reply From Your Own Words
+title: Dictate an Email Reply in Your Own Words
 h1: Say it your way, then press Send
 description: Tell your AI email agent what to answer. It writes in the other person’s language, shows you a translation and waits for you to press Send.
 snippet: Tell the agent what to answer, check the text and the translation, then press Send.
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: reply/several-people, reply/answers, run-matters/inside-a-matter
 ---
 

@@ -1,10 +1,10 @@
 ---
-title: AI Email Agent Troubleshooting: Gmail Is Not Read
+title: Gmail Is Not Read? App Password and Access Fixes
 h1: What to do when something goes wrong
 description: Why your AI email agent may stop reading Gmail, what happens when an email does not arrive or the connection breaks, and what you need to do.
 snippet: Why the mail may stop, what the agent does by itself and when it needs you
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: connect-gmail/app-password, stay-in-control/settings, reply/answers
 ---
 

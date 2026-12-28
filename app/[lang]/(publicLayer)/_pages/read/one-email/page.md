@@ -1,10 +1,10 @@
 ---
-title: AI Email Agent: One Email, One Short Summary
+title: Email Summary in One Line: What It Asks of You
 h1: Know what one email asks of you
 description: The AI email agent tells you what an email wants and by when, in your language, with the next step one press away. When it is unsure, it asks you.
 snippet: The agent says what an email wants and by when, and puts the next step one press away
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: read/ask, run-matters/new-matter, stay-in-control/rules
 ---
 

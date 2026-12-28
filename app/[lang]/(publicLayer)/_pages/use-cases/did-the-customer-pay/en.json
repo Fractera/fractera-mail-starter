@@ -1,0 +1,11 @@
+{
+  "title": "Stripe Payment Emails: Ask an AI Email Agent Who Paid",
+  "description": "Stripe writes to your Gmail about payments, payouts and disputes. The AI email agent finds the order each one belongs to and names every deadline.",
+  "keywords": "",
+  "body": [
+    {
+      "kind": "widget-static-mail-guide",
+      "bid": "mg046"
+    }
+  ]
+}

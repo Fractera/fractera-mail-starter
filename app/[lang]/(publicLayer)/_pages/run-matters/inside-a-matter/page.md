@@ -1,10 +1,10 @@
 ---
-title: AI Email Agent: See All the Emails of One Matter
+title: See Every Email of One Project Together
 h1: Read the emails inside their matter
 description: In each matter your AI email agent shows the emails in the chat and in the history. Open one, move it to another matter or ask what it said.
 snippet: Emails show up in the chat and history of their matter, where you can open, move or ask about them
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: run-matters/files, run-matters/find-its-matter, read/ask
 ---
 

@@ -1,10 +1,10 @@
 ---
-title: Is This Bill a Scam? Ask an AI Email Agent to Check
+title: Is This Bill a Scam? Check a Suspicious Email
 h1: “Will they really cut the site off?”
 description: An email says your site will be cut off. The AI email agent checks the real website for a debt and does not use the link in the email.
 snippet: The agent checks the real website for a debt and leaves the link in the email alone
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: stay-in-control/what-it-never-does, read/daily-summary, use-cases/cancel-a-subscription
 ---
 

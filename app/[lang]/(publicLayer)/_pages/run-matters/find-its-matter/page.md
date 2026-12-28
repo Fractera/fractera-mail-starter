@@ -1,10 +1,10 @@
 ---
-title: How an AI Email Agent Links Emails to the Right Matter
+title: Link an Email to the Right Project by Itself
 h1: How an email finds its matter
 description: An AI email agent links an answer to the right matter by clear signs. When the signs are missing, it asks you under the email and waits for your answer.
 snippet: The agent links emails to matters by clear signs and asks you when the signs are missing
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: run-matters/new-matter, run-matters/inside-a-matter, reply/answers
 ---
 

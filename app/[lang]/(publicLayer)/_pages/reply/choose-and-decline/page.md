@@ -1,10 +1,10 @@
 ---
-title: Email Agent: Accept One Offer and Decline the Others
+title: Decline an Offer by Email and Accept Another
 h1: Choose one, thank the others, remind once
 description: Your email agent drafts a yes for the one you choose, polite refusals for the rest and one reminder for somebody silent. You approve each.
 snippet: A yes for one, polite refusals for the others and a single reminder, all with your approval.
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: reply/answers, reply/several-people, use-cases/find-a-repairman
 ---
 

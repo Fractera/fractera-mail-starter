@@ -1,10 +1,10 @@
 ---
-title: Is an AI Email Agent Safe? How You Stay in Control
+title: Is It Safe to Let AI Read Your Email?
 h1: You decide what leaves your mailbox
 description: What can go wrong when an AI email agent reads and writes your mail, and what holds each risk: your yes, protected passwords, closed senders.
 snippet: What can go wrong when an agent handles your mail, and what holds each risk
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: stay-in-control/who-sees-email, stay-in-control/passwords-and-codes, stay-in-control/what-it-never-does
 ---
 

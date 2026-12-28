@@ -1,10 +1,10 @@
 ---
-title: What an AI Email Agent Never Does With Your Mailbox
+title: No Deleting, No Sending by Itself: What It Never Does
 h1: What the agent refuses to do
 description: Your AI email agent sends no ads, writes in nobody else’s name, agrees to no price or contract for you and deletes no email, even if you allow it.
 snippet: The limits your email agent keeps even when you allow more
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: stay-in-control, stay-in-control/who-sees-email, reply/several-people
 ---
 

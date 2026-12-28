@@ -1,10 +1,10 @@
 ---
-title: Passwords and Login Codes: What an AI Email Agent Hides
+title: Passwords and Login Codes in Email: What Stays Hidden
 h1: What happens to passwords in your emails
 description: Before a model reads an email, code on your computer looks for passwords, keys and login codes. See what it stops, what it hides and what it misses.
 snippet: Code on your computer looks for passwords and codes before a model reads the email
 status: open
-updated: 2026-12-27
+updated: 2026-12-28
 next: stay-in-control/who-sees-email, stay-in-control/closed-senders, connect-gmail/app-password
 ---
 

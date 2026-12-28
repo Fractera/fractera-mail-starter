@@ -1,4 +1,5 @@
 {
   "order": 30,
-  "ogImage": "/og-default.png"
+  "ogImage": "/og-default.png",
+  "noindex": true
 }
