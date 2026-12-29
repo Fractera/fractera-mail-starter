@@ -2,12 +2,12 @@
 
 **Active step:** none.
 
-**Last change:** the element was born from the template `fractera-custom-item-starter`; nothing has been built in it yet.
+**Last change:** step 1, the test runner (`steps-done/1.md`), on top of 13bc264 (the new pages of the guide, taken by a fast-forward).
 
-**Next action:** wait for the person's task.
+**Next action:** none here: the core builds and deploys. Then the captions of the pictures come from the core as a plan.
 
 **Queue:** empty.
 
 ## The person's latest decisions (verbatim)
 
-(none yet)
+- 2026-12-29, the new pages on mail.fractera.ai: «Делай жду репорт о завершении».

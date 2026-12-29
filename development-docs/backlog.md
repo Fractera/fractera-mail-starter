@@ -14,3 +14,5 @@ Format, one line per item, address first:
 ```
 - `<path or page>` — <what is missing> · <why it is not done; the person's word if any> · <date>
 ```
+
+- `lib/mail/read.mjs:14` (`dayStart`) — the first moment of the day a box is read from is counted in the zone of the computer, not of the person; callers `lib/mail/read.mjs:21`, `lib/mail/trial.mjs:83`, `app/api/mail-find/mail-find.mjs:27`. The box may keep the person's zone (`zoneOf`, `lib/mail/store.mjs:220`), and `dayStartIn` (`lib/mail/wall.mjs:12`) counts in it · seen in step 1, whose runner now holds the tests in UTC and so hides it; the core asked to look and change nothing · 2026-12-29
