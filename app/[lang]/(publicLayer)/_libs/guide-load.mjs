@@ -30,5 +30,10 @@ export function loadGuide(dir) {
 }
 /** The addresses of the pictures. */
 export const PICTURE = { screen: (n) => `/images/guide/screens/${n}.png`, cover: (n) => `/images/guide/covers/${n}.webp`, snippet: (n) => `/images/guide/snippets/${n}.jpg`, logo: '/images/guide/logo.png' }
+const whole = (t) => (/[.!?…][”)]*$/.test(t) ? t : `${t}.`)
+/** A part of a screen in words: what it is, how it stands, what a press does. */
+export const about = (p) => `${whole(`${p.kind}${p.state ? `: ${p.state}` : ''}`)}${p.does ? ` ${p.does}` : ''}`
+/** The whole screen in words, from top to bottom. */
+export const figure = (x) => [x.figure.what, ...x.figure.parts.map((p) => `${p.n ? `(${p.n}) ` : ''}“${p.words}”, ${about(p)}`)].join(' ')
 /** One line about a page, for the lists. */
 export const describe = (p) => p.meta.brief || plain(p.lead)

@@ -2,7 +2,9 @@
 export type Part =
   | { kind: 'p'; text: string } | { kind: 'h2' | 'h3'; text: string; id: string } | { kind: 'say' | 'list' | 'steps'; items: string[] }
   | { kind: 'table'; head: string[]; rows: string[][] } | { kind: 'screens'; names: string[] } | { kind: 'pages' }
-export type Screen = { width: number; height: number; label: string; under: string; alt: string; when: string; notes: { name: string; text: string }[] }
+export type Screen = { width: number; height: number; label: string; under: string; alt: string; question: string; answer: string; notes: { name: string; text: string }[]; figure: Figure }
+/** The whole screen as a drawing is told in a patent: its parts from top to bottom, `n` is the number on the picture (README of `_data/guide`). */
+export type Figure = { what: string; parts: { n?: number; words: string; kind: string; state?: string; does?: string }[] }
 export type GuidePage = {
   path: string; menu: string; level: number; meta: Record<string, string>; parts: Part[]; lead: string
   crumbs: GuidePage[]; parent?: GuidePage; next: GuidePage[]; kids: GuidePage[]; groups: { title: string | null; pages: GuidePage[] }[]; coverName?: string; coverAlt?: string; snippetFrom: GuidePage

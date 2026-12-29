@@ -1,5 +1,5 @@
 // The guide for machines, made of the very parts the pages are made of: the Markdown twin of a page, llms.txt, llms-full.txt. By the sample of fractera.ai.
-import { describe, PICTURE } from './guide-load.mjs'
+import { describe, figure, PICTURE } from './guide-load.mjs'
 
 const full = (s, text) => text.replace(/\]\((\/[^)]*)\)/g, (_, a) => `](${s.url(a.slice(1))})`)
 const link = (s, p) => `[${p.menu}](${s.url(p.path)})`
@@ -13,7 +13,7 @@ function part(s, p, b) {
   if (b.kind === 'list') return b.items.map((x) => `- ${full(s, x)}`).join('\n')
   if (b.kind === 'steps') return b.items.map((x, i) => `${i + 1}. ${full(s, x)}`).join('\n')
   if (b.kind === 'table') return [`| ${b.head.join(' | ')} |`, `|${b.head.map(() => '---').join('|')}|`, ...b.rows.map((r) => `| ${r.map((x) => full(s, x)).join(' | ')} |`)].join('\n')
-  if (b.kind === 'screens') return b.names.map((n) => { const x = s.screens[n]; return `![${x.alt}](${picture(s, n)})\nSeen, by the numbers on the picture: ${x.notes.map((k, i) => `${i + 1}. ${k.name}. ${k.text}`).join(' ')}\nGive this picture when: ${x.when}.` }).join('\n\n')
+  if (b.kind === 'screens') return b.names.map((n) => { const x = s.screens[n]; return `![${x.alt}](${picture(s, n)})\nSeen, by the numbers on the picture: ${x.notes.map((k, i) => `${i + 1}. ${k.name}. ${k.text}`).join(' ')}\nQuestion: ${x.question}\nAnswer: ${x.answer}\nEverything on this screen, from top to bottom: ${figure(x)}` }).join('\n\n')
   if (b.kind === 'pages') return (p.path ? p.kids : s.sections).map((k) => `- ${link(s, k)}: ${describe(k)}`).join('\n')
   throw new Error(`no text for ${b.kind}`)
 }
@@ -24,9 +24,9 @@ export const twin = (s, p) => `# ${p.meta.h1}\n\nPage: ${s.url(p.path)}\nUpdated
 const pictures = (s) => s.pages.flatMap((p) => p.parts.flatMap((b) => (b.kind === 'screens' ? b.names : [])))
 const index = (s) => s.sections.map((x) => `### ${x.menu}\n\n- ${link(s, x)}: ${describe(x)}\n${x.kids.map((k) => `- ${link(s, k)}: ${describe(k)}`).join('\n')}`).join('\n\n')
 
-export const llms = (s) => `# ${s.brand}\n\n> ${s.summary}\n\nFull text of every page with its pictures, for an agent that helps a person: ${s.url('llms-full.txt')}\nThe starter: ${s.starter.href}\nThe code: ${s.code.href}\n\n## Pages\n\n${index(s)}\n`
+export const llms = (s) => `# ${s.brand}\n\n> ${s.summary}\n\nFull text of every page, with the question each picture answers, a description of everything on it and its address, for an agent that helps a person: ${s.url('llms-full.txt')}\nThe starter: ${s.starter.href}\nThe code: ${s.code.href}\n\n## Pages\n\n${index(s)}\n`
 
 export function llmsFull(s) {
   const last = s.pages.map((p) => p.meta.updated).sort().at(-1)
-  return `# ${s.brand}: how it works\n\n${s.summary}\n\nThis file holds the whole site ${s.url()} as facts for an agent that helps a person. Every page has its address; every picture has a permanent address that opens without signing in, says what is seen on it, and when it helps. Last change: ${last}. Pages: ${s.pages.length}. Pictures: ${pictures(s).length}.\n\n## Contents\n\n${index(s)}\n\n${s.pages.map((p) => `---\n\n## ${p.meta.h1}\n\nPage: ${s.url(p.path)}\nUpdated: ${p.meta.updated}\n\n${body(s, p, '#')}`).join('\n\n')}\n\n---\n\n## Every picture by address\n\n${pictures(s).map((n) => `- ${picture(s, n)} : ${s.screens[n].alt}`).join('\n')}\n`
+  return `# ${s.brand}: how it works\n\n${s.summary}\n\nThis file holds the whole site ${s.url()} as facts for an agent that helps a person. Every page has its address; every picture has a permanent address that opens without signing in, is described from top to bottom with the words on it, and answers a question. Last change: ${last}. Pages: ${s.pages.length}. Pictures: ${pictures(s).length}.\n\n## Contents\n\n${index(s)}\n\n${s.pages.map((p) => `---\n\n## ${p.meta.h1}\n\nPage: ${s.url(p.path)}\nUpdated: ${p.meta.updated}\n\n${body(s, p, '#')}`).join('\n\n')}\n\n---\n\n## Every picture by address\n\n${pictures(s).map((n) => `- ${picture(s, n)} : ${s.screens[n].alt}`).join('\n')}\n`
 }

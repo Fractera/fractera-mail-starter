@@ -5,7 +5,7 @@ import { cpSync, existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, wri
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { parseDoc } from './doc.mjs'
-import { loadGuide, PICTURE } from './guide-load.mjs'
+import { figure, loadGuide, PICTURE } from './guide-load.mjs'
 import { llms, llmsFull, twin } from './guide-texts.mjs'
 
 const dir = join(import.meta.dirname, '..'), root = join(dir, '..', '..', '..'), s = loadGuide(dir), read = (d, f) => readFileSync(join(d, f), 'utf8')
@@ -52,5 +52,9 @@ test('the twin and the two texts for agents name every page and every picture by
   const short = llms(s), long = llmsFull(s)
   for (const p of s.pages) { assert.ok(twin(s, p).startsWith(`# ${p.meta.h1}\n\nPage: ${s.url(p.path)}\n`)); assert.ok(long.includes(`\nPage: ${s.url(p.path)}\n`), p.path); if (p.path) assert.ok(short.includes(`(${s.url(p.path)})`), p.path) }
   for (const x of Object.keys(s.screens)) assert.ok(long.includes(`${s.url()}images/guide/screens/${x}.png`), x)
+  // what a picture says is said on every page that shows it, whole
+  const all = [...s.pages.map((p) => twin(s, p)), short, long].join('\n')
+  for (const p of s.pages) for (const n of p.parts.flatMap((b) => (b.kind === 'screens' ? b.names : []))) { const t = twin(s, p), x = s.screens[n]; for (const w of [x.alt, figure(x), `Question: ${x.question}\nAnswer: ${x.answer}`]) assert.ok(t.includes(w) && long.includes(w), `${p.path}: ${n}`) }
+  assert.doesNotMatch(all, /undefined|\[object/)
 })
 console.log('===TEST_MAIL_GUIDE_OK===')

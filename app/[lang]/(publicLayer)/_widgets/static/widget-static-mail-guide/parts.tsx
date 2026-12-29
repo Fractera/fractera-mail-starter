@@ -2,7 +2,7 @@ import Link from "next/link"
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table"
 import { IMAGE_PREVIEWS } from "@/lib/images/previews.generated"
 import { inline } from "../../../_libs/doc.mjs"
-import { describe, PICTURE } from "../../../_libs/guide-load.mjs"
+import { about, describe, PICTURE } from "../../../_libs/guide-load.mjs"
 import type { Guide, GuidePage } from "../../../_libs/guide-types"
 import css from "./guide.module.css"
 
@@ -24,7 +24,17 @@ function Screens({ s, names }: { s: Guide; names: string[] }) {
     return (
       <figure key={n} data-block="mg0b1" className={css.screen}>
         <img src={src} alt={x.alt} width={x.width} height={x.height} style={blur(src)} loading="lazy" decoding="async" />
-        <figcaption data-block="mg0b2"><ol data-block="mg0b3">{x.notes.map((k) => <li key={k.name} data-block="mg0b4"><b>{k.name}</b>{k.text}</li>)}</ol></figcaption>
+        <figcaption data-block="mg0b2">
+          <div data-block="b7kv2" className={css.told}>
+            <ol data-block="mg0b3">{x.notes.map((k) => <li key={k.name} data-block="mg0b4"><b>{k.name}</b>{k.text}</li>)}</ol>
+            <div data-block="fdpqo" className={css.answer}><p data-block="vzgrj"><b>{x.question}</b></p><p data-block="spwcb">{x.answer}</p></div>
+          </div>
+          <details className={css.whole}> {/* @no-js the words are in the HTML from the start and open without a script */}
+            <summary>Everything on this screen</summary>
+            <p data-block="be8j1">{x.figure.what}</p>
+            <dl data-block="n3b4j">{x.figure.parts.map((p, i) => <div data-block="ynwd7" key={i}><dt data-block="k3u58">{p.n && <i>{p.n}</i>}{p.words}</dt><dd data-block="uadfw">{about(p)}</dd></div>)}</dl>
+          </details>
+        </figcaption>
       </figure>
     )
   })

@@ -3,7 +3,7 @@ title: App Structure: Next.js Routes, API Doors and Files
 h1: App structure: routes, doors and files
 description: How the self-hosted mail is built: the path of one letter, every page and API door, the folders, each module of lib/mail and the tables it keeps.
 status: open
-updated: 2026-12-28
+updated: 2026-12-29
 next: under-the-hood/the-skill, stay-in-control/who-sees-email, connect-gmail
 ---
 
@@ -20,7 +20,7 @@ Fractera Mail is one Next.js app in one folder: a server with its own port, its 
 | Doors every element of a node has | 26 |
 | Modules in `lib/mail` | 49 |
 | Tables of its own | 11 |
-| Checks before every build | 64 |
+| Checks before every build | 66 |
 | Next.js and React | 16.2.0 and 19.2.3 |
 | Licence | MIT |
 

@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import { getAppConfig } from "@/config/app-config"
 import { branchDir } from "@/lib/page-tree"
 import { questions } from "./doc.mjs"
-import { loadGuide, PICTURE } from "./guide-load.mjs"
+import { figure, loadGuide, PICTURE } from "./guide-load.mjs"
 import type { Guide, GuidePage } from "./guide-types"
 
 // THE GUIDE OF THE MAIL AS THIS SITE GIVES IT (step 11): its pages, what a page says of itself to search and to a messenger, and THE SWITCH OF SEARCH. This element stands on many servers with the same
@@ -31,7 +31,7 @@ export function guideMetadata(slug: string): Metadata | null {
 export function structured(s: Guide, p: GuidePage): object[] {
   const url = s.url(p.path), at = (a: string) => s.url(a.slice(1)), maker = { "@type": "Organization", name: s.maker.name, url: s.maker.href, logo: at(PICTURE.logo), sameAs: s.social.map((x) => x.href) }, home = { "@type": "WebSite", name: s.brand, url: s.url() }
   const cover = p.coverName ? [{ "@type": "ImageObject", contentUrl: at(PICTURE.cover(p.coverName)), width: 1280, height: 720, caption: p.coverAlt }] : []
-  const pictures = p.parts.flatMap((b) => (b.kind === "screens" ? b.names : [])).map((n) => ({ "@type": "ImageObject", contentUrl: at(PICTURE.screen(n)), caption: s.screens[n].alt }))
+  const pictures = p.parts.flatMap((b) => (b.kind === "screens" ? b.names : [])).map((n) => ({ "@type": "ImageObject", contentUrl: at(PICTURE.screen(n)), width: s.screens[n].width, height: s.screens[n].height, name: s.screens[n].label, caption: s.screens[n].answer, description: figure(s.screens[n]) }))
   const out: object[] = p.path
     ? [{ "@type": "TechArticle", headline: p.meta.h1, description: p.meta.description, url, dateModified: p.meta.updated, inLanguage: "en", author: maker, publisher: maker, isPartOf: home, image: [...cover, ...pictures] },
       { "@type": "BreadcrumbList", itemListElement: [{ name: s.name, item: s.url() }, ...p.crumbs.map((c) => ({ name: c.menu, item: s.url(c.path) })), { name: p.menu, item: url }].map((x, i) => ({ "@type": "ListItem", position: i + 1, ...x })) }]
