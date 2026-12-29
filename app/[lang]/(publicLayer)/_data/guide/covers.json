@@ -1,7 +1,8 @@
 {
   "/": [
     "ai-email-agent-sorts-inbox",
-    "Emails pour from a laptop through a sieve and only three reach the phone: Fractera, an AI email agent, sorts a Gmail inbox"
+    "Emails pour from a laptop through a sieve and only three reach the phone: Fractera, an AI email agent, sorts a Gmail inbox",
+    "ai-email-agent-gmail-step-by-step-guide"
   ],
   "connect-gmail": [
     "connect-gmail-with-a-key",

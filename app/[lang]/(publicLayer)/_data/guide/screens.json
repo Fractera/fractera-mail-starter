@@ -1760,13 +1760,13 @@
         {
           "n": 2,
           "words": "This reply goes, in Spanish",
-          "kind": "block in a blue frame",
+          "kind": "section in a blue frame",
           "state": "“Buenos días, Pedro: el jueves a las 10:00 me viene bien. Le espero en casa. Un saludo, Anna”"
         },
         {
           "n": 3,
           "words": "Only for you: a translation, it is not sent",
-          "kind": "grey block",
+          "kind": "grey section",
           "state": "“Good morning, Pedro! Thursday at 10:00 suits me. I will wait at home. Best regards, Anna”"
         },
         {
@@ -5394,13 +5394,13 @@
         {
           "n": 3,
           "words": "This reply goes, in Spanish",
-          "kind": "block in a blue frame",
+          "kind": "section in a blue frame",
           "state": "“Buenos días, Pedro: el jueves a las 11:00 me viene bien. Le espero en casa. Un saludo, Anna”, 11:00 in bold"
         },
         {
           "n": 4,
           "words": "Only for you: a translation, it is not sent",
-          "kind": "grey block",
+          "kind": "grey section",
           "state": "“Good morning, Pedro! Thursday at 11:00 suits me. I will wait at home. Best regards, Anna”, 11:00 in bold"
         },
         {
@@ -5537,12 +5537,12 @@
         {
           "n": 3,
           "words": "This email goes, in Spanish",
-          "kind": "block in a blue frame",
+          "kind": "section in a blue frame",
           "state": "“¡Buenos días! Se ha roto un cajón de mi cómoda. ¿Cuánto costará arreglarlo y cuándo puede venir? Anna”"
         },
         {
           "words": "Only for you: a translation, it is not sent",
-          "kind": "grey block",
+          "kind": "grey section",
           "state": "“Good morning! A drawer of my dresser broke. How much will the repair cost, and when can you come? Anna”"
         },
         {

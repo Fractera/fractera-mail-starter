@@ -31,6 +31,9 @@ export type PageMeta = {
   /** 868-3: the page is closed to search engines (`robots: noindex, follow`, no hreflang) whatever the site settings say — a page of
    *  an element with no public face (a helper of the node, its start page for the architect). */
   noindex?: boolean
+  /** Of the front page of the public branch alone: these pages name one address as their own, wherever they stand, and say by themselves
+   *  what site they are; the root layout then adds no second WebSite and Organization with the project's name. */
+  canonical?: string
   /** 431: страница предлагает услугу — разметка schema.org `Service` вместо `Article`. Название и описание — слова страницы
    *  на её языке; здесь только то, что не переводится. Нет поля — обычная статья. */
   service?: ServiceMeta

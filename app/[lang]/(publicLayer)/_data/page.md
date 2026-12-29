@@ -1,10 +1,10 @@
 ---
-title: AI Email Agent for Gmail That Works in Telegram
-h1: AI email agent for Gmail, right in your Telegram
-description: An AI email agent that reads your Gmail on your own computer, tells you in Telegram what needs you, and sends a reply only after your yes. See how it works.
+title: AI Email Agent for Gmail in Telegram | Step-by-Step Guide
+h1: AI email agent for Gmail, right in your Telegram | Step-by-step guide
+description: Step-by-step guide to an AI email agent for Gmail: a working starter with a Claude Code agent inside that changes it when you ask, by text or by voice.
 snippet: Reads your Gmail on your own computer, tells you what needs you and replies only after your yes
 status: open
-updated: 2026-12-27
+updated: 2026-12-29
 next: connect-gmail, read, use-cases/hotel-check-in
 ---
 
@@ -15,6 +15,17 @@ A dozen important emails drown in a hundred newsletters. The agent goes through 
 > "Tell the school that two of us will come"
 
 You say it in Telegram, in your own words or by voice. The agent finds the email, answers and shows where the answer came from. A reply waits for your yes.
+
+## It has its own agent, so you can change it
+
+The mail comes with a Claude Code agent of its own and with its whole source code, as every element of a node does. If you want it to work another way, tell that agent in plain words, in its terminal in the panel or in a Telegram bot you connect to it.
+
+> "In the summary of a bill, show the sum first"
+> "Put emails from my son's school at the top of the day"
+
+The agent changes the code in its own folder and shows you a preview. You accept it or reject it, and an accepted change can be rolled back. What it needs is already there: the code, its instructions and tests, and your own Claude subscription.
+
+Every Fractera starter comes with an agent like this. The version you started with stays there, so you can always go back to it.
 
 ## What it does
 
@@ -40,16 +51,11 @@ It works with the Gmail you already have. The emails stay in your mailbox; your 
 
 The agent is a part of a Fractera node: a set of services on your own computer, with Claude Code behind them on your own subscription. You need a Gmail address, a computer that stays on, and Telegram.
 
-## It has its own agent, so you can change it
-
-The mail comes with a Claude Code agent of its own and with its whole source code, as every element of a node does. If you want it to work another way, tell that agent in plain words, in its terminal in the panel or in a Telegram bot you connect to it.
-
-> "In the summary of a bill, show the sum first"
-> "Put emails from my son's school at the top of the day"
-
-The agent changes the code in its own folder and shows you a preview. You accept it or reject it, and an accepted change can be rolled back. What it needs is already there: the code, its instructions and tests, and your own Claude subscription.
-
 ## Questions
+
+### Is this a finished product?
+
+It is a finished first version. It works as it is, and its own Claude Code agent goes on building it when you ask, by text or by voice. Any change can be rolled back.
 
 ### Can I change how it works?
 

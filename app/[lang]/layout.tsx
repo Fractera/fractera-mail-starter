@@ -15,6 +15,7 @@ import { bodyFontClass } from "@/lib/fonts";
 import { getAppConfig } from "@/config/app-config";
 import { constructMetadata } from "@/lib/construct-metadata";
 import { buildOrganizationSchema, buildWebSiteSchema, buildLocalBusinessSchema } from "@/lib/jsonld";
+import { branchRoot } from "@/lib/page-tree";
 import { SUPPORTED_LANGUAGES } from "@/config/translations/translations.config";
 import { readBannerConfig } from "./_components/cookie-banner/banner-config";
 import { CookieBanner } from "./_components/cookie-banner/cookie-banner.client";
@@ -100,8 +101,10 @@ export default async function LangLayout({
   const offlineOn = featureOn("offlineCache");
   const bannerStrings = { ...bannerUi(lang), ...(banner.languages[lang] ?? {}) };
   const ld: Record<string, unknown>[] = [];
-  if (cfg.jsonLd.website) ld.push(buildWebSiteSchema(cfg));
-  if (cfg.jsonLd.organization) ld.push(buildOrganizationSchema(cfg));
+  // Public pages with an address of their own (`canonical`) name their site themselves: two names of one site confuse a search engine.
+  const namedByPages = Boolean(branchRoot("(publicLayer)")?.meta.canonical);
+  if (cfg.jsonLd.website && !namedByPages) ld.push(buildWebSiteSchema(cfg));
+  if (cfg.jsonLd.organization && !namedByPages) ld.push(buildOrganizationSchema(cfg));
   if (cfg.jsonLd.localBusiness) {
     const lb = buildLocalBusinessSchema(cfg);
     if (lb) ld.push(lb);

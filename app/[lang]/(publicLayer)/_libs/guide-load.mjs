@@ -22,8 +22,8 @@ export function loadGuide(dir) {
     top.kids = top.groups.flatMap((g) => g.pages)
     return top
   })
-  // covers.json: the address of a page and its picture with the alt. A page that has none is drawn without one, and a link to it shows the picture of its chapter, else of the front page
-  for (const p of pages) { [p.coverName, p.coverAlt] = covers[p.path || '/'] ?? []; p.snippetFrom = [p, p.parent, front].find((x) => x?.coverName) }
+  // covers.json: the address of a page and its picture with the alt; a third word is the name of its link picture, when it is not that of the cover. A page that has none is drawn without one, and a link to it shows the picture of its chapter, else of the front page
+  for (const p of pages) { const [name, alt, link] = covers[p.path || '/'] ?? []; Object.assign(p, { coverName: name, coverAlt: alt, snippetName: link ?? name }); p.snippetFrom = [p, p.parent, front].find((x) => x?.coverName) }
   const by = new Map(pages.map((p) => [p.path, p]))
   for (const p of pages) p.next = (p.meta.next ?? '').split(',').map((x) => x.trim()).filter(Boolean).map((x) => by.get(x === '/' ? '' : x) ?? (() => { throw new Error(`${p.path}: «next» names no page of the tree: ${x}`) })())
   return { ...conf, canonical, front, sections, pages, by, screens, foot: json('guide/foot.json'), url: (path = '') => `${canonical}${path ? `/${path}` : '/'}` }

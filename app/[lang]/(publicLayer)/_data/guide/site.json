@@ -1,6 +1,11 @@
 {
   "name": "AI email agent",
   "brand": "Fractera Mail",
+  "site": "Fractera Mail Guide",
+  "partOf": {
+    "name": "Fractera",
+    "url": "https://fractera.ai"
+  },
   "starter": {
     "href": "https://fractera.ai/en/starters/mail",
     "key": "AI email agent starter kit",
@@ -10,6 +15,14 @@
     "href": "https://github.com/Fractera/fractera-mail-starter",
     "id": "Fractera/fractera-mail-starter",
     "button": "Code on GitHub"
+  },
+  "own": {
+    "at": "it-has-its-own-agent-so-you-can-change-it",
+    "link": "How you change it",
+    "title": "This is a starter: a finished first version that you make your own",
+    "text": "The mail works from the first day, and a Claude Code agent lives inside it: your own programmer, on your own subscription. Say in words or by voice what you want added, changed or improved, and the agent builds it. You do not need to hire a developer. If you do not like the result, go back to the previous version.",
+    "note": "Fractera Mail is a starter. Want this to work another way? Tell its own Claude Code agent, in words or by voice.",
+    "product": "It is a starter with its own Claude Code agent inside, which changes it when you ask, by text or by voice."
   },
   "maker": {
     "name": "Fractera",

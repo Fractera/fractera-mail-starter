@@ -3,6 +3,10 @@ import { describe, figure, PICTURE } from './guide-load.mjs'
 
 const full = (s, text) => text.replace(/\]\((\/[^)]*)\)/g, (_, a) => `](${s.url(a.slice(1))})`)
 const link = (s, p) => `[${p.menu}](${s.url(p.path)})`
+/** The words of a starter: whole for the front page and the two texts, the note for any other page. */
+const own = (s, t) => `${t} [${s.own.link}](${s.url()}#${s.own.at})`
+const starter = (s) => own(s, `**${s.own.title}.** ${s.own.text}`), note = (s) => own(s, s.own.note)
+const last = (s) => s.pages.map((p) => p.meta.updated).sort().at(-1)
 const picture = (s, n) => s.url(PICTURE.screen(n).slice(1))
 
 function part(s, p, b) {
@@ -19,14 +23,13 @@ function part(s, p, b) {
 }
 const body = (s, p, down = '') => p.parts.map((b) => part(s, p, b)).join('\n\n').replace(/^(#{2,3}) /gm, `${down}$1 `)
 
-export const twin = (s, p) => `# ${p.meta.h1}\n\nPage: ${s.url(p.path)}\nUpdated: ${p.meta.updated}\n\n${body(s, p)}\n\n${p.next.length ? `Read next: ${p.next.map((x) => link(s, x)).join(' · ')}\n\n` : ''}The starter: ${s.starter.href}\n`
+export const twin = (s, p) => `# ${p.meta.h1}\n\nPage: ${s.url(p.path)}\nUpdated: ${p.meta.updated}\n\n${p.path ? '' : `> ${starter(s)}\n\n`}${body(s, p)}\n\n${p.path ? `> ${note(s)}\n\n` : ''}${p.next.length ? `Read next: ${p.next.map((x) => link(s, x)).join(' · ')}\n\n` : ''}The starter: ${s.starter.href}\n`
 
 const pictures = (s) => s.pages.flatMap((p) => p.parts.flatMap((b) => (b.kind === 'screens' ? b.names : [])))
 const index = (s) => s.sections.map((x) => `### ${x.menu}\n\n- ${link(s, x)}: ${describe(x)}\n${x.kids.map((k) => `- ${link(s, k)}: ${describe(k)}`).join('\n')}`).join('\n\n')
 
-export const llms = (s) => `# ${s.brand}\n\n> ${s.summary}\n\nFull text of every page, with the question each picture answers, a description of everything on it and its address, for an agent that helps a person: ${s.url('llms-full.txt')}\nThe starter: ${s.starter.href}\nThe code: ${s.code.href}\n\n## Pages\n\n${index(s)}\n`
+export const llms = (s) => `# ${s.site}\n\n> A step-by-step guide to ${s.brand}. ${s.summary}\n\n${starter(s)}\n\nUpdated: ${last(s)}\nFull text of every page, with the question each picture answers, a description of everything on it and its address, for an agent that helps a person: ${s.url('llms-full.txt')}\nThe starter: ${s.starter.href}\nThe code: ${s.code.href}\n\n## Pages\n\n${index(s)}\n`
 
 export function llmsFull(s) {
-  const last = s.pages.map((p) => p.meta.updated).sort().at(-1)
-  return `# ${s.brand}: how it works\n\n${s.summary}\n\nThis file holds the whole site ${s.url()} as facts for an agent that helps a person. Every page has its address; every picture has a permanent address that opens without signing in, is described from top to bottom with the words on it, and answers a question. Last change: ${last}. Pages: ${s.pages.length}. Pictures: ${pictures(s).length}.\n\n## Contents\n\n${index(s)}\n\n${s.pages.map((p) => `---\n\n## ${p.meta.h1}\n\nPage: ${s.url(p.path)}\nUpdated: ${p.meta.updated}\n\n${body(s, p, '#')}`).join('\n\n')}\n\n---\n\n## Every picture by address\n\n${pictures(s).map((n) => `- ${picture(s, n)} : ${s.screens[n].alt}`).join('\n')}\n`
+  return `# ${s.site}\n\n> A step-by-step guide to ${s.brand}. ${s.summary}\n\n${starter(s)}\n\n${note(s)}\n\nThis file holds the whole site ${s.url()} as facts for an agent that helps a person. Every page has its address; every picture has a permanent address that opens without signing in, is described from top to bottom with the words on it, and answers a question. Last change: ${last(s)}. Pages: ${s.pages.length}. Pictures: ${pictures(s).length}.\n\n## Contents\n\n${index(s)}\n\n${s.pages.map((p) => `---\n\n## ${p.meta.h1}\n\nPage: ${s.url(p.path)}\nUpdated: ${p.meta.updated}\n\n${body(s, p, '#')}`).join('\n\n')}\n\n---\n\n## Every picture by address\n\n${pictures(s).map((n) => `- ${picture(s, n)} : ${s.screens[n].alt}`).join('\n')}\n`
 }

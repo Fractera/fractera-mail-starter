@@ -56,17 +56,23 @@ export function Foot({ s }: { s: Guide }) {
 const day = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })
 const Actions = ({ s }: { s: Guide }) => <p data-block="t0qek" className={css.actions}><a href={s.starter.href} className={css.go}>{s.starter.button}</a><a href={s.code.href} className={css.also}>{s.code.button}</a></p>
 
+/** The front page says at once that this is a starter; every other page says it once, quietly, above «Read next». Words — `own` of site.json. */
+const Starter = ({ s }: { s: Guide }) => <section data-block="izvdr" className={css.starter}><h2 data-block="tjvd7">{s.own.title}</h2><p data-block="qhx61">{s.own.text}</p><a href={`#${s.own.at}`}>{s.own.link}</a></section>
+const Note = ({ s }: { s: Guide }) => <aside data-block="om02o" className={css.note}><p data-block="g4xkb">{s.own.note} <Link href={`/#${s.own.at}`}>{s.own.link}</Link></p></aside>
+
 export function PageView({ s, page }: { s: Guide; page: GuidePage }) {
   const heads = page.parts.flatMap((b) => (b.kind === "h2" ? [b] : [])), after = page.next.length ? page.next : s.pages.filter((p) => p.parent === page.parent && p !== page).slice(0, 3), cover = page.coverName && PICTURE.cover(page.coverName)
   return (
     <article data-block="mg0g1">
       {page.path && <nav data-block="mg0g2" className={css.crumbs} aria-label="Breadcrumb"><Link href="/">{s.name}</Link>{page.crumbs.map((c) => <span key={c.path}> / <To page={c} /></span>)}<span> / <b>{page.menu}</b></span></nav>}
-      <h1 data-block="ldtgs">{page.meta.h1}</h1>
+      <h1 data-block="ldtgs">{page.meta.h1.replace(" | ", "\u00a0| ")}</h1>
       <p data-block="nmz3g" className={css.by}>Updated <time dateTime={page.meta.updated}>{day(page.meta.updated)}</time></p>
       <Actions s={s} />
+      {!page.path && <Starter s={s} />}
       {cover && <img className={css.cover} src={cover} alt={page.coverAlt} width={1280} height={720} style={blur(cover)} fetchPriority="high" />}
       {heads.length > 3 && <nav data-block="mg0g3" className={css.contents} aria-label="On this page"><p data-block="rvxkh">On this page · {heads.length}</p><ol data-block="mg0g4">{heads.map((h) => <li key={h.id} data-block="mg0g5"><a href={`#${h.id}`}>{h.text}</a></li>)}</ol></nav>}
       <Parts s={s} page={page} />
+      {page.path && <Note s={s} />}
       <section data-block="mg0g6" className={css.next}><h2 data-block="qw5xy">Read next</h2><dl data-block="mg0g7" className={css.lines}>{after.map((p) => <div key={p.path} data-block="mg0g8"><dt data-block="n2yod"><To page={p} /></dt></div>)}</dl></section>
       <Actions s={s} />
     </article>
