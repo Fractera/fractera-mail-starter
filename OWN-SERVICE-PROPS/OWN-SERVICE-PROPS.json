@@ -40,5 +40,14 @@
     "mailbox",
     "mail",
     "mail-reply"
-  ]
+  ],
+  "development": {
+    "steps": [
+      "5"
+    ],
+    "current": "5",
+    "state": "waiting",
+    "next": "the core deploys «Ask Google»",
+    "at": "2026-12-30T10:52:48.526Z"
+  }
 }
