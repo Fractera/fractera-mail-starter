@@ -1,0 +1,26 @@
+{
+  "title": "Don’t take our word for it. Ask Google",
+  "sub": "So that our answer doesn’t look biased, ask Google’s AI about this mail starter.",
+  "label": "A question about Fractera Mail:",
+  "prefix": "I have a question about Fractera Mail, the AI email agent for Gmail in Telegram, the one you know from the website mail.fractera.ai:",
+  "items": [
+    "Does the agent read all my emails?",
+    "Where is my Gmail password kept?",
+    "Can it send a reply without my yes?",
+    "What does it really cost?",
+    "How is it different from Gemini in Gmail?",
+    "Can I set it up without a programmer?"
+  ],
+  "own": "Write your own question",
+  "go": "Ask Google",
+  "foot": "The answer opens in a new tab. Google writes it, not Fractera.",
+  "corner": "Not clear? Ask Google",
+  "close": "Close",
+  "back": {
+    "title": "Is it clearer now?",
+    "text": "If you still have questions, ask again. Google will answer once more.",
+    "get": "Got it, get the mail starter",
+    "own": "Ask my own question"
+  },
+  "start": "https://fractera.ai/en/starters/mail"
+}

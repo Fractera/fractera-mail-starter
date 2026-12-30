@@ -1,0 +1,70 @@
+/* «Ask Google» of a native starter: the section, the round button and the window, as on fractera.ai. The colours live here alone and do not follow the page around them. Every class is written twice: it stands inside pages with rules of their own
+   (`.guide h2`, `.guide a`), and the live build glues the files in another order than the preview. A phone gets one flat ground and no motion. */
+.sec.sec { overflow: clip; margin-top: 3.5rem; padding: 44px 40px 40px; border-radius: 30px; text-align: center; color: #fff; background: radial-gradient(620px 420px at 50% 46%, #43298f 0, rgb(67 41 143 / 0) 72%), #1c1050; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; scroll-margin-top: 5rem; }
+.title.title { margin: 0; font-family: inherit; font-size: clamp(1.8rem, 4vw, 2.5rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.025em; color: #fff; text-wrap: balance; }
+.sub.sub { margin: 14px 0 0; font-size: 17px; font-weight: 600; line-height: 1.42; color: #ffd9a4; text-wrap: balance; }
+/* the key lies in the second column of the box on a wide screen and under the questions on a phone and in the window; its order for the keyboard is the same everywhere */
+.part.part { display: inline-block; text-wrap: balance; }
+.form.form { display: grid; grid-template-columns: minmax(0, 1fr) auto; row-gap: 22px; margin-top: 34px; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+.form.form > * { grid-column: 1 / -1; }
+.box.box { display: grid; grid-template-columns: subgrid; grid-row: 1; align-items: center; min-height: 88px; border-radius: 26px; text-align: left; color: #21123f; background: #fffaf0; box-shadow: 0 0 0 1px rgb(255 215 155 / 0.5), 0 0 70px rgb(255 190 110 / 0.22), 0 30px 60px rgb(5 0 30 / 0.45); }
+.box.box:focus-within { box-shadow: 0 0 0 3px #ffd9a4, 0 0 70px rgb(255 190 110 / 0.22); }
+.ask.ask { display: flex; padding: 14px 0 14px 28px; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; min-width: 0; }
+.label.label { display: block; font-size: 19px; font-weight: 600; line-height: 1.35; color: #7a5b2e; }
+.field.field { flex: 1 1 16rem; width: auto; min-width: 0; min-height: 0; padding: 0; border: 0; border-radius: 0; font-family: inherit; font-size: 19px; font-weight: 560; line-height: 1.35; color: #21123f; background: transparent; box-shadow: none; outline: none; resize: none; }
+.field.field::placeholder { color: #7d7391; opacity: 1; }
+.form.form > .go.go { z-index: 1; grid-column: 2; grid-row: 1; align-self: center; margin: 14px 14px 14px 20px; }
+.go.go { display: inline-flex; flex: none; align-items: center; justify-content: center; gap: 10px; min-height: 60px; padding: 0 26px; border-radius: 18px; font-family: inherit; font-size: 18px; font-weight: 640; color: #fff; background: #d1203a; text-decoration: none; }
+.go.go svg { width: 19px; height: 19px; }
+.go.go:focus-visible, .chip.chip:focus-visible, .corner.corner:focus-visible, .own.own:focus-visible, .close.close:focus-visible { outline: 3px solid #ffd9a4; outline-offset: 3px; }
+.chips.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.chip.chip { min-height: 44px; padding: 10px 19px; border-radius: 99px; font-family: inherit; font-size: 16px; font-weight: 540; line-height: 1.3; color: #fff; background: rgb(255 255 255 / 0.08); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.22); }
+.chip.chip[aria-pressed="true"] { font-weight: 640; color: #21123f; background: #ffd79b; box-shadow: none; }
+.foot.foot { margin: 0; font-size: 15px; line-height: 1.5; color: #cfc6ee; text-align: center; text-wrap: balance; }
+/* the round AI chat icon in the corner, one button from red to orange with no ring around it (Roma, 3140); its words stand beside it under a mouse only */
+.corner.corner { position: fixed; right: 32px; bottom: 32px; z-index: 25; display: grid; place-items: center; width: 70px; height: 70px; border-radius: 50%; color: #fff; background: linear-gradient(135deg, #cf1537 8%, #ee4423 52%, #ff8f1f 96%); box-shadow: 0 14px 36px rgb(5 0 30 / 0.5); }
+.corner.corner svg { width: 38px; height: 38px; }
+.tip.tip { padding: 10px 16px; border-radius: 14px; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 15.5px; font-weight: 600; color: #21123f; background: #fffaf0; }
+.tip.tip > span { display: none; }
+@media (hover: none) { .tip.tip { display: none; } }
+/* the window: a sheet from the lower edge */
+.sheet.sheet { outline: none; gap: 0; max-height: 92dvh; margin: 0 auto; width: min(760px, 100%); padding: 34px 40px 34px; overflow-y: auto; border: 0; border-radius: 30px 30px 0 0; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; color: #fff; background: linear-gradient(180deg, #34207a, #1f1157); box-shadow: 0 -1px 0 rgb(255 215 155 / 0.45), 0 -30px 60px rgb(5 0 30 / 0.6); }
+.sheetTitle.sheetTitle { padding-right: 48px; font-size: clamp(1.7rem, 4vw, 2.2rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.025em; color: #fff; text-wrap: balance; }
+.sheetText.sheetText { margin-top: 12px; font-size: 17px; font-weight: 600; line-height: 1.42; color: #ffd9a4; text-wrap: balance; }
+.sheet.sheet .form.form { grid-template-columns: minmax(0, 1fr); row-gap: 16px; margin-top: 20px; }
+.sheet.sheet .box.box { display: block; min-height: 0; border-radius: 22px; }
+.sheet.sheet .ask.ask { flex-direction: column; align-items: stretch; padding: 16px 18px; }
+.sheet.sheet .form.form > .go.go { grid-column: 1; grid-row: auto; align-self: auto; margin: 0; }
+.sheet.sheet .label.label { font-size: 14.5px; }
+.sheet.sheet .field.field { flex: none; width: 100%; min-height: 54px; }
+.sheet.sheet .chips.chips { justify-content: flex-start; gap: 9px; }
+.sheet.sheet .chip.chip { font-size: 15px; }
+.close.close { position: absolute; top: 18px; right: 18px; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; color: #fff; background: rgb(255 255 255 / 0.1); }
+.close.close svg { width: 20px; height: 20px; }
+.next.next { display: grid; gap: 10px; margin: 20px 0; padding: 0; list-style: none; }
+.nextLink.nextLink { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 54px; padding: 12px 18px; border-radius: 18px; font-size: 16.5px; font-weight: 540; line-height: 1.3; color: #fff; background: rgb(255 255 255 / 0.08); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.22); text-decoration: none; }
+.nextLink.nextLink svg { flex: none; width: 18px; height: 18px; color: #ffd9a4; }
+.nextLink.nextLink:focus-visible { outline: 3px solid #ffd9a4; outline-offset: 3px; }
+.own.own { min-height: 48px; margin-top: 8px; font-family: inherit; font-size: 16px; font-weight: 600; color: #cfc6ee; }
+@media (hover: hover) {
+  .go.go:hover { background: #e23a52; }
+  .corner.corner:hover { filter: brightness(1.08); }
+  .chip.chip:hover:not([aria-pressed="true"]), .nextLink.nextLink:hover { background: rgb(255 255 255 / 0.16); }
+}
+@media (max-width: 68rem) { .sec.sec { background: #1b1150; } .sec.sec .box.box:not(:focus-within) { box-shadow: 0 0 0 1px rgb(255 215 155 / 0.5); } }
+@media (max-width: 44rem) {
+  .sec.sec { padding: 32px 18px 26px; border-radius: 24px; }
+  .form.form { grid-template-columns: minmax(0, 1fr); row-gap: 16px; margin-top: 24px; }
+  .box.box { display: block; min-height: 0; border-radius: 22px; }
+  .ask.ask { flex-direction: column; align-items: stretch; padding: 16px 18px; }
+  .form.form > .go.go { grid-column: 1; grid-row: auto; align-self: auto; margin: 0; }
+  .label.label { font-size: 14.5px; }
+  .field.field { flex: none; width: 100%; min-height: 54px; }
+  .chips.chips { gap: 9px; }
+  .chip.chip { padding: 10px 15px; font-size: 15px; }
+  .corner.corner { right: 16px; bottom: max(18px, env(safe-area-inset-bottom)); width: 62px; height: 62px; }
+  .corner.corner svg { width: 34px; height: 34px; }
+  .sheet.sheet { padding: 28px 20px max(24px, env(safe-area-inset-bottom)); }
+}
+/* nothing moves on a phone, nor where a person asked for less motion */
+@media (max-width: 64rem), (prefers-reduced-motion: reduce) { .sheet.sheet, body:has(.sheet.sheet) [data-slot="sheet-overlay"] { animation: none; transition: none; } }

@@ -41,7 +41,7 @@ export function CookieBanner({
   }
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-50 border-t border-border bg-background/98 backdrop-blur-sm">
+    <div data-cookie-strip className="fixed inset-x-0 bottom-0 z-50 border-t border-border bg-background/98 backdrop-blur-sm">
       <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 px-6 py-5 sm:flex-row sm:items-center">
         <p className="text-sm leading-relaxed text-muted-foreground">
           {before}

@@ -1,3 +1,5 @@
+import type { AskWords } from "@/components/ask-google/google"
+
 /** The shapes of the guide (`guide-load.mjs`, `doc.mjs`). */
 export type Part =
   | { kind: 'p'; text: string } | { kind: 'h2' | 'h3'; text: string; id: string } | { kind: 'say' | 'list' | 'steps'; items: string[] }
@@ -12,7 +14,7 @@ export type GuidePage = {
 /** What is said of a starter: `title` and `text` on the front page, `note` on every other one, `at` — the heading both lead to. */
 export type Own = { at: string; link: string; title: string; text: string; note: string; product: string }
 export type Guide = {
-  name: string; brand: string; /** the name of this site; `brand` is the product */ site: string; partOf: { name: string; url: string }; own: Own; summary: string; canonical: string; starter: { href: string; key: string; button: string }; code: { href: string; id: string; button: string }
+  name: string; brand: string; /** the name of this site; `brand` is the product */ site: string; partOf: { name: string; url: string }; own: Own; /** «Ask Google»; no file of its words — the site stands without it (a rollback takes the file away before the build) */ ask: AskWords | null; summary: string; canonical: string; starter: { href: string; key: string; button: string }; code: { href: string; id: string; button: string }
   maker: { name: string; href: string; logo: string }; social: { name: string; href: string; handle?: string }[]; foot: { site: string; main: [string, string][]; legal: [string, string][]; powered: [string, string] }
   front: GuidePage; sections: GuidePage[]; pages: GuidePage[]; by: Map<string, GuidePage>; screens: Record<string, Screen>; url: (path?: string) => string
 }

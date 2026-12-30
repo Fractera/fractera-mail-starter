@@ -1,6 +1,6 @@
 # The data of the guide
 
-`tree.json` — the menu and its order · `screens.json` — the pictures of screens · `covers.json` — the cover of a page and its alt · `site.json`, `foot.json` — the names and the links · `structure.json` — the words for `npm run guide:structure` · `texts.json` — the sum of every page's text.
+`tree.json` — the menu and its order · `screens.json` — the pictures of screens · `covers.json` — the cover of a page and its alt · `site.json`, `foot.json` — the names and the links · `ask.json` — the words of «Ask Google» · `structure.json` — the words for `npm run guide:structure` · `texts.json` — the sum of every page's text.
 
 ## How a new picture of a screen is described
 

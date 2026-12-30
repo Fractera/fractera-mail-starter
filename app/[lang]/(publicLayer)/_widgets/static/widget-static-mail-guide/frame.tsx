@@ -1,11 +1,12 @@
 import Link from "next/link"
+import { AskSection } from "@/components/ask-google/ask-section"
 import { PICTURE } from "../../../_libs/guide-load.mjs"
 import type { Guide, GuidePage } from "../../../_libs/guide-types"
 import css from "./guide.module.css"
 import { blur, Parts, To } from "./parts"
 import { WorkingDocument } from "./working-document"
 
-// The head with the menu of the whole guide, the page around the text, the foot. No script of ours: the menu is <details>, its links are always in the HTML.
+// The head with the menu of the whole guide, the page around the text, the foot. The menu needs no script: it is <details>, its links are always in the HTML.
 export function Head({ s }: { s: Guide }) {
   return (
     <div data-block="mg0e1" className={css.head}>
@@ -72,6 +73,7 @@ export function PageView({ s, page }: { s: Guide; page: GuidePage }) {
       {cover && <img className={css.cover} src={cover} alt={page.coverAlt} width={1280} height={720} style={blur(cover)} fetchPriority="high" />}
       {heads.length > 3 && <nav data-block="mg0g3" className={css.contents} aria-label="On this page"><p data-block="rvxkh">On this page · {heads.length}</p><ol data-block="mg0g4">{heads.map((h) => <li key={h.id} data-block="mg0g5"><a href={`#${h.id}`}>{h.text}</a></li>)}</ol></nav>}
       <Parts s={s} page={page} />
+      {!page.path && s.ask && <AskSection w={s.ask} />}
       {page.path && <Note s={s} />}
       <section data-block="mg0g6" className={css.next}><h2 data-block="qw5xy">Read next</h2><dl data-block="mg0g7" className={css.lines}>{after.map((p) => <div key={p.path} data-block="mg0g8"><dt data-block="n2yod"><To page={p} /></dt></div>)}</dl></section>
       <Actions s={s} />

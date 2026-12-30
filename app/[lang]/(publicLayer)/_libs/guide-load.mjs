@@ -1,7 +1,7 @@
 // THE GUIDE: the pages about the mail, read from the data of the branch. `dir` is the folder of the public branch. Nothing here knows of Next, so the test reads it as the page does.
-//   _data/guide/   site.json · tree.json (the menu and its order) · screens.json · covers.json · foot.json · texts.json (the sum of every text)
+//   _data/guide/   site.json · ask.json («Ask Google») · tree.json (the menu and its order) · screens.json · covers.json · foot.json · texts.json (the sum of every text)
 //   _data/page.md  the front page · _pages/<section>[/<page>]/page.md — the others
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { parseDoc, plain } from './doc.mjs'
 
@@ -26,7 +26,7 @@ export function loadGuide(dir) {
   for (const p of pages) { const [name, alt, link] = covers[p.path || '/'] ?? []; Object.assign(p, { coverName: name, coverAlt: alt, snippetName: link ?? name }); p.snippetFrom = [p, p.parent, front].find((x) => x?.coverName) }
   const by = new Map(pages.map((p) => [p.path, p]))
   for (const p of pages) p.next = (p.meta.next ?? '').split(',').map((x) => x.trim()).filter(Boolean).map((x) => by.get(x === '/' ? '' : x) ?? (() => { throw new Error(`${p.path}: «next» names no page of the tree: ${x}`) })())
-  return { ...conf, canonical, front, sections, pages, by, screens, foot: json('guide/foot.json'), url: (path = '') => `${canonical}${path ? `/${path}` : '/'}` }
+  return { ...conf, ask: existsSync(join(dir, '_data', 'guide', 'ask.json')) ? json('guide/ask.json') : null, canonical, front, sections, pages, by, screens, foot: json('guide/foot.json'), url: (path = '') => `${canonical}${path ? `/${path}` : '/'}` }
 }
 /** The addresses of the pictures. */
 export const PICTURE = { screen: (n) => `/images/guide/screens/${n}.png`, cover: (n) => `/images/guide/covers/${n}.webp`, snippet: (n) => `/images/guide/snippets/${n}.jpg`, logo: '/images/guide/logo.png' }

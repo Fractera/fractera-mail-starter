@@ -578,6 +578,8 @@
         "components/ai-elements/confirmation.tsx",
         "components/ai-elements/conversation.tsx",
         "components/ai-elements/message.tsx",
+        "components/ask-google/ask-corner.client.tsx",
+        "components/ask-google/ask-form.client.tsx",
         "components/auth/access-gate.client.tsx",
         "components/auth/google-setup.client.tsx",
         "components/auth/resend-dns.client.tsx",
@@ -968,6 +970,7 @@
         "app/[lang]/(protectedLayer)/admin/_widgets/dynamic/widget-dynamic-site-settings/field-row.client.tsx",
         "app/[lang]/(protectedLayer)/admin/_widgets/dynamic/widget-dynamic-site-settings/socials-field.client.tsx",
         "app/[lang]/(protectedLayer)/admin/_widgets/dynamic/widget-dynamic-users-table/row.client.tsx",
+        "components/ask-google/ask-form.client.tsx",
         "components/auth/google-setup.client.tsx",
         "components/auth/resend-setup.client.tsx",
         "components/auth/setup-ladder.client.tsx",
@@ -1197,6 +1200,7 @@
         ]
       },
       "usedBy": [
+        "components/ask-google/ask-corner.client.tsx",
         "components/menu/drawer/drawer-panel.client.tsx",
         "components/shell/shell-account.client.tsx"
       ]
@@ -1356,6 +1360,7 @@
       "usedBy": [
         "app/[lang]/(protectedLayer)/admin/_components/design-editors/design-brief.client.tsx",
         "app/[lang]/(protectedLayer)/admin/_widgets/dynamic/widget-dynamic-site-settings/field-row.client.tsx",
+        "components/ask-google/ask-form.client.tsx",
         "components/request/pre-step-request.client.tsx"
       ]
     },
@@ -1384,6 +1389,7 @@
       "usedBy": [
         "components/ai-elements/message.tsx",
         "components/ai-elements/prompt-input.tsx",
+        "components/ask-google/ask-corner.client.tsx",
         "components/auth/setup-ladder.client.tsx"
       ]
     },
@@ -1426,6 +1432,7 @@
         "app/[lang]/(publicLayer)/_widgets/static/widget-static-policy-analytics/index.tsx",
         "app/[lang]/(publicLayer)/_widgets/static/widget-static-reference-title/index.tsx",
         "app/[lang]/error.tsx",
+        "components/ask-google/ask-section.tsx",
         "components/auth/google-setup.client.tsx",
         "components/auth/resend-setup.client.tsx",
         "components/auth/setup-ladder.client.tsx",
